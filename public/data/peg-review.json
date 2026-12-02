@@ -1,16 +1,16 @@
 {
-  "marketDate": "2026-12-01",
-  "runId": "enriched-20261201-181151-43eeec4602",
-  "requestId": "stockscreener:20261201:v1",
-  "sourceGitCommit": "0d897d2c2b9961f5c97518379beabc928a8c3e13",
-  "actionsRunId": "46623878291",
-  "prepareRunId": "46622234708",
+  "marketDate": "2026-12-02",
+  "runId": "enriched-20261202-181124-f4a0023766",
+  "requestId": "stockscreener:20261202:v1",
+  "sourceGitCommit": "495859b6dce4dc8623f8997c9d997d93f42d11e2",
+  "actionsRunId": "46857956021",
+  "prepareRunId": "46856761066",
   "prepareRunAttempt": 1,
-  "candidateSha256": "9c979bf71964bafe72b10e9a3757675575afa3453c7f954463bb05cf61a727b5",
+  "candidateSha256": "06a410c2afd7406dec2c6d05c3e2da3dcc37a14e75198f50a7339d8f5f578425",
   "counts": {
-    "not_applicable": 11,
-    "available": 67,
-    "needs_review": 22
+    "not_applicable": 12,
+    "available": 65,
+    "needs_review": 23
   },
   "stocks": [
     {
@@ -26,17 +26,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 0.30999999999999994,
         "priorTtmEps": -0.77,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -52,17 +52,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 3.44,
         "priorTtmEps": 3.5599999999999996,
         "epsGrowthPct": -3.3707865168539186,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -76,17 +76,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 4.22,
         "priorTtmEps": 3.93,
         "epsGrowthPct": 7.379134860050884,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -100,17 +100,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 4.22,
         "priorTtmEps": 3.49,
         "epsGrowthPct": 20.916905444126055,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -126,43 +126,43 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 10.690000000000001,
         "priorTtmEps": -0.010000000000000044,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
-      "code": "1326",
-      "name": "台化",
+      "code": "1319",
+      "name": "東陽",
       "pegReview": {
         "status": "not_applicable",
         "reasonCodes": [
-          "nonpositive_prior_eps"
+          "declining_growth"
         ],
         "currentPeriod": "2025Q4–2026Q3",
         "priorPeriod": "2024Q4–2025Q3",
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 2.98,
-        "priorTtmEps": -1.13,
-        "epsGrowthPct": null,
+        "asOf": "2026-12-02",
+        "currentTtmEps": 6.43,
+        "priorTtmEps": 6.53,
+        "epsGrowthPct": -1.5313935681470214,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -176,17 +176,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 2.26,
         "priorTtmEps": 1.67,
         "epsGrowthPct": 35.32934131736527,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -200,17 +200,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 2.18,
         "priorTtmEps": 1.2,
         "epsGrowthPct": 81.66666666666669,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -224,17 +224,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 24.48,
         "priorTtmEps": 20.55,
         "epsGrowthPct": 19.12408759124087,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -248,41 +248,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 15.14,
         "priorTtmEps": 15.05,
         "epsGrowthPct": 0.5980066445182786,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "1513",
-      "name": "中興電",
-      "pegReview": {
-        "status": "available",
-        "reasonCodes": [],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 9.19,
-        "priorTtmEps": 7.71,
-        "epsGrowthPct": 19.195849546044098,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -298,17 +274,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -322,17 +298,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 13.6,
         "priorTtmEps": 7.640000000000001,
         "epsGrowthPct": 78.01047120418846,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -346,41 +322,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 4.86,
         "priorTtmEps": 0.37,
         "epsGrowthPct": 1213.5135135135138,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "1727",
-      "name": "中華化",
-      "pegReview": {
-        "status": "available",
-        "reasonCodes": [],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 1.0,
-        "priorTtmEps": 0.09,
-        "epsGrowthPct": 1011.1111111111111,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -396,7 +348,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.21,
         "priorTtmEps": 2.36,
         "epsGrowthPct": 247.88135593220346,
@@ -406,7 +358,7 @@
         "financialCheckAt": "2026-11-18",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -420,17 +372,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.39,
         "priorTtmEps": 6.11,
         "epsGrowthPct": 37.31587561374796,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -444,17 +396,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 5.49,
         "priorTtmEps": 2.63,
         "epsGrowthPct": 108.745247148289,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -468,17 +420,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 1.67,
         "priorTtmEps": 1.57,
         "epsGrowthPct": 6.369426751592355,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -492,17 +444,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 9.77,
         "priorTtmEps": 6.279999999999999,
         "epsGrowthPct": 55.57324840764333,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -516,17 +468,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 6.800000000000001,
         "priorTtmEps": 3.21,
         "epsGrowthPct": 111.83800623052961,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -540,41 +492,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 33.3,
         "priorTtmEps": 19.23,
         "epsGrowthPct": 73.16692667706705,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "2312",
-      "name": "金寶",
-      "pegReview": {
-        "status": "available",
-        "reasonCodes": [],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 1.2,
-        "priorTtmEps": 1.01,
-        "epsGrowthPct": 18.811881188118807,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -588,17 +516,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 6.2,
         "priorTtmEps": 5.0,
         "epsGrowthPct": 24.0,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -612,17 +540,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 15.879999999999999,
         "priorTtmEps": 12.08,
         "epsGrowthPct": 31.4569536423841,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -636,17 +564,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 16.57,
         "priorTtmEps": 13.71,
         "epsGrowthPct": 20.860685630926334,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -660,17 +588,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 98.27,
         "priorTtmEps": 61.2,
         "epsGrowthPct": 60.57189542483658,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -686,17 +614,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 15.99,
         "priorTtmEps": -0.029999999999999943,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -710,17 +638,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 73.04,
         "priorTtmEps": 40.28,
         "epsGrowthPct": 81.33068520357499,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -734,43 +662,41 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.7,
         "priorTtmEps": 5.19,
         "epsGrowthPct": 67.63005780346818,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
-      "code": "2354",
-      "name": "鴻準",
+      "code": "2355",
+      "name": "敬鵬",
       "pegReview": {
-        "status": "not_applicable",
-        "reasonCodes": [
-          "declining_growth"
-        ],
+        "status": "available",
+        "reasonCodes": [],
         "currentPeriod": "2025Q4–2026Q3",
         "priorPeriod": "2024Q4–2025Q3",
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 2.01,
-        "priorTtmEps": 2.3,
-        "epsGrowthPct": -12.608695652173918,
+        "asOf": "2026-12-02",
+        "currentTtmEps": 3.0500000000000003,
+        "priorTtmEps": 1.48,
+        "epsGrowthPct": 106.0810810810811,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -784,17 +710,41 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 34.19,
         "priorTtmEps": 16.21,
         "epsGrowthPct": 110.919185687847,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "2377",
+      "name": "微星",
+      "pegReview": {
+        "status": "available",
+        "reasonCodes": [],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": 14.3,
+        "priorTtmEps": 5.42,
+        "epsGrowthPct": 163.83763837638378,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -808,17 +758,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 25.759999999999998,
         "priorTtmEps": 17.81,
         "epsGrowthPct": 44.637843907916896,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -832,17 +782,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 93.36,
         "priorTtmEps": 38.89,
         "epsGrowthPct": 140.06171252249936,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -858,17 +808,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.120000000000001,
         "priorTtmEps": 11.34,
         "epsGrowthPct": -28.395061728395056,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -882,43 +832,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 19.78,
         "priorTtmEps": 11.73,
         "epsGrowthPct": 68.62745098039215,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "2409",
-      "name": "友達",
-      "pegReview": {
-        "status": "not_applicable",
-        "reasonCodes": [
-          "declining_growth"
-        ],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 0.07999999999999999,
-        "priorTtmEps": 0.73,
-        "epsGrowthPct": -89.04109589041096,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -932,17 +856,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 5.45,
         "priorTtmEps": 4.95,
         "epsGrowthPct": 10.1010101010101,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -956,17 +880,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 6.54,
         "priorTtmEps": 4.2,
         "epsGrowthPct": 55.714285714285715,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -982,17 +906,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1006,17 +930,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 70.35,
         "priorTtmEps": 6.4,
         "epsGrowthPct": 999.2187499999998,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1032,17 +956,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 62.35,
         "priorTtmEps": 66.71,
         "epsGrowthPct": -6.5357517613551135,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1056,17 +980,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 5.0600000000000005,
         "priorTtmEps": 2.63,
         "epsGrowthPct": 92.39543726235743,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1080,41 +1004,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.68,
         "priorTtmEps": 8.07,
         "epsGrowthPct": 7.558859975216836,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "2467",
-      "name": "志聖",
-      "pegReview": {
-        "status": "available",
-        "reasonCodes": [],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 12.379999999999999,
-        "priorTtmEps": 5.07,
-        "epsGrowthPct": 144.18145956607492,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1130,17 +1030,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 11.469999999999999,
         "priorTtmEps": 26.88,
         "epsGrowthPct": -57.328869047619044,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1154,17 +1054,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 11.82,
         "priorTtmEps": 11.57,
         "epsGrowthPct": 2.160760587726873,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1178,17 +1078,41 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 7.35,
         "priorTtmEps": 3.85,
         "epsGrowthPct": 90.90909090909089,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "pegReview": {
+        "status": "available",
+        "reasonCodes": [],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": 8.03,
+        "priorTtmEps": 7.83,
+        "epsGrowthPct": 2.5542784163473664,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1204,17 +1128,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 2.41,
         "priorTtmEps": 2.48,
         "epsGrowthPct": -2.822580645161288,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1228,17 +1152,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 4.91,
         "priorTtmEps": 4.82,
         "epsGrowthPct": 1.8672199170124415,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1254,17 +1178,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1280,17 +1204,43 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "pegReview": {
+        "status": "needs_review",
+        "reasonCodes": [
+          "incomparable_eps_basis"
+        ],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": null,
+        "priorTtmEps": null,
+        "epsGrowthPct": null,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1304,17 +1254,43 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 2.66,
         "priorTtmEps": 2.2800000000000002,
         "epsGrowthPct": 16.66666666666665,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "2889",
+      "name": "國票金",
+      "pegReview": {
+        "status": "needs_review",
+        "reasonCodes": [
+          "incomparable_eps_basis"
+        ],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": null,
+        "priorTtmEps": null,
+        "epsGrowthPct": null,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1330,17 +1306,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1356,41 +1332,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "2915",
-      "name": "潤泰全",
-      "pegReview": {
-        "status": "available",
-        "reasonCodes": [],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 14.77,
-        "priorTtmEps": 8.6,
-        "epsGrowthPct": 71.74418604651163,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1404,17 +1356,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 90.78,
         "priorTtmEps": 38.28,
         "epsGrowthPct": 137.1473354231975,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1428,17 +1380,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 14.11,
         "priorTtmEps": 13.11,
         "epsGrowthPct": 7.627765064836001,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1452,17 +1404,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.7,
         "priorTtmEps": 2.88,
         "epsGrowthPct": 202.08333333333331,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1476,17 +1428,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 13.79,
         "priorTtmEps": 9.83,
         "epsGrowthPct": 40.284842319430304,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1500,41 +1452,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 6.11,
         "priorTtmEps": 1.59,
         "epsGrowthPct": 284.2767295597484,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "pegReview": {
-        "status": "available",
-        "reasonCodes": [],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 24.47,
-        "priorTtmEps": 10.379999999999999,
-        "epsGrowthPct": 135.7418111753372,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1548,17 +1476,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 20.41,
         "priorTtmEps": 2.1,
         "epsGrowthPct": 871.9047619047618,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1572,17 +1500,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 29.66,
         "priorTtmEps": 18.990000000000002,
         "epsGrowthPct": 56.187467087941,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1596,17 +1524,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 5.54,
         "priorTtmEps": 4.63,
         "epsGrowthPct": 19.65442764578833,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1622,7 +1550,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 10.54,
         "priorTtmEps": 0.7400000000000001,
         "epsGrowthPct": 1324.324324324324,
@@ -1632,7 +1560,33 @@
         "financialCheckAt": "2026-11-30",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "3149",
+      "name": "正達",
+      "pegReview": {
+        "status": "not_applicable",
+        "reasonCodes": [
+          "nonpositive_prior_eps"
+        ],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": 0.8299999999999998,
+        "priorTtmEps": -3.09,
+        "epsGrowthPct": null,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1646,17 +1600,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 9.75,
         "priorTtmEps": 1.5499999999999998,
         "epsGrowthPct": 529.0322580645162,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1670,17 +1624,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 16.13,
         "priorTtmEps": 8.26,
         "epsGrowthPct": 95.27845036319611,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1696,7 +1650,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 114.23,
         "priorTtmEps": 11.08,
         "epsGrowthPct": 930.9566787003611,
@@ -1706,7 +1660,7 @@
         "financialCheckAt": "2026-11-11",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1722,7 +1676,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 45.84,
         "priorTtmEps": 37.019999999999996,
         "epsGrowthPct": 23.824959481361454,
@@ -1732,7 +1686,7 @@
         "financialCheckAt": "2026-11-19",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1746,17 +1700,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 1.73,
         "priorTtmEps": 1.08,
         "epsGrowthPct": 60.18518518518516,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1772,7 +1726,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 15.05,
         "priorTtmEps": 7.11,
         "epsGrowthPct": 111.67369901547116,
@@ -1782,7 +1736,7 @@
         "financialCheckAt": "2026-11-16",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1796,17 +1750,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 13.04,
         "priorTtmEps": 12.33,
         "epsGrowthPct": 5.75831305758312,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1820,17 +1774,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 93.53,
         "priorTtmEps": 73.81,
         "epsGrowthPct": 26.71724698550331,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1846,17 +1800,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1870,17 +1824,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 16.08,
         "priorTtmEps": 5.029999999999999,
         "epsGrowthPct": 219.68190854870775,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1894,17 +1848,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 17.55,
         "priorTtmEps": 8.16,
         "epsGrowthPct": 115.07352941176472,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1918,17 +1872,41 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 4.18,
         "priorTtmEps": 3.81,
         "epsGrowthPct": 9.711286089238836,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "pegReview": {
+        "status": "available",
+        "reasonCodes": [],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": 5.72,
+        "priorTtmEps": 4.83,
+        "epsGrowthPct": 18.426501035196672,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -1942,69 +1920,43 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 10.66,
         "priorTtmEps": 8.34,
         "epsGrowthPct": 27.81774580335732,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "5289",
-      "name": "宜鼎",
-      "pegReview": {
-        "status": "needs_review",
-        "reasonCodes": [
-          "incomparable_eps_basis"
-        ],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": null,
-        "priorTtmEps": null,
-        "epsGrowthPct": null,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-11-19",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
       "code": "5457",
       "name": "宣德",
       "pegReview": {
-        "status": "needs_review",
+        "status": "not_applicable",
         "reasonCodes": [
-          "latest_statement_unverified"
+          "nonpositive_current_eps"
         ],
         "currentPeriod": "2025Q4–2026Q3",
         "priorPeriod": "2024Q4–2025Q3",
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": -0.06999999999999999,
         "priorTtmEps": 2.1,
         "epsGrowthPct": -103.33333333333331,
         "latestEvidencePublishedAt": null,
-        "availableQuarterCount": 19,
+        "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-11-25",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2018,17 +1970,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 10.41,
         "priorTtmEps": 2.6399999999999997,
         "epsGrowthPct": 294.31818181818187,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2044,7 +1996,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 44.66,
         "priorTtmEps": 26.35,
         "epsGrowthPct": 69.48766603415557,
@@ -2054,7 +2006,7 @@
         "financialCheckAt": "2026-11-17",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2070,22 +2022,22 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
-      "code": "6139",
-      "name": "亞翔",
+      "code": "6213",
+      "name": "聯茂",
       "pegReview": {
         "status": "available",
         "reasonCodes": [],
@@ -2094,17 +2046,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": 54.42,
-        "priorTtmEps": 22.990000000000002,
-        "epsGrowthPct": 136.71161374510655,
+        "asOf": "2026-12-02",
+        "currentTtmEps": 13.98,
+        "priorTtmEps": 3.58,
+        "epsGrowthPct": 290.5027932960894,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2120,7 +2072,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 57.1,
         "priorTtmEps": 31.240000000000002,
         "epsGrowthPct": 82.77848911651728,
@@ -2130,7 +2082,7 @@
         "financialCheckAt": "2026-11-12",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2144,17 +2096,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 10.23,
         "priorTtmEps": 7.2299999999999995,
         "epsGrowthPct": 41.49377593360997,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2168,17 +2120,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 12.16,
         "priorTtmEps": 6.48,
         "epsGrowthPct": 87.65432098765432,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2192,43 +2144,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 7.62,
         "priorTtmEps": 0.64,
         "epsGrowthPct": 1090.625,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
-      }
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "pegReview": {
-        "status": "needs_review",
-        "reasonCodes": [
-          "incomparable_eps_basis"
-        ],
-        "currentPeriod": "2025Q4–2026Q3",
-        "priorPeriod": "2024Q4–2025Q3",
-        "sourceRefs": [
-          "FinMind:TaiwanStockFinancialStatements"
-        ],
-        "asOf": "2026-12-01",
-        "currentTtmEps": null,
-        "priorTtmEps": null,
-        "epsGrowthPct": null,
-        "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
-        "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "TWSE OpenAPI",
-        "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2244,17 +2170,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2268,17 +2194,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 54.84,
         "priorTtmEps": 26.06,
         "epsGrowthPct": 110.43745203376827,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2292,17 +2218,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 9.8,
         "priorTtmEps": 5.52,
         "epsGrowthPct": 77.536231884058,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2316,17 +2242,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 23.36,
         "priorTtmEps": 13.79,
         "epsGrowthPct": 69.39811457577956,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2340,17 +2266,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 6.32,
         "priorTtmEps": 4.25,
         "epsGrowthPct": 48.705882352941174,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2366,7 +2292,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 8.91,
         "priorTtmEps": 11.24,
         "epsGrowthPct": -20.729537366548044,
@@ -2376,7 +2302,7 @@
         "financialCheckAt": "2026-11-12",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2390,17 +2316,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 20.73,
         "priorTtmEps": 1.69,
         "epsGrowthPct": 1126.6272189349113,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
+        "financialCheckAt": "2026-12-02",
         "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2416,7 +2342,7 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": 347.45,
         "priorTtmEps": 31.52,
         "epsGrowthPct": 1002.3159898477157,
@@ -2426,12 +2352,12 @@
         "financialCheckAt": "2026-11-25",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
-      "code": "8415",
-      "name": "大國鋼",
+      "code": "8358",
+      "name": "金居",
       "pegReview": {
         "status": "available",
         "reasonCodes": [],
@@ -2440,17 +2366,95 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
+        "currentTtmEps": 8.13,
+        "priorTtmEps": 3.48,
+        "epsGrowthPct": 133.6206896551724,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "8415",
+      "name": "大國鋼",
+      "pegReview": {
+        "status": "needs_review",
+        "reasonCodes": [
+          "latest_statement_unverified"
+        ],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
         "currentTtmEps": 4.64,
         "priorTtmEps": 2.6399999999999997,
         "epsGrowthPct": 75.75757575757575,
         "latestEvidencePublishedAt": null,
-        "availableQuarterCount": null,
+        "availableQuarterCount": 19,
         "expectedLatestQuarter": "2026Q3",
         "financialCheckAt": "2026-12-01",
         "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "9910",
+      "name": "豐泰",
+      "pegReview": {
+        "status": "not_applicable",
+        "reasonCodes": [
+          "declining_growth"
+        ],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": 4.17,
+        "priorTtmEps": 5.25,
+        "epsGrowthPct": -20.571428571428573,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
+      }
+    },
+    {
+      "code": "9933",
+      "name": "中鼎",
+      "pegReview": {
+        "status": "needs_review",
+        "reasonCodes": [
+          "incomparable_eps_basis"
+        ],
+        "currentPeriod": "2025Q4–2026Q3",
+        "priorPeriod": "2024Q4–2025Q3",
+        "sourceRefs": [
+          "FinMind:TaiwanStockFinancialStatements"
+        ],
+        "asOf": "2026-12-02",
+        "currentTtmEps": null,
+        "priorTtmEps": null,
+        "epsGrowthPct": null,
+        "latestEvidencePublishedAt": null,
+        "availableQuarterCount": null,
+        "expectedLatestQuarter": "2026Q3",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "latestSourcePeriod": "2026Q3",
+        "quoteAsOf": "2026-12-02"
       }
     },
     {
@@ -2466,17 +2470,17 @@
         "sourceRefs": [
           "FinMind:TaiwanStockFinancialStatements"
         ],
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "currentTtmEps": null,
         "priorTtmEps": null,
         "epsGrowthPct": null,
         "latestEvidencePublishedAt": null,
         "availableQuarterCount": null,
         "expectedLatestQuarter": "2026Q3",
-        "financialCheckAt": "2026-12-01",
-        "financialCheckSource": "FinMind:TaiwanStockFinancialStatements",
+        "financialCheckAt": "2026-12-02",
+        "financialCheckSource": "TWSE OpenAPI",
         "latestSourcePeriod": "2026Q3",
-        "quoteAsOf": "2026-12-01"
+        "quoteAsOf": "2026-12-02"
       }
     }
   ]
