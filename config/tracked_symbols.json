@@ -52,6 +52,7 @@
     "1409",
     "2454",
     "2317",
+    "3231",
     "8415",
     "1476",
     "3596",
@@ -64,14 +65,13 @@
     "1319",
     "8358",
     "3037",
-    "2344",
     "9933",
     "3702",
+    "2344",
     "5522",
     "6271",
     "2377",
     "1210",
-    "3231",
     "7788",
     "3030",
     "6213",
@@ -94,9 +94,9 @@
     "2812",
     "3033",
     "4174",
-    "3491",
     "6691",
     "3149",
+    "3491",
     "1605",
     "6005",
     "2355",
@@ -307,6 +307,10 @@
       "name": "鴻海",
       "market": "TWSE"
     },
+    "3231": {
+      "name": "緯創",
+      "market": "TWSE"
+    },
     "8415": {
       "name": "大國鋼",
       "market": "TPEx"
@@ -355,16 +359,16 @@
       "name": "欣興",
       "market": "TWSE"
     },
-    "2344": {
-      "name": "華邦電",
-      "market": "TWSE"
-    },
     "9933": {
       "name": "中鼎",
       "market": "TWSE"
     },
     "3702": {
       "name": "大聯大",
+      "market": "TWSE"
+    },
+    "2344": {
+      "name": "華邦電",
       "market": "TWSE"
     },
     "5522": {
@@ -381,10 +385,6 @@
     },
     "1210": {
       "name": "大成",
-      "market": "TWSE"
-    },
-    "3231": {
-      "name": "緯創",
       "market": "TWSE"
     },
     "7788": {
@@ -475,10 +475,6 @@
       "name": "浩鼎",
       "market": "TPEx"
     },
-    "3491": {
-      "name": "昇達科",
-      "market": "TPEx"
-    },
     "6691": {
       "name": "洋基工程",
       "market": "TWSE"
@@ -486,6 +482,10 @@
     "3149": {
       "name": "正達",
       "market": "TWSE"
+    },
+    "3491": {
+      "name": "昇達科",
+      "market": "TPEx"
     },
     "1605": {
       "name": "華新",
@@ -514,7 +514,7 @@
       "TPEx:insti/dailyTrade"
     ],
     "sourceMethod": "兩市場每日投信買進／賣出；TPEx 張數轉股；最近10個市場日累積；不在子集合內重算",
-    "asOfFetchedAt": "2026-12-03T11:01:53+00:00",
+    "asOfFetchedAt": "2026-12-03T12:02:48+00:00",
     "marketDates": [
       "2026-12-03",
       "2026-12-02",
@@ -656,8 +656,8 @@
         "code": "2301",
         "name": "光寶科",
         "market": "TWSE",
-        "netShares": 29482665,
-        "net": "29482665",
+        "netShares": 29481632,
+        "net": "29481632",
         "previousRank": 11,
         "entryStatus": "not_applicable"
       },
@@ -689,8 +689,8 @@
         "code": "3045",
         "name": "台灣大",
         "market": "TWSE",
-        "netShares": 22092989,
-        "net": "22092989",
+        "netShares": 22086156,
+        "net": "22086156",
         "previousRank": 13,
         "entryStatus": "not_applicable"
       },
@@ -700,8 +700,8 @@
         "code": "1303",
         "name": "南亞",
         "market": "TWSE",
-        "netShares": 16571807,
-        "net": "16571807",
+        "netShares": 16097807,
+        "net": "16097807",
         "previousRank": 17,
         "entryStatus": "not_applicable"
       },
@@ -755,8 +755,8 @@
         "code": "3105",
         "name": "穩懋",
         "market": "TPEx",
-        "netShares": 11984730,
-        "net": "11984730",
+        "netShares": 11612730,
+        "net": "11612730",
         "previousRank": 22,
         "entryStatus": "not_applicable"
       },
@@ -865,8 +865,8 @@
         "code": "2345",
         "name": "智邦",
         "market": "TWSE",
-        "netShares": 6645549,
-        "net": "6645549",
+        "netShares": 6726549,
+        "net": "6726549",
         "previousRank": 29,
         "entryStatus": "not_applicable"
       },
@@ -931,8 +931,8 @@
         "code": "2330",
         "name": "台積電",
         "market": "TWSE",
-        "netShares": 5179353,
-        "net": "5179353",
+        "netShares": 5253353,
+        "net": "5253353",
         "previousRank": 28,
         "entryStatus": "not_applicable"
       },
@@ -1104,6 +1104,17 @@
       {
         "rank": 52,
         "sourceRank": 52,
+        "code": "3231",
+        "name": "緯創",
+        "market": "TWSE",
+        "netShares": 2812090,
+        "net": "2812090",
+        "previousRank": 35,
+        "entryStatus": "not_applicable"
+      },
+      {
+        "rank": 53,
+        "sourceRank": 53,
         "code": "8415",
         "name": "大國鋼",
         "market": "TPEx",
@@ -1113,8 +1124,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 53,
-        "sourceRank": 53,
+        "rank": 54,
+        "sourceRank": 54,
         "code": "1476",
         "name": "儒鴻",
         "market": "TWSE",
@@ -1124,8 +1135,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 54,
-        "sourceRank": 54,
+        "rank": 55,
+        "sourceRank": 55,
         "code": "3596",
         "name": "智易",
         "market": "TWSE",
@@ -1135,8 +1146,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 55,
-        "sourceRank": 55,
+        "rank": 56,
+        "sourceRank": 56,
         "code": "8069",
         "name": "元太",
         "market": "TPEx",
@@ -1146,8 +1157,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 56,
-        "sourceRank": 56,
+        "rank": 57,
+        "sourceRank": 57,
         "code": "2542",
         "name": "興富發",
         "market": "TWSE",
@@ -1157,8 +1168,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 57,
-        "sourceRank": 57,
+        "rank": 58,
+        "sourceRank": 58,
         "code": "1815",
         "name": "富喬",
         "market": "TPEx",
@@ -1168,8 +1179,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 58,
-        "sourceRank": 58,
+        "rank": 59,
+        "sourceRank": 59,
         "code": "3189",
         "name": "景碩",
         "market": "TWSE",
@@ -1179,8 +1190,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 59,
-        "sourceRank": 59,
+        "rank": 60,
+        "sourceRank": 60,
         "code": "2449",
         "name": "京元電子",
         "market": "TWSE",
@@ -1190,8 +1201,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 60,
-        "sourceRank": 60,
+        "rank": 61,
+        "sourceRank": 61,
         "code": "2368",
         "name": "金像電",
         "market": "TWSE",
@@ -1201,8 +1212,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 61,
-        "sourceRank": 61,
+        "rank": 62,
+        "sourceRank": 62,
         "code": "1319",
         "name": "東陽",
         "market": "TWSE",
@@ -1212,8 +1223,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 62,
-        "sourceRank": 62,
+        "rank": 63,
+        "sourceRank": 63,
         "code": "8358",
         "name": "金居",
         "market": "TPEx",
@@ -1223,25 +1234,14 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 63,
-        "sourceRank": 63,
+        "rank": 64,
+        "sourceRank": 64,
         "code": "3037",
         "name": "欣興",
         "market": "TWSE",
         "netShares": 2177138,
         "net": "2177138",
         "previousRank": 62,
-        "entryStatus": "not_applicable"
-      },
-      {
-        "rank": 64,
-        "sourceRank": 64,
-        "code": "2344",
-        "name": "華邦電",
-        "market": "TWSE",
-        "netShares": 2124550,
-        "net": "2124550",
-        "previousRank": 66,
         "entryStatus": "not_applicable"
       },
       {
@@ -1269,6 +1269,17 @@
       {
         "rank": 67,
         "sourceRank": 67,
+        "code": "2344",
+        "name": "華邦電",
+        "market": "TWSE",
+        "netShares": 2059550,
+        "net": "2059550",
+        "previousRank": 66,
+        "entryStatus": "not_applicable"
+      },
+      {
+        "rank": 68,
+        "sourceRank": 68,
         "code": "5522",
         "name": "遠雄",
         "market": "TWSE",
@@ -1278,8 +1289,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 68,
-        "sourceRank": 68,
+        "rank": 69,
+        "sourceRank": 69,
         "code": "6271",
         "name": "同欣電",
         "market": "TWSE",
@@ -1289,8 +1300,8 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 69,
-        "sourceRank": 69,
+        "rank": 70,
+        "sourceRank": 70,
         "code": "2377",
         "name": "微星",
         "market": "TWSE",
@@ -1300,25 +1311,14 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 70,
-        "sourceRank": 70,
+        "rank": 71,
+        "sourceRank": 71,
         "code": "1210",
         "name": "大成",
         "market": "TWSE",
         "netShares": 1888000,
         "net": "1888000",
         "previousRank": 86,
-        "entryStatus": "not_applicable"
-      },
-      {
-        "rank": 71,
-        "sourceRank": 71,
-        "code": "3231",
-        "name": "緯創",
-        "market": "TWSE",
-        "netShares": 1764090,
-        "net": "1764090",
-        "previousRank": 35,
         "entryStatus": "not_applicable"
       },
       {
@@ -1566,17 +1566,6 @@
       {
         "rank": 94,
         "sourceRank": 94,
-        "code": "3491",
-        "name": "昇達科",
-        "market": "TPEx",
-        "netShares": 1338861,
-        "net": "1338861",
-        "previousRank": 90,
-        "entryStatus": "not_applicable"
-      },
-      {
-        "rank": 95,
-        "sourceRank": 95,
         "code": "6691",
         "name": "洋基工程",
         "market": "TWSE",
@@ -1586,14 +1575,25 @@
         "entryStatus": "not_applicable"
       },
       {
-        "rank": 96,
-        "sourceRank": 96,
+        "rank": 95,
+        "sourceRank": 95,
         "code": "3149",
         "name": "正達",
         "market": "TWSE",
         "netShares": 1234000,
         "net": "1234000",
         "previousRank": 91,
+        "entryStatus": "not_applicable"
+      },
+      {
+        "rank": 96,
+        "sourceRank": 96,
+        "code": "3491",
+        "name": "昇達科",
+        "market": "TPEx",
+        "netShares": 1229861,
+        "net": "1229861",
+        "previousRank": 90,
         "entryStatus": "not_applicable"
       },
       {
@@ -2634,14 +2634,6 @@
             "netShares": 1616000
           },
           {
-            "code": "1303",
-            "name": "南亞",
-            "market": "TWSE",
-            "buyShares": 1967000,
-            "sellShares": 759100,
-            "netShares": 1207900
-          },
-          {
             "code": "2618",
             "name": "長榮航",
             "market": "TWSE",
@@ -2662,8 +2654,8 @@
             "name": "光寶科",
             "market": "TWSE",
             "buyShares": 838000,
-            "sellShares": 47000,
-            "netShares": 791000
+            "sellShares": 48033,
+            "netShares": 789967
           },
           {
             "code": "2474",
@@ -2672,6 +2664,14 @@
             "buyShares": 806000,
             "sellShares": 24000,
             "netShares": 782000
+          },
+          {
+            "code": "1303",
+            "name": "南亞",
+            "market": "TWSE",
+            "buyShares": 1967000,
+            "sellShares": 1233100,
+            "netShares": 733900
           },
           {
             "code": "2383",
@@ -2826,6 +2826,14 @@
             "netShares": 247000
           },
           {
+            "code": "2345",
+            "name": "智邦",
+            "market": "TWSE",
+            "buyShares": 496000,
+            "sellShares": 252000,
+            "netShares": 244000
+          },
+          {
             "code": "6213",
             "name": "聯茂",
             "market": "TWSE",
@@ -2848,14 +2856,6 @@
             "buyShares": 335000,
             "sellShares": 150000,
             "netShares": 185000
-          },
-          {
-            "code": "2345",
-            "name": "智邦",
-            "market": "TWSE",
-            "buyShares": 415000,
-            "sellShares": 252000,
-            "netShares": 163000
           },
           {
             "code": "3037",
@@ -2886,8 +2886,8 @@
             "name": "台灣大",
             "market": "TWSE",
             "buyShares": 138000,
-            "sellShares": 17000,
-            "netShares": 121000
+            "sellShares": 23833,
+            "netShares": 114167
           },
           {
             "code": "3661",
@@ -2994,14 +2994,6 @@
             "netShares": 27000
           },
           {
-            "code": "2344",
-            "name": "華邦電",
-            "market": "TWSE",
-            "buyShares": 35000,
-            "sellShares": 13000,
-            "netShares": 22000
-          },
-          {
             "code": "6505",
             "name": "台塑化",
             "market": "TWSE",
@@ -3029,9 +3021,9 @@
             "code": "3231",
             "name": "緯創",
             "market": "TWSE",
-            "buyShares": 39000,
+            "buyShares": 1087000,
             "sellShares": 3555000,
-            "netShares": -3516000
+            "netShares": -2468000
           },
           {
             "code": "2368",
@@ -3053,9 +3045,9 @@
             "code": "2330",
             "name": "台積電",
             "market": "TWSE",
-            "buyShares": 284000,
+            "buyShares": 358000,
             "sellShares": 802234,
-            "netShares": -518234
+            "netShares": -444234
           },
           {
             "code": "1102",
@@ -3130,6 +3122,14 @@
             "netShares": -43500
           },
           {
+            "code": "2344",
+            "name": "華邦電",
+            "market": "TWSE",
+            "buyShares": 35000,
+            "sellShares": 78000,
+            "netShares": -43000
+          },
+          {
             "code": "3481",
             "name": "群創",
             "market": "TWSE",
@@ -3198,8 +3198,8 @@
             "name": "穩懋",
             "market": "TPEx",
             "buyShares": 5254000,
-            "sellShares": 2543000,
-            "netShares": 2711000
+            "sellShares": 2915000,
+            "netShares": 2339000
           },
           {
             "code": "3260",
@@ -3222,8 +3222,8 @@
             "name": "昇達科",
             "market": "TPEx",
             "buyShares": 145000,
-            "sellShares": 2312,
-            "netShares": 142688
+            "sellShares": 111312,
+            "netShares": 33688
           },
           {
             "code": "4174",
@@ -9863,22 +9863,22 @@
       "evidenceLevel": "fresh_response",
       "markets": {
         "TWSE": {
-          "rawSha256": "f895da1e6d01d795ca754d0293c9fc17ee22a64d46cefd8e4eab826cb5bcbf58",
-          "evidenceLevel": "fresh_response",
-          "reportedDate": "2026-12-03",
           "market": "TWSE",
-          "retrievedAt": "2026-12-03T11:01:10.715537Z",
-          "requestDate": "2026-12-03",
-          "unit": "shares"
+          "reportedDate": "2026-12-03",
+          "evidenceLevel": "fresh_response",
+          "retrievedAt": "2026-12-03T12:01:26.927516Z",
+          "unit": "shares",
+          "rawSha256": "7cd1aa3bc8e88522e10043f6c7c31c79ecb2ab3b2170c185b41f0cc8c5ecb891",
+          "requestDate": "2026-12-03"
         },
         "TPEx": {
-          "rawSha256": "880dbb01baba5f75b02f73ffd0ed4b2d2029795bda1af2aae0e3c1f711265be3",
-          "evidenceLevel": "fresh_response",
-          "reportedDate": "2026-12-03",
           "market": "TPEx",
-          "retrievedAt": "2026-12-03T11:01:14.675848Z",
-          "requestDate": "2026-12-03",
-          "unit": "shares"
+          "reportedDate": "2026-12-03",
+          "evidenceLevel": "fresh_response",
+          "retrievedAt": "2026-12-03T12:01:29.183093Z",
+          "unit": "shares",
+          "rawSha256": "38be6406ab89d32ed9564751456867aebc47e2ef1549235ca1d6bd70bc96da66",
+          "requestDate": "2026-12-03"
         }
       },
       "sessions": [
@@ -9886,22 +9886,22 @@
           "marketDate": "2026-12-03",
           "markets": {
             "TWSE": {
-              "rawSha256": "f895da1e6d01d795ca754d0293c9fc17ee22a64d46cefd8e4eab826cb5bcbf58",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-03",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:10.715537Z",
-              "requestDate": "2026-12-03",
-              "unit": "shares"
+              "reportedDate": "2026-12-03",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:26.927516Z",
+              "unit": "shares",
+              "rawSha256": "7cd1aa3bc8e88522e10043f6c7c31c79ecb2ab3b2170c185b41f0cc8c5ecb891",
+              "requestDate": "2026-12-03"
             },
             "TPEx": {
-              "rawSha256": "880dbb01baba5f75b02f73ffd0ed4b2d2029795bda1af2aae0e3c1f711265be3",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-03",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:14.675848Z",
-              "requestDate": "2026-12-03",
-              "unit": "shares"
+              "reportedDate": "2026-12-03",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:29.183093Z",
+              "unit": "shares",
+              "rawSha256": "38be6406ab89d32ed9564751456867aebc47e2ef1549235ca1d6bd70bc96da66",
+              "requestDate": "2026-12-03"
             }
           }
         },
@@ -9909,22 +9909,22 @@
           "marketDate": "2026-12-02",
           "markets": {
             "TWSE": {
-              "rawSha256": "a5ffbdfe7520aa5319ca02636437e0db5aa9768c43b5eee5aec636a1f695cdd2",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-02",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:16.201688Z",
-              "requestDate": "2026-12-02",
-              "unit": "shares"
+              "reportedDate": "2026-12-02",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:30.632266Z",
+              "unit": "shares",
+              "rawSha256": "a5ffbdfe7520aa5319ca02636437e0db5aa9768c43b5eee5aec636a1f695cdd2",
+              "requestDate": "2026-12-02"
             },
             "TPEx": {
-              "rawSha256": "b1cbea96b28598b90ef71104f887fae1d62009d4f8aa85fcda229b4420ebe942",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-02",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:19.203115Z",
-              "requestDate": "2026-12-02",
-              "unit": "shares"
+              "reportedDate": "2026-12-02",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:50.059872Z",
+              "unit": "shares",
+              "rawSha256": "b1cbea96b28598b90ef71104f887fae1d62009d4f8aa85fcda229b4420ebe942",
+              "requestDate": "2026-12-02"
             }
           }
         },
@@ -9932,22 +9932,22 @@
           "marketDate": "2026-12-01",
           "markets": {
             "TWSE": {
-              "rawSha256": "0df3049cb7f1bbf1c53372e3899c455c6d0480302b96629f9acfd16d6b443765",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-01",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:21.480094Z",
-              "requestDate": "2026-12-01",
-              "unit": "shares"
+              "reportedDate": "2026-12-01",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:51.212344Z",
+              "unit": "shares",
+              "rawSha256": "0df3049cb7f1bbf1c53372e3899c455c6d0480302b96629f9acfd16d6b443765",
+              "requestDate": "2026-12-01"
             },
             "TPEx": {
-              "rawSha256": "83ed7cc4e691f3f70f9ad63d86745fdeb9a1fb48b70c742cde06a1df2413af81",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-01",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:26.533666Z",
-              "requestDate": "2026-12-01",
-              "unit": "shares"
+              "reportedDate": "2026-12-01",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:53.090120Z",
+              "unit": "shares",
+              "rawSha256": "83ed7cc4e691f3f70f9ad63d86745fdeb9a1fb48b70c742cde06a1df2413af81",
+              "requestDate": "2026-12-01"
             }
           }
         },
@@ -9955,22 +9955,22 @@
           "marketDate": "2026-11-30",
           "markets": {
             "TWSE": {
-              "rawSha256": "f45a03523cf7f88d156dd78d4db0e7babb056074d84f744decd88349183db841",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-30",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:28.110232Z",
-              "requestDate": "2026-11-30",
-              "unit": "shares"
+              "reportedDate": "2026-11-30",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:54.388256Z",
+              "unit": "shares",
+              "rawSha256": "f45a03523cf7f88d156dd78d4db0e7babb056074d84f744decd88349183db841",
+              "requestDate": "2026-11-30"
             },
             "TPEx": {
-              "rawSha256": "331ebe58494d8f4d26860c1967d52d69c542e89b945209ea975e2754f2270c69",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-30",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:29.719097Z",
-              "requestDate": "2026-11-30",
-              "unit": "shares"
+              "reportedDate": "2026-11-30",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:57.526454Z",
+              "unit": "shares",
+              "rawSha256": "331ebe58494d8f4d26860c1967d52d69c542e89b945209ea975e2754f2270c69",
+              "requestDate": "2026-11-30"
             }
           }
         },
@@ -9978,22 +9978,22 @@
           "marketDate": "2026-11-27",
           "markets": {
             "TWSE": {
-              "rawSha256": "d50c84ffe10144ce400854102eb90cb6e51c6e44bb5df7c2c0a4392e163a709b",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-27",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:30.695969Z",
-              "requestDate": "2026-11-27",
-              "unit": "shares"
+              "reportedDate": "2026-11-27",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:01:59.135543Z",
+              "unit": "shares",
+              "rawSha256": "d50c84ffe10144ce400854102eb90cb6e51c6e44bb5df7c2c0a4392e163a709b",
+              "requestDate": "2026-11-27"
             },
             "TPEx": {
-              "rawSha256": "943b7f0e97bdc967b59e234865f3eb1684a383de6b28230bfeaea9323320745f",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-27",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:32.827773Z",
-              "requestDate": "2026-11-27",
-              "unit": "shares"
+              "reportedDate": "2026-11-27",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:10.916618Z",
+              "unit": "shares",
+              "rawSha256": "943b7f0e97bdc967b59e234865f3eb1684a383de6b28230bfeaea9323320745f",
+              "requestDate": "2026-11-27"
             }
           }
         },
@@ -10001,22 +10001,22 @@
           "marketDate": "2026-11-26",
           "markets": {
             "TWSE": {
-              "rawSha256": "976a04b0d0a3531a56a7837db80e2ebdca1442cbc8dd466314f88a318c9a2a0a",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-26",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:33.926620Z",
-              "requestDate": "2026-11-26",
-              "unit": "shares"
+              "reportedDate": "2026-11-26",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:12.361602Z",
+              "unit": "shares",
+              "rawSha256": "976a04b0d0a3531a56a7837db80e2ebdca1442cbc8dd466314f88a318c9a2a0a",
+              "requestDate": "2026-11-26"
             },
             "TPEx": {
-              "rawSha256": "bf88b7544a947acd366f5f70e3c19481cf039cd5dc7618b97b1d70f82d038e4b",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-26",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:35.296035Z",
-              "requestDate": "2026-11-26",
-              "unit": "shares"
+              "reportedDate": "2026-11-26",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:13.827940Z",
+              "unit": "shares",
+              "rawSha256": "bf88b7544a947acd366f5f70e3c19481cf039cd5dc7618b97b1d70f82d038e4b",
+              "requestDate": "2026-11-26"
             }
           }
         },
@@ -10024,22 +10024,22 @@
           "marketDate": "2026-11-25",
           "markets": {
             "TWSE": {
-              "rawSha256": "7dd788dc77e53c99a1fd5bd241132ab0e8a96bd3e197212b21ed0d7f0ef20fe4",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-25",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:36.717461Z",
-              "requestDate": "2026-11-25",
-              "unit": "shares"
+              "reportedDate": "2026-11-25",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:14.870406Z",
+              "unit": "shares",
+              "rawSha256": "7dd788dc77e53c99a1fd5bd241132ab0e8a96bd3e197212b21ed0d7f0ef20fe4",
+              "requestDate": "2026-11-25"
             },
             "TPEx": {
-              "rawSha256": "21e64d24a5d6bc61cb32556ef7fd9a27829adbf22dd271b75db7dbc339b47149",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-25",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:38.151611Z",
-              "requestDate": "2026-11-25",
-              "unit": "shares"
+              "reportedDate": "2026-11-25",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:17.790135Z",
+              "unit": "shares",
+              "rawSha256": "21e64d24a5d6bc61cb32556ef7fd9a27829adbf22dd271b75db7dbc339b47149",
+              "requestDate": "2026-11-25"
             }
           }
         },
@@ -10047,22 +10047,22 @@
           "marketDate": "2026-11-24",
           "markets": {
             "TWSE": {
-              "rawSha256": "004ffdae083fc3c8d059df6511e6b4e70580dcc3439217ec60b7482c305f2e04",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-24",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:39.886105Z",
-              "requestDate": "2026-11-24",
-              "unit": "shares"
+              "reportedDate": "2026-11-24",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:18.851159Z",
+              "unit": "shares",
+              "rawSha256": "004ffdae083fc3c8d059df6511e6b4e70580dcc3439217ec60b7482c305f2e04",
+              "requestDate": "2026-11-24"
             },
             "TPEx": {
-              "rawSha256": "553060c12c209ce993ee183e73e0058aebc825344d9fe8694175c08aadecefc0",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-24",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:40.802528Z",
-              "requestDate": "2026-11-24",
-              "unit": "shares"
+              "reportedDate": "2026-11-24",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:19.728916Z",
+              "unit": "shares",
+              "rawSha256": "553060c12c209ce993ee183e73e0058aebc825344d9fe8694175c08aadecefc0",
+              "requestDate": "2026-11-24"
             }
           }
         },
@@ -10070,22 +10070,22 @@
           "marketDate": "2026-11-23",
           "markets": {
             "TWSE": {
-              "rawSha256": "794f10706d83fa0085d981034b68126420950dfbd127bccb60cd8fb23ed0da8c",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-23",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:41.979387Z",
-              "requestDate": "2026-11-23",
-              "unit": "shares"
+              "reportedDate": "2026-11-23",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:22.659273Z",
+              "unit": "shares",
+              "rawSha256": "794f10706d83fa0085d981034b68126420950dfbd127bccb60cd8fb23ed0da8c",
+              "requestDate": "2026-11-23"
             },
             "TPEx": {
-              "rawSha256": "e718ab0df79087a980ad260329bddbebd898d7548e4d3849b238016539debc64",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-23",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:43.764245Z",
-              "requestDate": "2026-11-23",
-              "unit": "shares"
+              "reportedDate": "2026-11-23",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:33.387009Z",
+              "unit": "shares",
+              "rawSha256": "e718ab0df79087a980ad260329bddbebd898d7548e4d3849b238016539debc64",
+              "requestDate": "2026-11-23"
             }
           }
         },
@@ -10093,22 +10093,22 @@
           "marketDate": "2026-11-20",
           "markets": {
             "TWSE": {
-              "rawSha256": "17f669ccee6e93e8b071761cd4ee23ca8fe6156557175b9fa7d3ea9b9edc3ecb",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-20",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:45.175154Z",
-              "requestDate": "2026-11-20",
-              "unit": "shares"
+              "reportedDate": "2026-11-20",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:36.015064Z",
+              "unit": "shares",
+              "rawSha256": "17f669ccee6e93e8b071761cd4ee23ca8fe6156557175b9fa7d3ea9b9edc3ecb",
+              "requestDate": "2026-11-20"
             },
             "TPEx": {
-              "rawSha256": "e44595bbbf9dadeb68d00a392ebb462f43f0843270534335f26c0c4a772f926c",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-20",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:46.662295Z",
-              "requestDate": "2026-11-20",
-              "unit": "shares"
+              "reportedDate": "2026-11-20",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:40.302270Z",
+              "unit": "shares",
+              "rawSha256": "e44595bbbf9dadeb68d00a392ebb462f43f0843270534335f26c0c4a772f926c",
+              "requestDate": "2026-11-20"
             }
           }
         },
@@ -10116,22 +10116,22 @@
           "marketDate": "2026-11-19",
           "markets": {
             "TWSE": {
-              "rawSha256": "8e08583ddf71974c2fd6138f7690e5022558239386430e7fbc2c3513919a6e9b",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-19",
               "market": "TWSE",
-              "retrievedAt": "2026-12-03T11:01:47.735617Z",
-              "requestDate": "2026-11-19",
-              "unit": "shares"
+              "reportedDate": "2026-11-19",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:42.663163Z",
+              "unit": "shares",
+              "rawSha256": "8e08583ddf71974c2fd6138f7690e5022558239386430e7fbc2c3513919a6e9b",
+              "requestDate": "2026-11-19"
             },
             "TPEx": {
-              "rawSha256": "3460c911a884662f44bf8cc3b30d9734811dacc4307794fc9aa0ceea88f9a1ca",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-11-19",
               "market": "TPEx",
-              "retrievedAt": "2026-12-03T11:01:52.649770Z",
-              "requestDate": "2026-11-19",
-              "unit": "shares"
+              "reportedDate": "2026-11-19",
+              "evidenceLevel": "fresh_response",
+              "retrievedAt": "2026-12-03T12:02:47.614837Z",
+              "unit": "shares",
+              "rawSha256": "3460c911a884662f44bf8cc3b30d9734811dacc4307794fc9aa0ceea88f9a1ca",
+              "requestDate": "2026-11-19"
             }
           }
         }
