@@ -1,12 +1,12 @@
 {
   "marketDate": "2026-12-03",
-  "runId": "enriched-20261203-181050-34b1b53be1",
-  "requestId": "stockscreener:20261203:v1",
-  "sourceGitCommit": "e6cdab023155ef2985b0dbc01349d6a49fcd8748",
-  "actionsRunId": "47082885482",
-  "prepareRunId": "47081719543",
+  "runId": "enriched-20261203-190926-148c931fad",
+  "requestId": "stockscreener:20261203:refresh1",
+  "sourceGitCommit": "7a9c4856a0e382827d1ba5d405a5746db816b630",
+  "actionsRunId": "47092451456",
+  "prepareRunId": "47091688858",
   "prepareRunAttempt": 1,
-  "candidateSha256": "dc182f009d49bea08b07a1e4324d532df81f5b09182d8fe4ed33ffa0f792e799",
+  "candidateSha256": "3a91580170dabbdd71e1b857dab0a88b97fea79b5db893c65f3f9ffbbd8c924e",
   "counts": {
     "not_applicable": 12,
     "available": 62,
