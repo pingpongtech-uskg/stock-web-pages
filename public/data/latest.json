@@ -2,9 +2,9 @@
   "schemaVersion": "1.1",
   "strategyVersion": "quality-growth-v1",
   "formulaVersion": "lohas-linear-3.5y-research-v1",
-  "runId": "enriched-20261208-200601-7e786dc11a",
+  "runId": "enriched-20261208-211026-6e7242325b",
   "marketDate": "2026-12-08",
-  "generatedAt": "2026-12-08T12:06:00+00:00",
+  "generatedAt": "2026-12-08T13:10:25+00:00",
   "nextExpectedUpdateAt": "2026-12-09T11:30:00+00:00",
   "freshness": "degraded",
   "statusMessage": "沿用已取得來源快取重算 100 檔；發布日期為 2026-12-08，個股行情以實際報價日期為準，未再次呼叫外部來源。 資料提醒：資料已照常發布；1 檔個股有資料提醒（4174），例如 4174：投信十日資料不完整。請看個股標示。",
@@ -1520,7 +1520,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.15782978252091104,
+      "slope": 0.15782978298201097,
       "sourceRefs": [
         "FinMind:TaiwanStockInfo",
         "FinMind:TaiwanStockPrice",
@@ -1570,7 +1570,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.9989353225745734
+      "zScore": -1.99893533280647
     },
     {
       "adjustedChangePct": -0.014767932489451477,
@@ -2954,7 +2954,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.15556698886412035,
+      "slope": 0.15556698844360703,
       "sourceRefs": [
         "FinMind:TaiwanStockInfo",
         "FinMind:TaiwanStockPrice",
@@ -2975,7 +2975,7 @@
       "sourceUniverseNetLots": 195.0,
       "sourceUniverseNetShares": 9614123.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 1.6639629189487422
+      "zScore": 1.6639629199865666
     },
     {
       "adjustedChangePct": 0.0,
@@ -4003,7 +4003,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.4529169163105907,
+      "slope": 0.4529169159074078,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -4043,7 +4043,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.14847001511331284
+      "zScore": -0.1484700150337421
     },
     {
       "adjustedChangePct": -0.004672897196261682,
@@ -5080,7 +5080,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 2.4104987808098435,
+      "slope": 2.410498774771566,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -5120,7 +5120,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.5915021042208254
+      "zScore": -0.5915020900468272
     },
     {
       "adjustedChangePct": -0.01593625498007968,
@@ -6135,7 +6135,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.041202860435271535,
+      "slope": 0.04120286056169014,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -6175,7 +6175,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.9390699801956878
+      "zScore": 0.9390699753624763
     },
     {
       "adjustedChangePct": 0.011152416356877323,
@@ -7219,7 +7219,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.40018427051876726,
+      "slope": 0.40018427009713586,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -7230,7 +7230,7 @@
       ],
       "sourceUniverseNetShares": 3982659.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.8089115141143817
+      "zScore": -0.8089115087154863
     },
     {
       "adjustedChangePct": 0.017509727626459144,
@@ -8274,7 +8274,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 3.2666781947983003,
+      "slope": 3.266678198829384,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -8314,7 +8314,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.2301961312747307
+      "zScore": 0.23019612978333046
     },
     {
       "adjustedChangePct": 0.01683941843455491,
@@ -9354,7 +9354,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.04456519068321226,
+      "slope": 0.04456519036332698,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -9394,7 +9394,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.9533609598604457
+      "zScore": -0.9533609509802325
     },
     {
       "adjustedChangePct": -0.007380073800738007,
@@ -10431,7 +10431,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.605343465520316,
+      "slope": 0.6053434635071594,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -10471,7 +10471,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.3371785335185628
+      "zScore": 0.3371785353703007
     },
     {
       "adjustedChangePct": 0.012738853503184714,
@@ -11515,7 +11515,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.09476665154829741,
+      "slope": 0.09476665119453404,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -11555,7 +11555,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.02455632865784396
+      "zScore": 0.02455632555010997
     },
     {
       "adjustedChangePct": 0.013422818791946308,
@@ -12573,7 +12573,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 3.784638382801565,
+      "slope": 3.7846383707315696,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -12584,7 +12584,7 @@
       ],
       "sourceUniverseNetShares": 2649783.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.69667996729246
+      "zScore": 0.6966799726604406
     },
     {
       "adjustedChangePct": -0.05263157894736842,
@@ -13625,7 +13625,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 2.1792020622501544,
+      "slope": 2.179202065233067,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -13665,7 +13665,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.2078376322490318
+      "zScore": -1.2078376255540075
     },
     {
       "adjustedChangePct": 0.03350965935830334,
@@ -15737,7 +15737,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.3820155431816846,
+      "slope": 0.3820155435584061,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -15748,7 +15748,7 @@
       ],
       "sourceUniverseNetShares": 13844917.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 1.9610335094336249
+      "zScore": 1.9610335095782354
     },
     {
       "adjustedChangePct": -0.006993006993006993,
@@ -16763,7 +16763,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.006561941702789169,
+      "slope": -0.006561942401371228,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -16803,7 +16803,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.8509346656210133
+      "zScore": 0.8509346717377699
     },
     {
       "adjustedChangePct": 0.015135151631123311,
@@ -17817,7 +17817,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.013549310950541772,
+      "slope": 0.013549310910719167,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -17857,7 +17857,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 1.1691065710065853
+      "zScore": 1.169106562658068
     },
     {
       "adjustedChangePct": 0.01781970649895178,
@@ -18887,7 +18887,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.44403308321113844,
+      "slope": 0.44403308265485186,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -18927,7 +18927,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.545379729190677
+      "zScore": 0.5453797315921338
     },
     {
       "adjustedChangePct": 0.020202020202020204,
@@ -19964,7 +19964,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.1346327218883612,
+      "slope": 0.1346327222015007,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -20004,7 +20004,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.05565435286684425
+      "zScore": -0.055654353447170894
     },
     {
       "adjustedChangePct": 0.037800687285223365,
@@ -21048,7 +21048,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 2.1805985933384693,
+      "slope": 2.1805985956301046,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -21088,7 +21088,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.1155095575366156
+      "zScore": -1.1155095616020494
     },
     {
       "adjustedChangePct": -0.04,
@@ -22125,7 +22125,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 2.638519118514511,
+      "slope": 2.638519115322292,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -22136,7 +22136,7 @@
       ],
       "sourceUniverseNetShares": 4803270.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.8991997849208786
+      "zScore": -1.8991997849559081
     },
     {
       "adjustedChangePct": 0.025252525252525252,
@@ -23167,7 +23167,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.08094613658423429,
+      "slope": 0.08094613859537839,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -23207,7 +23207,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.7620852909319863
+      "zScore": 0.7620852808241521
     },
     {
       "adjustedChangePct": 0.02774116496928589,
@@ -24248,7 +24248,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.011687569463587554,
+      "slope": 0.011687568315421875,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -24288,7 +24288,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.14882659440158244
+      "zScore": 0.148826633957898
     },
     {
       "adjustedChangePct": 0.01591187270501836,
@@ -25329,7 +25329,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 1.7689855879793657,
+      "slope": 1.7689855934356404,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -25369,7 +25369,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.5698289071739246
+      "zScore": 0.5698289206315763
     },
     {
       "adjustedChangePct": -0.0026042261678287915,
@@ -26401,7 +26401,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.042190868362923975,
+      "slope": 0.04219086867311916,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -26441,7 +26441,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.24388799898622393
+      "zScore": -0.24388799946378584
     },
     {
       "adjustedChangePct": -0.015350877192982455,
@@ -27482,7 +27482,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.2846657407474874,
+      "slope": 0.2846657407421579,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -27522,7 +27522,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.7549566740390272
+      "zScore": -0.754956665631732
     },
     {
       "adjustedChangePct": 0.0,
@@ -28564,7 +28564,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.04884155196348985,
+      "slope": 0.04884155194888015,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -28575,7 +28575,7 @@
       ],
       "sourceUniverseNetShares": 3436545.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.4962980841474794
+      "zScore": -0.49629805831705065
     },
     {
       "adjustedChangePct": 0.0016259914491234756,
@@ -29589,7 +29589,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.03342788681245174,
+      "slope": -0.03342788680738307,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -29600,7 +29600,7 @@
       ],
       "sourceUniverseNetShares": 1329000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.4805572098696297
+      "zScore": 0.480557186949548
     },
     {
       "adjustedChangePct": 0.02742614335889395,
@@ -30637,7 +30637,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.023357631343568858,
+      "slope": 0.023357631220784044,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -30648,7 +30648,7 @@
       ],
       "sourceUniverseNetShares": 1776032.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -2.21947317882863
+      "zScore": -2.219473147963214
     },
     {
       "adjustedChangePct": 0.026022304832713755,
@@ -31686,7 +31686,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.06022027671845698,
+      "slope": 0.060220283427662336,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -31726,7 +31726,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -2.206179289071397
+      "zScore": -2.206179351031397
     },
     {
       "adjustedChangePct": 0.018703241895261846,
@@ -32770,7 +32770,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.5859245433976544,
+      "slope": 0.5859245413512533,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -32781,7 +32781,7 @@
       ],
       "sourceUniverseNetShares": 1251000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.4922641876821712
+      "zScore": -0.49226418485602313
     },
     {
       "adjustedChangePct": -0.009249758454788115,
@@ -33790,7 +33790,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.03906000157949925,
+      "slope": 0.039060001613265546,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -33801,7 +33801,7 @@
       ],
       "sourceUniverseNetShares": 7355700.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.9091756451961435
+      "zScore": 0.9091756458156787
     },
     {
       "adjustedChangePct": 0.007418397458166525,
@@ -34828,7 +34828,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.0352402221495009,
+      "slope": 0.03524022221282201,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -34868,7 +34868,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.07614297652766006
+      "zScore": -0.07614297906757266
     },
     {
       "adjustedChangePct": -0.009036144578313253,
@@ -35901,7 +35901,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.0532582125383202,
+      "slope": 0.05325821243933204,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -35941,7 +35941,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 4.187133696415824
+      "zScore": 4.187133707991177
     },
     {
       "adjustedChangePct": -0.04107836347825559,
@@ -36976,7 +36976,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.030301825405164864,
+      "slope": 0.030301825461376795,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -36987,7 +36987,7 @@
       ],
       "sourceUniverseNetShares": 371799135.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.16201225594919294
+      "zScore": 0.16201225179187417
     },
     {
       "adjustedChangePct": -0.004761904761904762,
@@ -38002,7 +38002,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.04585383416408507,
+      "slope": 0.04585383282159551,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -38042,7 +38042,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.5169134270234415
+      "zScore": 0.5169135480628752
     },
     {
       "adjustedChangePct": 0.016129032258064516,
@@ -39053,7 +39053,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.028174093078271876,
+      "slope": -0.028174094489822075,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -39064,7 +39064,7 @@
       ],
       "sourceUniverseNetShares": 3171952.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.8925210018481483
+      "zScore": -0.8925209994336061
     },
     {
       "adjustedChangePct": -0.0111731843575419,
@@ -40089,7 +40089,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.017013048085020455,
+      "slope": 0.017013048195953527,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -40129,7 +40129,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.7599450493204376
+      "zScore": 0.7599450474320272
     },
     {
       "adjustedChangePct": 0.0,
@@ -41159,7 +41159,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.00016999657059597154,
+      "slope": -0.00016999661146212752,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -41170,7 +41170,7 @@
       ],
       "sourceUniverseNetShares": 45516500.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.5350042137118112
+      "zScore": 0.5350042154754178
     },
     {
       "adjustedChangePct": -0.006868131580221508,
@@ -42202,7 +42202,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.015663671012679757,
+      "slope": 0.015663670995852516,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -42213,7 +42213,7 @@
       ],
       "sourceUniverseNetShares": 367218056.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 1.0250585514030417
+      "zScore": 1.0250585528324612
     },
     {
       "adjustedChangePct": 0.011741728116141187,
@@ -43254,7 +43254,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.00571119233660805,
+      "slope": 0.005711192883390882,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -43294,7 +43294,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.25386519068059693
+      "zScore": -0.2538652373611187
     },
     {
       "adjustedChangePct": -0.01939658397159629,
@@ -44329,7 +44329,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.018215549474401033,
+      "slope": 0.018215549458822325,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -44369,7 +44369,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.08364529091223702
+      "zScore": -0.08364530125511517
     },
     {
       "adjustedChangePct": -0.05142857142857143,
@@ -45406,7 +45406,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 2.2169732950509666,
+      "slope": 2.216973299555822,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -45417,7 +45417,7 @@
       ],
       "sourceUniverseNetShares": 10241044.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.5167110683437394
+      "zScore": -0.5167110710856944
     },
     {
       "adjustedChangePct": -0.011180124223602485,
@@ -46450,7 +46450,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 5.77536583272091,
+      "slope": 5.775365835500032,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -46490,7 +46490,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.03252753657682205
+      "zScore": -0.032527536194680406
     },
     {
       "adjustedChangePct": -0.02097902097902098,
@@ -48605,7 +48605,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.17440824934838292,
+      "slope": 0.1744082518446286,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -48645,7 +48645,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.024221311087754268
+      "zScore": -0.024221325466914936
     },
     {
       "adjustedChangePct": 0.08099173553719008,
@@ -49659,7 +49659,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.2518619486776197,
+      "slope": 0.25186194718266003,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -49699,7 +49699,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 1.91639200005744
+      "zScore": 1.9163920013504125
     },
     {
       "adjustedChangePct": 0.09863945578231292,
@@ -50739,7 +50739,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 1.8066365180985382,
+      "slope": 1.8066365176032992,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -50750,7 +50750,7 @@
       ],
       "sourceUniverseNetShares": 1195885.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.8994290974919658
+      "zScore": 0.899429097724211
     },
     {
       "adjustedChangePct": 0.017391304347826087,
@@ -51764,7 +51764,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.014078118208507018,
+      "slope": -0.014078118071354758,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -51804,7 +51804,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.41965252382992124
+      "zScore": -0.4196525276030182
     },
     {
       "adjustedChangePct": 0.001949362384124851,
@@ -52841,7 +52841,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.0013644713800076633,
+      "slope": -0.001364471555696728,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -52881,7 +52881,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.7910721376140236
+      "zScore": -0.7910721221971939
     },
     {
       "adjustedChangePct": -0.00467282611563263,
@@ -53894,7 +53894,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.0014410113640280988,
+      "slope": -0.0014410113297773032,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -53905,7 +53905,7 @@
       ],
       "sourceUniverseNetShares": 4870156.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.2439420058692425
+      "zScore": -1.2439420092064786
     },
     {
       "adjustedChangePct": 0.02531645569620253,
@@ -54943,7 +54943,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.15902312541877012,
+      "slope": 0.15902312501036944,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -54983,7 +54983,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.8672123559959879
+      "zScore": -0.8672123486789642
     },
     {
       "adjustedChangePct": -0.005859375,
@@ -56020,7 +56020,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.6180932968819808,
+      "slope": 0.6180932962089657,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -56031,7 +56031,7 @@
       ],
       "sourceUniverseNetShares": 1826293.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.9766162198212263
+      "zScore": -1.9766162198982955
     },
     {
       "adjustedChangePct": 0.020665936662359694,
@@ -57063,7 +57063,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.09090390028800464,
+      "slope": 0.09090390070702715,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -57103,7 +57103,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.3931696216512983
+      "zScore": -0.3931696234013756
     },
     {
       "adjustedChangePct": 0.006884708027265697,
@@ -59187,7 +59187,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.011917005433997055,
+      "slope": -0.011917005048274955,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -59198,7 +59198,7 @@
       ],
       "sourceUniverseNetShares": 5537000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.8781034020105372
+      "zScore": 0.8781033834025246
     },
     {
       "adjustedChangePct": -0.008391587050644668,
@@ -60236,7 +60236,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.030673919463411605,
+      "slope": 0.03067391953959074,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -60276,7 +60276,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.0581222819575384
+      "zScore": -1.0581222911259434
     },
     {
       "adjustedChangePct": -0.0064516129032258064,
@@ -61309,7 +61309,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.2751652167666369,
+      "slope": 0.2751652166628037,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -61349,7 +61349,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -3.0883440001687714
+      "zScore": -3.0883439963007024
     },
     {
       "adjustedChangePct": 0.005780369125999898,
@@ -62386,7 +62386,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.018909349499433688,
+      "slope": 0.018909349666476196,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -62426,7 +62426,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.0761973538777945
+      "zScore": -1.0761973721566807
     },
     {
       "adjustedChangePct": 0.03495433610472816,
@@ -63468,7 +63468,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.0373909525849438,
+      "slope": 0.037390952583602095,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -63508,7 +63508,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.22458807655636803
+      "zScore": -0.2245880765030641
     },
     {
       "adjustedChangePct": 0.02433090114661822,
@@ -64517,7 +64517,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.009207925706994111,
+      "slope": 0.009207925562322701,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -64557,7 +64557,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.4870586336520923
+      "zScore": 0.487058640371374
     },
     {
       "adjustedChangePct": -0.04310344827586207,
@@ -65599,7 +65599,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.16443101661820808,
+      "slope": 0.164431016556825,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -65610,7 +65610,7 @@
       ],
       "sourceUniverseNetShares": 3543612.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.40225211582135906
+      "zScore": -0.4022521152142576
     },
     {
       "adjustedChangePct": 0.06060606060606061,
@@ -66646,7 +66646,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.3067429557344025,
+      "slope": 0.3067429563855776,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -66686,7 +66686,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.1018965506902925
+      "zScore": 0.10189654820721591
     },
     {
       "adjustedChangePct": 0.03225806451612903,
@@ -67721,7 +67721,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.22850245297144295,
+      "slope": 0.22850245350600135,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -67761,7 +67761,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.49791859258844207
+      "zScore": 0.49791859038999053
     },
     {
       "adjustedChangePct": 0.008333297002883185,
@@ -68776,7 +68776,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.026960171799865665,
+      "slope": 0.02696017193768878,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -68816,7 +68816,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 1.4052115902320061
+      "zScore": 1.4052116061632476
     },
     {
       "adjustedChangePct": -0.024861878453038673,
@@ -69854,7 +69854,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.2898540528772027,
+      "slope": 0.2898540527086321,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -69865,7 +69865,7 @@
       ],
       "sourceUniverseNetShares": 2887629.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -2.2585404655677617
+      "zScore": -2.258540467019054
     },
     {
       "adjustedChangePct": -0.038461538461538464,
@@ -70895,7 +70895,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.7644692023893009,
+      "slope": 0.7644692002738018,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -70935,7 +70935,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.33790683538780714
+      "zScore": -0.33790683156389817
     },
     {
       "adjustedChangePct": 0.04979248284632761,
@@ -71946,7 +71946,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.008940018704302667,
+      "slope": 0.00894001915219052,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -71957,7 +71957,7 @@
       ],
       "sourceUniverseNetShares": 3060000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 8.138230046007099
+      "zScore": 8.138229929984334
     },
     {
       "adjustedChangePct": 0.020460358056265986,
@@ -72966,7 +72966,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.16242285782479024,
+      "slope": 0.16242285801296463,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -73006,7 +73006,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 1.002079822292885
+      "zScore": 1.0020798299991829
     },
     {
       "adjustedChangePct": -0.0014555819295950113,
@@ -74015,7 +74015,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.10526457026740493,
+      "slope": -0.10526457039069288,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -74026,7 +74026,7 @@
       ],
       "sourceUniverseNetShares": 1703657.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 1.0048788808487181
+      "zScore": 1.004878884984053
     },
     {
       "adjustedChangePct": 0.014492753623188406,
@@ -75071,7 +75071,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.017864555248376657,
+      "slope": 0.017864555654242994,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -75111,7 +75111,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.8475314402274898
+      "zScore": -1.8475313980346535
     },
     {
       "adjustedChangePct": 0.02469131732528502,
@@ -76149,7 +76149,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.020523104069757284,
+      "slope": 0.02052310398109282,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -76189,7 +76189,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.34270198002208746
+      "zScore": -0.34270197929145263
     },
     {
       "adjustedChangePct": 0.00815660695306684,
@@ -77218,7 +77218,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.05355311726152433,
+      "slope": 0.05355311737098525,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -77229,7 +77229,7 @@
       ],
       "sourceUniverseNetShares": 11519373.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.6176766739834432
+      "zScore": 0.6176766710827288
     },
     {
       "adjustedChangePct": 0.02798507542354172,
@@ -78240,7 +78240,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.12135890251374849,
+      "slope": -0.12135890309172602,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -78251,7 +78251,7 @@
       ],
       "sourceUniverseNetShares": 5026000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.0532548517187248
+      "zScore": -1.0532548517051035
     },
     {
       "adjustedChangePct": 0.010100984153336955,
@@ -79265,7 +79265,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.004184521780483004,
+      "slope": 0.004184522111064676,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -79276,7 +79276,7 @@
       ],
       "sourceUniverseNetShares": 2350000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 3.729631150077217
+      "zScore": 3.729631145755448
     },
     {
       "adjustedChangePct": 0.008680555555555556,
@@ -80316,7 +80316,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.5271457333281685,
+      "slope": 0.5271457331614987,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -80327,7 +80327,7 @@
       ],
       "sourceUniverseNetShares": 2965600.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.0749071429841806
+      "zScore": -1.0749071422133802
     },
     {
       "adjustedChangePct": 0.03817741650275682,
@@ -81357,7 +81357,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.009376345853034986,
+      "slope": 0.009376346070876009,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -81397,7 +81397,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.09837639577330555
+      "zScore": 0.09837639045645598
     },
     {
       "adjustedChangePct": 0.05030492573958899,
@@ -82440,7 +82440,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.01612416484921813,
+      "slope": 0.016124164812656615,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -82451,7 +82451,7 @@
       ],
       "sourceUniverseNetShares": 2106000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.4536310655251965
+      "zScore": -1.4536310261543188
     },
     {
       "adjustedChangePct": 0.0653061224489796,
@@ -83460,7 +83460,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.06019023345906441,
+      "slope": -0.06019023561719995,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -83500,7 +83500,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.6252756306725062
+      "zScore": 0.6252756435634829
     },
     {
       "adjustedChangePct": -0.011627919502791604,
@@ -85588,7 +85588,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.007242195617917467,
+      "slope": 0.007242195853750407,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -85599,7 +85599,7 @@
       ],
       "sourceUniverseNetShares": 2539000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -1.9446008378599382
+      "zScore": -1.944600897360667
     },
     {
       "adjustedChangePct": 0.008955201106284982,
@@ -86614,7 +86614,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.013744234311581302,
+      "slope": 0.01374423420819533,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -86654,7 +86654,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 3.113986570647722
+      "zScore": 3.1139866081118006
     },
     {
       "adjustedChangePct": -0.026515151515151516,
@@ -87663,7 +87663,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.42840329508747854,
+      "slope": 0.42840329545506894,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -87703,7 +87703,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 1.520196325069873
+      "zScore": 1.5201963249563846
     },
     {
       "adjustedChangePct": 0.019762845452493953,
@@ -88738,7 +88738,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.010856256865822799,
+      "slope": 0.010856256808185307,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -88749,7 +88749,7 @@
       ],
       "sourceUniverseNetShares": 1577700.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.27481953641250423
+      "zScore": -0.27481952699785156
     },
     {
       "adjustedChangePct": 0.004424778761061947,
@@ -89763,7 +89763,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.14118416002144826,
+      "slope": 0.14118416011923446,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -89774,7 +89774,7 @@
       ],
       "sourceUniverseNetShares": 4047000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.287149203912145
+      "zScore": 0.28714920252537857
     },
     {
       "adjustedChangePct": 0.012738841509227893,
@@ -90817,7 +90817,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.01050318608027189,
+      "slope": 0.010503185959602125,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -90828,7 +90828,7 @@
       ],
       "sourceUniverseNetShares": 2082116.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -3.579141381352731
+      "zScore": -3.5791413949973396
     },
     {
       "adjustedChangePct": -0.04297325219296361,
@@ -92865,7 +92865,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.01362034423008685,
+      "slope": 0.013620344140397471,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -92876,7 +92876,7 @@
       ],
       "sourceUniverseNetShares": 4925100.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.95302535354679
+      "zScore": 0.9530253581675414
     },
     {
       "adjustedChangePct": -0.008888888888888889,
@@ -93884,7 +93884,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.10328362344510583,
+      "slope": 0.1032836232944247,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -93895,7 +93895,7 @@
       ],
       "sourceUniverseNetShares": 996000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": 0.43090874028479503
+      "zScore": 0.43090874230443255
     },
     {
       "adjustedChangePct": 0.012605042016806723,
@@ -94920,7 +94920,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 1.2291932426439058,
+      "slope": 1.229193242230511,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -94960,7 +94960,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.5788429145088339
+      "zScore": 0.5788429147967054
     },
     {
       "adjustedChangePct": -0.052690582959641255,
@@ -96003,7 +96003,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 6.821223989659903,
+      "slope": 6.821223993251504,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -96014,7 +96014,7 @@
       ],
       "sourceUniverseNetShares": 1155528.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.4548397811672667
+      "zScore": -0.4548397825356587
     },
     {
       "adjustedChangePct": 0.011928475107734864,
@@ -97028,7 +97028,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.014167852067781154,
+      "slope": -0.014167851516898661,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -97068,7 +97068,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.1929121526177122
+      "zScore": -0.19291217096227023
     },
     {
       "adjustedChangePct": -0.008534850640113799,
@@ -98106,7 +98106,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 8.14127315423371,
+      "slope": 8.141273151364844,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -98146,7 +98146,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.4403711239228723
+      "zScore": -1.4403711255323637
     },
     {
       "adjustedChangePct": 0.043731778425655975,
@@ -99175,7 +99175,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.12599593344285961,
+      "slope": 0.12599593403089993,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -99215,7 +99215,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.3276126257636689
+      "zScore": 0.3276126205601593
     },
     {
       "adjustedChangePct": 0.030303030303030304,
@@ -100243,7 +100243,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.43588883136138845,
+      "slope": 0.43588883192356365,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -100254,7 +100254,7 @@
       ],
       "sourceUniverseNetShares": 1019100.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -3.7762578638961894
+      "zScore": -3.776257872642331
     },
     {
       "adjustedChangePct": 0.0425139208249336,
@@ -101257,7 +101257,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.005423959050879923,
+      "slope": -0.005423959397934774,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -101268,7 +101268,7 @@
       ],
       "sourceUniverseNetShares": 1141000.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -0.44044400867260636
+      "zScore": -0.4404439758283385
     },
     {
       "adjustedChangePct": 0.0651408593774293,
@@ -102267,7 +102267,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.07010516409840872,
+      "slope": 0.0701051640537597,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -102278,7 +102278,7 @@
       ],
       "sourceUniverseNetShares": 2054200.0,
       "ttmOperatingProfitGrowth": null,
-      "zScore": -2.6631874611062463
+      "zScore": -2.663187434899168
     },
     {
       "adjustedChangePct": 0.020558025803934864,
@@ -103277,7 +103277,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 0.0686732655438942,
+      "slope": 0.06867326574077105,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -103317,7 +103317,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -0.14163965529660824
+      "zScore": -0.14163965911492293
     },
     {
       "adjustedChangePct": 0.02658485064407534,
@@ -104318,7 +104318,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": -0.10599549506055388,
+      "slope": -0.10599549504885121,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -104358,7 +104358,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.17157095257373367
+      "zScore": 0.17157095001739955
     },
     {
       "adjustedChangePct": 0.03508771929824561,
@@ -105358,7 +105358,7 @@
       ],
       "sector": "",
       "signalState": "值得研究",
-      "slope": 0.46073875316683854,
+      "slope": 0.46073873975454005,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -105398,7 +105398,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": 0.5857486094354551
+      "zScore": 0.5857486421615988
     },
     {
       "adjustedChangePct": -0.003257328990228013,
@@ -106398,7 +106398,7 @@
       ],
       "sector": "",
       "signalState": "低位觀察",
-      "slope": 1.3072683326736492,
+      "slope": 1.3072683275536958,
       "sourceRefs": [
         "YahooFinance:chart.adjclose (yfinance-compatible fallback)",
         "yfinance:Ticker.financials/cashflow/balance_sheet",
@@ -106438,7 +106438,7 @@
           "FinMind:TaiwanStockFinancialStatements"
         ]
       },
-      "zScore": -1.557600732339363
+      "zScore": -1.5576007202328692
     }
   ],
   "rankings": {
@@ -106493,8 +106493,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": 0.3371785335185628,
-        "slope": 0.605343465520316,
+        "zScore": 0.3371785353703007,
+        "slope": 0.6053434635071594,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -106684,8 +106684,8 @@
         "growthValuationStatus": "available",
         "growthValuationReason": "可用的總報酬本益比（本站整理）",
         "priceBasis": "adjusted",
-        "zScore": -1.4536310655251965,
-        "slope": 0.01612416484921813,
+        "zScore": -1.4536310261543188,
+        "slope": 0.016124164812656615,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -106876,8 +106876,8 @@
         "growthValuationStatus": "available",
         "growthValuationReason": "可用的總報酬本益比（本站整理）",
         "priceBasis": "adjusted",
-        "zScore": -1.1155095575366156,
-        "slope": 2.1805985933384693,
+        "zScore": -1.1155095616020494,
+        "slope": 2.1805985956301046,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107072,8 +107072,8 @@
         "growthValuationStatus": "available",
         "growthValuationReason": "可用的總報酬本益比（本站整理）",
         "priceBasis": "adjusted",
-        "zScore": 0.2301961312747307,
-        "slope": 3.2666781947983003,
+        "zScore": 0.23019612978333046,
+        "slope": 3.266678198829384,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107268,8 +107268,8 @@
         "growthValuationStatus": "available",
         "growthValuationReason": "可用的總報酬本益比（本站整理）",
         "priceBasis": "adjusted",
-        "zScore": -0.25386519068059693,
-        "slope": 0.00571119233660805,
+        "zScore": -0.2538652373611187,
+        "slope": 0.005711192883390882,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107460,8 +107460,8 @@
         "growthValuationStatus": "available",
         "growthValuationReason": "可用的總報酬本益比（本站整理）",
         "priceBasis": "adjusted",
-        "zScore": -2.206179289071397,
-        "slope": 0.06022027671845698,
+        "zScore": -2.206179351031397,
+        "slope": 0.060220283427662336,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107553,7 +107553,7 @@
         "code": "3211",
         "name": "順達",
         "sector": "",
-        "value": -3.7762578638961894,
+        "value": -3.776257872642331,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -107596,8 +107596,8 @@
         "valuePrice066": null,
         "currentPrice": 187.0,
         "priceBasis": "adjusted",
-        "zScore": -3.7762578638961894,
-        "slope": 0.43588883136138845,
+        "zScore": -3.776257872642331,
+        "slope": 0.43588883192356365,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107679,7 +107679,7 @@
         "code": "2812",
         "name": "台中銀",
         "sector": "",
-        "value": -3.579141381352731,
+        "value": -3.5791413949973396,
         "valueLabel": "",
         "status": "fail",
         "growthHealth": {
@@ -107722,8 +107722,8 @@
         "valuePrice066": null,
         "currentPrice": 15.899999618530273,
         "priceBasis": "adjusted",
-        "zScore": -3.579141381352731,
-        "slope": 0.01050318608027189,
+        "zScore": -3.5791413949973396,
+        "slope": 0.010503185959602125,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107819,7 +107819,7 @@
         "code": "8028",
         "name": "昇陽半導體",
         "sector": "",
-        "value": -3.0883440001687714,
+        "value": -3.0883439963007024,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -107869,8 +107869,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -3.0883440001687714,
-        "slope": 0.2751652167666369,
+        "zScore": -3.0883439963007024,
+        "slope": 0.2751652166628037,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -107960,7 +107960,7 @@
         "code": "3706",
         "name": "神達",
         "sector": "",
-        "value": -2.6631874611062463,
+        "value": -2.663187434899168,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -108003,8 +108003,8 @@
         "valuePrice066": null,
         "currentPrice": 60.5,
         "priceBasis": "adjusted",
-        "zScore": -2.6631874611062463,
-        "slope": 0.07010516409840872,
+        "zScore": -2.663187434899168,
+        "slope": 0.0701051640537597,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108056,7 +108056,7 @@
         "code": "2449",
         "name": "京元電子",
         "sector": "",
-        "value": -2.2585404655677617,
+        "value": -2.258540467019054,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -108099,8 +108099,8 @@
         "valuePrice066": null,
         "currentPrice": 176.5,
         "priceBasis": "adjusted",
-        "zScore": -2.2585404655677617,
-        "slope": 0.2898540528772027,
+        "zScore": -2.258540467019054,
+        "slope": 0.2898540527086321,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108196,7 +108196,7 @@
         "code": "6005",
         "name": "群益證",
         "sector": "",
-        "value": -2.21947317882863,
+        "value": -2.219473147963214,
         "valueLabel": "",
         "status": "fail",
         "growthHealth": {
@@ -108239,8 +108239,8 @@
         "valuePrice066": null,
         "currentPrice": 24.350000381469727,
         "priceBasis": "adjusted",
-        "zScore": -2.21947317882863,
-        "slope": 0.023357631343568858,
+        "zScore": -2.219473147963214,
+        "slope": 0.023357631220784044,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108330,7 +108330,7 @@
         "code": "3596",
         "name": "智易",
         "sector": "",
-        "value": -2.206179289071397,
+        "value": -2.206179351031397,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -108380,8 +108380,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -2.206179289071397,
-        "slope": 0.06022027671845698,
+        "zScore": -2.206179351031397,
+        "slope": 0.060220283427662336,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108471,7 +108471,7 @@
         "code": "2382",
         "name": "廣達",
         "sector": "",
-        "value": -1.9989353225745734,
+        "value": -1.99893533280647,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -108521,8 +108521,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.9989353225745734,
-        "slope": 0.15782978252091104,
+        "zScore": -1.99893533280647,
+        "slope": 0.15782978298201097,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108618,7 +108618,7 @@
         "code": "1519",
         "name": "華城",
         "sector": "",
-        "value": -1.9766162198212263,
+        "value": -1.9766162198982955,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -108661,8 +108661,8 @@
         "valuePrice066": null,
         "currentPrice": 509.0,
         "priceBasis": "adjusted",
-        "zScore": -1.9766162198212263,
-        "slope": 0.6180932968819808,
+        "zScore": -1.9766162198982955,
+        "slope": 0.6180932962089657,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108752,7 +108752,7 @@
         "code": "2889",
         "name": "國票金",
         "sector": "",
-        "value": -1.9446008378599382,
+        "value": -1.944600897360667,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -108795,8 +108795,8 @@
         "valuePrice066": null,
         "currentPrice": 14.149999618530273,
         "priceBasis": "adjusted",
-        "zScore": -1.9446008378599382,
-        "slope": 0.007242195617917467,
+        "zScore": -1.944600897360667,
+        "slope": 0.007242195853750407,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -108889,7 +108889,7 @@
         "code": "3665",
         "name": "貿聯-KY",
         "sector": "",
-        "value": -1.8991997849208786,
+        "value": -1.8991997849559081,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -108932,8 +108932,8 @@
         "valuePrice066": null,
         "currentPrice": 1440.0,
         "priceBasis": "adjusted",
-        "zScore": -1.8991997849208786,
-        "slope": 2.638519118514511,
+        "zScore": -1.8991997849559081,
+        "slope": 2.638519115322292,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109023,7 +109023,7 @@
         "code": "2458",
         "name": "義隆",
         "sector": "",
-        "value": -1.8475314402274898,
+        "value": -1.8475313980346535,
         "valueLabel": "",
         "status": "fail",
         "growthHealth": {
@@ -109073,8 +109073,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.8475314402274898,
-        "slope": 0.017864555248376657,
+        "zScore": -1.8475313980346535,
+        "slope": 0.017864555654242994,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109170,7 +109170,7 @@
         "code": "3533",
         "name": "嘉澤",
         "sector": "",
-        "value": -1.557600732339363,
+        "value": -1.5576007202328692,
         "valueLabel": "",
         "status": "fail",
         "growthHealth": {
@@ -109220,8 +109220,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.557600732339363,
-        "slope": 1.3072683326736492,
+        "zScore": -1.5576007202328692,
+        "slope": 1.3072683275536958,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109273,7 +109273,7 @@
         "code": "1319",
         "name": "東陽",
         "sector": "",
-        "value": -1.4536310655251965,
+        "value": -1.4536310261543188,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -109316,8 +109316,8 @@
         "valuePrice066": null,
         "currentPrice": 68.9000015258789,
         "priceBasis": "adjusted",
-        "zScore": -1.4536310655251965,
-        "slope": 0.01612416484921813,
+        "zScore": -1.4536310261543188,
+        "slope": 0.016124164812656615,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109410,7 +109410,7 @@
         "code": "6515",
         "name": "穎崴",
         "sector": "",
-        "value": -1.4403711239228723,
+        "value": -1.4403711255323637,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -109460,8 +109460,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.4403711239228723,
-        "slope": 8.14127315423371,
+        "zScore": -1.4403711255323637,
+        "slope": 8.141273151364844,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109551,7 +109551,7 @@
         "code": "6805",
         "name": "富世達",
         "sector": "",
-        "value": -1.2078376322490318,
+        "value": -1.2078376255540075,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -109601,8 +109601,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.2078376322490318,
-        "slope": 2.1792020622501544,
+        "zScore": -1.2078376255540075,
+        "slope": 2.179202065233067,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109695,7 +109695,7 @@
         "code": "2345",
         "name": "智邦",
         "sector": "",
-        "value": -1.1155095575366156,
+        "value": -1.1155095616020494,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -109745,8 +109745,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.1155095575366156,
-        "slope": 2.1805985933384693,
+        "zScore": -1.1155095616020494,
+        "slope": 2.1805985956301046,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109842,7 +109842,7 @@
         "code": "3033",
         "name": "威健",
         "sector": "",
-        "value": -1.0761973538777945,
+        "value": -1.0761973721566807,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -109892,8 +109892,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0761973538777945,
-        "slope": 0.018909349499433688,
+        "zScore": -1.0761973721566807,
+        "slope": 0.018909349666476196,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -109983,7 +109983,7 @@
         "code": "8358",
         "name": "金居",
         "sector": "",
-        "value": -1.0749071429841806,
+        "value": -1.0749071422133802,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -110026,8 +110026,8 @@
         "valuePrice066": null,
         "currentPrice": 290.5,
         "priceBasis": "adjusted",
-        "zScore": -1.0749071429841806,
-        "slope": 0.5271457333281685,
+        "zScore": -1.0749071422133802,
+        "slope": 0.5271457331614987,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110117,7 +110117,7 @@
         "code": "2347",
         "name": "聯強",
         "sector": "",
-        "value": -1.0581222819575384,
+        "value": -1.0581222911259434,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -110167,8 +110167,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0581222819575384,
-        "slope": 0.030673919463411605,
+        "zScore": -1.0581222911259434,
+        "slope": 0.03067391953959074,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110264,7 +110264,7 @@
         "code": "3702",
         "name": "大聯大",
         "sector": "",
-        "value": -0.9533609598604457,
+        "value": -0.9533609509802325,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -110314,8 +110314,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.9533609598604457,
-        "slope": 0.04456519068321226,
+        "zScore": -0.9533609509802325,
+        "slope": 0.04456519036332698,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110408,7 +110408,7 @@
         "code": "2316",
         "name": "楠梓電",
         "sector": "",
-        "value": -0.8672123559959879,
+        "value": -0.8672123486789642,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -110458,8 +110458,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.8672123559959879,
-        "slope": 0.15902312541877012,
+        "zScore": -0.8672123486789642,
+        "slope": 0.15902312501036944,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110549,7 +110549,7 @@
         "code": "3260",
         "name": "威剛",
         "sector": "",
-        "value": -0.8089115141143817,
+        "value": -0.8089115087154863,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -110592,8 +110592,8 @@
         "valuePrice066": null,
         "currentPrice": 272.0,
         "priceBasis": "adjusted",
-        "zScore": -0.8089115141143817,
-        "slope": 0.40018427051876726,
+        "zScore": -0.8089115087154863,
+        "slope": 0.40018427009713586,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110686,7 +110686,7 @@
         "code": "2451",
         "name": "創見",
         "sector": "",
-        "value": -0.7549566740390272,
+        "value": -0.754956665631732,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -110736,8 +110736,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.7549566740390272,
-        "slope": 0.2846657407474874,
+        "zScore": -0.754956665631732,
+        "slope": 0.2846657407421579,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110830,7 +110830,7 @@
         "code": "2330",
         "name": "台積電",
         "sector": "",
-        "value": -0.5915021042208254,
+        "value": -0.5915020900468272,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -110880,8 +110880,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.5915021042208254,
-        "slope": 2.4104987808098435,
+        "zScore": -0.5915020900468272,
+        "slope": 2.410498774771566,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -110977,7 +110977,7 @@
         "code": "8299",
         "name": "群聯",
         "sector": "",
-        "value": -0.5167110683437394,
+        "value": -0.5167110710856944,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -111020,8 +111020,8 @@
         "valuePrice066": null,
         "currentPrice": 1660.0,
         "priceBasis": "adjusted",
-        "zScore": -0.5167110683437394,
-        "slope": 2.2169732950509666,
+        "zScore": -0.5167110710856944,
+        "slope": 2.216973299555822,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -111111,7 +111111,7 @@
         "code": "2474",
         "name": "可成",
         "sector": "",
-        "value": -0.4962980841474794,
+        "value": -0.49629805831705065,
         "valueLabel": "",
         "status": "fail",
         "growthHealth": {
@@ -111154,8 +111154,8 @@
         "valuePrice066": null,
         "currentPrice": 198.5,
         "priceBasis": "adjusted",
-        "zScore": -0.4962980841474794,
-        "slope": 0.04884155196348985,
+        "zScore": -0.49629805831705065,
+        "slope": 0.04884155194888015,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -111251,7 +111251,7 @@
         "code": "3293",
         "name": "鈊象",
         "sector": "",
-        "value": -0.4922641876821712,
+        "value": -0.49226418485602313,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -111294,8 +111294,8 @@
         "valuePrice066": null,
         "currentPrice": 817.0,
         "priceBasis": "adjusted",
-        "zScore": -0.4922641876821712,
-        "slope": 0.5859245433976544,
+        "zScore": -0.49226418485602313,
+        "slope": 0.5859245413512533,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -111388,7 +111388,7 @@
         "code": "6223",
         "name": "旺矽",
         "sector": "",
-        "value": -0.4548397811672667,
+        "value": -0.4548397825356587,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -111431,8 +111431,8 @@
         "valuePrice066": null,
         "currentPrice": 4225.0,
         "priceBasis": "adjusted",
-        "zScore": -0.4548397811672667,
-        "slope": 6.821223989659903,
+        "zScore": -0.4548397825356587,
+        "slope": 6.821223993251504,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -111525,7 +111525,7 @@
         "code": "2344",
         "name": "華邦電",
         "sector": "",
-        "value": -0.40225211582135906,
+        "value": -0.4022521152142576,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -111568,8 +111568,8 @@
         "valuePrice066": null,
         "currentPrice": 111.0,
         "priceBasis": "adjusted",
-        "zScore": -0.40225211582135906,
-        "slope": 0.16443101661820808,
+        "zScore": -0.4022521152142576,
+        "slope": 0.164431016556825,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -111659,7 +111659,7 @@
         "code": "2303",
         "name": "聯電",
         "sector": "",
-        "value": -0.3931696216512983,
+        "value": -0.3931696234013756,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -111709,8 +111709,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.3931696216512983,
-        "slope": 0.09090390028800464,
+        "zScore": -0.3931696234013756,
+        "slope": 0.09090390070702715,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -111929,7 +111929,7 @@
         "code": "2609",
         "name": "陽明",
         "sector": "",
-        "value": -0.34270198002208746,
+        "value": -0.34270197929145263,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -111979,8 +111979,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.34270198002208746,
-        "slope": 0.020523104069757284,
+        "zScore": -0.34270197929145263,
+        "slope": 0.02052310398109282,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112076,7 +112076,7 @@
         "code": "3189",
         "name": "景碩",
         "sector": "",
-        "value": -0.33790683538780714,
+        "value": -0.33790683156389817,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -112126,8 +112126,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.33790683538780714,
-        "slope": 0.7644692023893009,
+        "zScore": -0.33790683156389817,
+        "slope": 0.7644692002738018,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112215,7 +112215,7 @@
         "code": "2542",
         "name": "興富發",
         "sector": "",
-        "value": -0.27481953641250423,
+        "value": -0.27481952699785156,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -112258,8 +112258,8 @@
         "valuePrice066": null,
         "currentPrice": 38.70000076293945,
         "priceBasis": "adjusted",
-        "zScore": -0.27481953641250423,
-        "slope": 0.010856256865822799,
+        "zScore": -0.27481952699785156,
+        "slope": 0.010856256808185307,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112352,7 +112352,7 @@
         "code": "1210",
         "name": "大成",
         "sector": "",
-        "value": -0.25386519068059693,
+        "value": -0.2538652373611187,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -112402,8 +112402,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.25386519068059693,
-        "slope": 0.00571119233660805,
+        "zScore": -0.2538652373611187,
+        "slope": 0.005711192883390882,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112496,7 +112496,7 @@
         "code": "8112",
         "name": "至上",
         "sector": "",
-        "value": -0.24388799898622393,
+        "value": -0.24388799946378584,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -112546,8 +112546,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.24388799898622393,
-        "slope": 0.042190868362923975,
+        "zScore": -0.24388799946378584,
+        "slope": 0.04219086867311916,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112637,7 +112637,7 @@
         "code": "3481",
         "name": "群創",
         "sector": "",
-        "value": -0.22458807655636803,
+        "value": -0.2245880765030641,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -112687,8 +112687,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.22458807655636803,
-        "slope": 0.0373909525849438,
+        "zScore": -0.2245880765030641,
+        "slope": 0.037390952583602095,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112781,7 +112781,7 @@
         "code": "4958",
         "name": "臻鼎-KY",
         "sector": "",
-        "value": -0.14847001511331284,
+        "value": -0.1484700150337421,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -112831,8 +112831,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.14847001511331284,
-        "slope": 0.4529169163105907,
+        "zScore": -0.1484700150337421,
+        "slope": 0.4529169159074078,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -112920,7 +112920,7 @@
         "code": "1727",
         "name": "中華化",
         "sector": "",
-        "value": -0.14163965529660824,
+        "value": -0.14163965911492293,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -112970,8 +112970,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.14163965529660824,
-        "slope": 0.0686732655438942,
+        "zScore": -0.14163965911492293,
+        "slope": 0.06867326574077105,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113023,7 +113023,7 @@
         "code": "2886",
         "name": "兆豐金",
         "sector": "",
-        "value": -0.08364529091223702,
+        "value": -0.08364530125511517,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -113073,8 +113073,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.08364529091223702,
-        "slope": 0.018215549474401033,
+        "zScore": -0.08364530125511517,
+        "slope": 0.018215549458822325,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113161,7 +113161,7 @@
         "code": "2606",
         "name": "裕民",
         "sector": "",
-        "value": -0.07614297652766006,
+        "value": -0.07614297906757266,
         "valueLabel": "",
         "status": "unknown",
         "growthHealth": {
@@ -113211,8 +113211,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.07614297652766006,
-        "slope": 0.0352402221495009,
+        "zScore": -0.07614297906757266,
+        "slope": 0.03524022221282201,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113297,7 +113297,7 @@
         "code": "6285",
         "name": "啟碁",
         "sector": "",
-        "value": -0.05565435286684425,
+        "value": -0.055654353447170894,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -113347,8 +113347,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.05565435286684425,
-        "slope": 0.1346327218883612,
+        "zScore": -0.055654353447170894,
+        "slope": 0.1346327222015007,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113438,7 +113438,7 @@
         "code": "2383",
         "name": "台光電",
         "sector": "",
-        "value": -0.03252753657682205,
+        "value": -0.032527536194680406,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -113488,8 +113488,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.03252753657682205,
-        "slope": 5.77536583272091,
+        "zScore": -0.032527536194680406,
+        "slope": 5.775365835500032,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113574,7 +113574,7 @@
         "code": "2301",
         "name": "光寶科",
         "sector": "",
-        "value": -0.024221311087754268,
+        "value": -0.024221325466914936,
         "valueLabel": "",
         "status": "pass",
         "growthHealth": {
@@ -113624,8 +113624,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.024221311087754268,
-        "slope": 0.17440824934838292,
+        "zScore": -0.024221325466914936,
+        "slope": 0.1744082518446286,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113720,7 +113720,7 @@
         "code": "2303",
         "name": "聯電",
         "sector": "",
-        "value": -0.3931696216512983,
+        "value": -0.3931696234013756,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -113801,8 +113801,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.3931696216512983,
-        "slope": 0.09090390028800464,
+        "zScore": -0.3931696234013756,
+        "slope": 0.09090390070702715,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -113892,7 +113892,7 @@
         "code": "2301",
         "name": "光寶科",
         "sector": "",
-        "value": -0.024221311087754268,
+        "value": -0.024221325466914936,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -113987,8 +113987,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.024221311087754268,
-        "slope": 0.17440824934838292,
+        "zScore": -0.024221325466914936,
+        "slope": 0.1744082518446286,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -114081,7 +114081,7 @@
         "code": "2347",
         "name": "聯強",
         "sector": "",
-        "value": -1.0581222819575384,
+        "value": -1.0581222911259434,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -114162,8 +114162,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0581222819575384,
-        "slope": 0.030673919463411605,
+        "zScore": -1.0581222911259434,
+        "slope": 0.03067391953959074,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -114259,7 +114259,7 @@
         "code": "6285",
         "name": "啟碁",
         "sector": "",
-        "value": -0.05565435286684425,
+        "value": -0.055654353447170894,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -114354,8 +114354,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.05565435286684425,
-        "slope": 0.1346327218883612,
+        "zScore": -0.055654353447170894,
+        "slope": 0.1346327222015007,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -114445,7 +114445,7 @@
         "code": "2383",
         "name": "台光電",
         "sector": "",
-        "value": -0.03252753657682205,
+        "value": -0.032527536194680406,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -114540,8 +114540,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.03252753657682205,
-        "slope": 5.77536583272091,
+        "zScore": -0.032527536194680406,
+        "slope": 5.775365835500032,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -114626,7 +114626,7 @@
         "code": "3481",
         "name": "群創",
         "sector": "",
-        "value": -0.22458807655636803,
+        "value": -0.2245880765030641,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -114707,8 +114707,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.22458807655636803,
-        "slope": 0.0373909525849438,
+        "zScore": -0.2245880765030641,
+        "slope": 0.037390952583602095,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -114801,7 +114801,7 @@
         "code": "2316",
         "name": "楠梓電",
         "sector": "",
-        "value": -0.8672123559959879,
+        "value": -0.8672123486789642,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -114896,8 +114896,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.8672123559959879,
-        "slope": 0.15902312541877012,
+        "zScore": -0.8672123486789642,
+        "slope": 0.15902312501036944,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -114987,7 +114987,7 @@
         "code": "3702",
         "name": "大聯大",
         "sector": "",
-        "value": -0.9533609598604457,
+        "value": -0.9533609509802325,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -115082,8 +115082,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.9533609598604457,
-        "slope": 0.04456519068321226,
+        "zScore": -0.9533609509802325,
+        "slope": 0.04456519036332698,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -115176,7 +115176,7 @@
         "code": "2345",
         "name": "智邦",
         "sector": "",
-        "value": -1.1155095575366156,
+        "value": -1.1155095616020494,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -115271,8 +115271,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.1155095575366156,
-        "slope": 2.1805985933384693,
+        "zScore": -1.1155095616020494,
+        "slope": 2.1805985956301046,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -115368,7 +115368,7 @@
         "code": "2451",
         "name": "創見",
         "sector": "",
-        "value": -0.7549566740390272,
+        "value": -0.754956665631732,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -115463,8 +115463,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.7549566740390272,
-        "slope": 0.2846657407474874,
+        "zScore": -0.754956665631732,
+        "slope": 0.2846657407421579,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -115557,7 +115557,7 @@
         "code": "2330",
         "name": "台積電",
         "sector": "",
-        "value": -0.5915021042208254,
+        "value": -0.5915020900468272,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -115652,8 +115652,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.5915021042208254,
-        "slope": 2.4104987808098435,
+        "zScore": -0.5915020900468272,
+        "slope": 2.410498774771566,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -115749,7 +115749,7 @@
         "code": "8112",
         "name": "至上",
         "sector": "",
-        "value": -0.24388799898622393,
+        "value": -0.24388799946378584,
         "valueLabel": "",
         "status": "unknown",
         "proxy": true,
@@ -115830,8 +115830,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.24388799898622393,
-        "slope": 0.042190868362923975,
+        "zScore": -0.24388799946378584,
+        "slope": 0.04219086867311916,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -115921,7 +115921,7 @@
         "code": "2382",
         "name": "廣達",
         "sector": "",
-        "value": -1.9989353225745734,
+        "value": -1.99893533280647,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -116016,8 +116016,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.9989353225745734,
-        "slope": 0.15782978252091104,
+        "zScore": -1.99893533280647,
+        "slope": 0.15782978298201097,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -116113,7 +116113,7 @@
         "code": "3189",
         "name": "景碩",
         "sector": "",
-        "value": -0.33790683538780714,
+        "value": -0.33790683156389817,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -116194,8 +116194,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.33790683538780714,
-        "slope": 0.7644692023893009,
+        "zScore": -0.33790683156389817,
+        "slope": 0.7644692002738018,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -116283,7 +116283,7 @@
         "code": "2606",
         "name": "裕民",
         "sector": "",
-        "value": -0.07614297652766006,
+        "value": -0.07614297906757266,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -116364,8 +116364,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.07614297652766006,
-        "slope": 0.0352402221495009,
+        "zScore": -0.07614297906757266,
+        "slope": 0.03524022221282201,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -116450,7 +116450,7 @@
         "code": "8028",
         "name": "昇陽半導體",
         "sector": "",
-        "value": -3.0883440001687714,
+        "value": -3.0883439963007024,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -116531,8 +116531,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -3.0883440001687714,
-        "slope": 0.2751652167666369,
+        "zScore": -3.0883439963007024,
+        "slope": 0.2751652166628037,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -116622,7 +116622,7 @@
         "code": "6805",
         "name": "富世達",
         "sector": "",
-        "value": -1.2078376322490318,
+        "value": -1.2078376255540075,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -116703,8 +116703,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.2078376322490318,
-        "slope": 2.1792020622501544,
+        "zScore": -1.2078376255540075,
+        "slope": 2.179202065233067,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -116797,7 +116797,7 @@
         "code": "3033",
         "name": "威健",
         "sector": "",
-        "value": -1.0761973538777945,
+        "value": -1.0761973721566807,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -116892,8 +116892,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0761973538777945,
-        "slope": 0.018909349499433688,
+        "zScore": -1.0761973721566807,
+        "slope": 0.018909349666476196,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -116983,7 +116983,7 @@
         "code": "1727",
         "name": "中華化",
         "sector": "",
-        "value": -0.14163965529660824,
+        "value": -0.14163965911492293,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -117078,8 +117078,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.14163965529660824,
-        "slope": 0.0686732655438942,
+        "zScore": -0.14163965911492293,
+        "slope": 0.06867326574077105,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -117131,7 +117131,7 @@
         "code": "6515",
         "name": "穎崴",
         "sector": "",
-        "value": -1.4403711239228723,
+        "value": -1.4403711255323637,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -117226,8 +117226,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.4403711239228723,
-        "slope": 8.14127315423371,
+        "zScore": -1.4403711255323637,
+        "slope": 8.141273151364844,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -117319,7 +117319,7 @@
         "code": "2301",
         "name": "光寶科",
         "sector": "",
-        "value": -0.024221311087754268,
+        "value": -0.024221325466914936,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -117400,8 +117400,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.024221311087754268,
-        "slope": 0.17440824934838292,
+        "zScore": -0.024221325466914936,
+        "slope": 0.1744082518446286,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -117494,7 +117494,7 @@
         "code": "6285",
         "name": "啟碁",
         "sector": "",
-        "value": -0.05565435286684425,
+        "value": -0.055654353447170894,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -117575,8 +117575,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.05565435286684425,
-        "slope": 0.1346327218883612,
+        "zScore": -0.055654353447170894,
+        "slope": 0.1346327222015007,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -117666,7 +117666,7 @@
         "code": "2383",
         "name": "台光電",
         "sector": "",
-        "value": -0.03252753657682205,
+        "value": -0.032527536194680406,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -117747,8 +117747,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.03252753657682205,
-        "slope": 5.77536583272091,
+        "zScore": -0.032527536194680406,
+        "slope": 5.775365835500032,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -117833,7 +117833,7 @@
         "code": "2316",
         "name": "楠梓電",
         "sector": "",
-        "value": -0.8672123559959879,
+        "value": -0.8672123486789642,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -117914,8 +117914,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.8672123559959879,
-        "slope": 0.15902312541877012,
+        "zScore": -0.8672123486789642,
+        "slope": 0.15902312501036944,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -118005,7 +118005,7 @@
         "code": "3702",
         "name": "大聯大",
         "sector": "",
-        "value": -0.9533609598604457,
+        "value": -0.9533609509802325,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -118086,8 +118086,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.9533609598604457,
-        "slope": 0.04456519068321226,
+        "zScore": -0.9533609509802325,
+        "slope": 0.04456519036332698,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -118180,7 +118180,7 @@
         "code": "2345",
         "name": "智邦",
         "sector": "",
-        "value": -1.1155095575366156,
+        "value": -1.1155095616020494,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -118261,8 +118261,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.1155095575366156,
-        "slope": 2.1805985933384693,
+        "zScore": -1.1155095616020494,
+        "slope": 2.1805985956301046,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -118358,7 +118358,7 @@
         "code": "2451",
         "name": "創見",
         "sector": "",
-        "value": -0.7549566740390272,
+        "value": -0.754956665631732,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -118439,8 +118439,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.7549566740390272,
-        "slope": 0.2846657407474874,
+        "zScore": -0.754956665631732,
+        "slope": 0.2846657407421579,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -118533,7 +118533,7 @@
         "code": "2330",
         "name": "台積電",
         "sector": "",
-        "value": -0.5915021042208254,
+        "value": -0.5915020900468272,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -118614,8 +118614,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.5915021042208254,
-        "slope": 2.4104987808098435,
+        "zScore": -0.5915020900468272,
+        "slope": 2.410498774771566,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -118711,7 +118711,7 @@
         "code": "2382",
         "name": "廣達",
         "sector": "",
-        "value": -1.9989353225745734,
+        "value": -1.99893533280647,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -118792,8 +118792,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.9989353225745734,
-        "slope": 0.15782978252091104,
+        "zScore": -1.99893533280647,
+        "slope": 0.15782978298201097,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -118889,7 +118889,7 @@
         "code": "3033",
         "name": "威健",
         "sector": "",
-        "value": -1.0761973538777945,
+        "value": -1.0761973721566807,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -118970,8 +118970,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0761973538777945,
-        "slope": 0.018909349499433688,
+        "zScore": -1.0761973721566807,
+        "slope": 0.018909349666476196,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -119061,7 +119061,7 @@
         "code": "1727",
         "name": "中華化",
         "sector": "",
-        "value": -0.14163965529660824,
+        "value": -0.14163965911492293,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -119142,8 +119142,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.14163965529660824,
-        "slope": 0.0686732655438942,
+        "zScore": -0.14163965911492293,
+        "slope": 0.06867326574077105,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -119195,7 +119195,7 @@
         "code": "6515",
         "name": "穎崴",
         "sector": "",
-        "value": -1.4403711239228723,
+        "value": -1.4403711255323637,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -119276,8 +119276,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.4403711239228723,
-        "slope": 8.14127315423371,
+        "zScore": -1.4403711255323637,
+        "slope": 8.141273151364844,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -119369,7 +119369,7 @@
         "code": "2303",
         "name": "聯電",
         "sector": "",
-        "value": -0.3931696216512983,
+        "value": -0.3931696234013756,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -119450,8 +119450,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.3931696216512983,
-        "slope": 0.09090390028800464,
+        "zScore": -0.3931696234013756,
+        "slope": 0.09090390070702715,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -119541,7 +119541,7 @@
         "code": "2301",
         "name": "光寶科",
         "sector": "",
-        "value": -0.024221311087754268,
+        "value": -0.024221325466914936,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -119622,8 +119622,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.024221311087754268,
-        "slope": 0.17440824934838292,
+        "zScore": -0.024221325466914936,
+        "slope": 0.1744082518446286,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -119716,7 +119716,7 @@
         "code": "2347",
         "name": "聯強",
         "sector": "",
-        "value": -1.0581222819575384,
+        "value": -1.0581222911259434,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -119797,8 +119797,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0581222819575384,
-        "slope": 0.030673919463411605,
+        "zScore": -1.0581222911259434,
+        "slope": 0.03067391953959074,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -119894,7 +119894,7 @@
         "code": "6285",
         "name": "啟碁",
         "sector": "",
-        "value": -0.05565435286684425,
+        "value": -0.055654353447170894,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -119975,8 +119975,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.05565435286684425,
-        "slope": 0.1346327218883612,
+        "zScore": -0.055654353447170894,
+        "slope": 0.1346327222015007,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -120066,7 +120066,7 @@
         "code": "2383",
         "name": "台光電",
         "sector": "",
-        "value": -0.03252753657682205,
+        "value": -0.032527536194680406,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -120147,8 +120147,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.03252753657682205,
-        "slope": 5.77536583272091,
+        "zScore": -0.032527536194680406,
+        "slope": 5.775365835500032,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -120233,7 +120233,7 @@
         "code": "3481",
         "name": "群創",
         "sector": "",
-        "value": -0.22458807655636803,
+        "value": -0.2245880765030641,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -120314,8 +120314,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.22458807655636803,
-        "slope": 0.0373909525849438,
+        "zScore": -0.2245880765030641,
+        "slope": 0.037390952583602095,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -120408,7 +120408,7 @@
         "code": "2316",
         "name": "楠梓電",
         "sector": "",
-        "value": -0.8672123559959879,
+        "value": -0.8672123486789642,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -120489,8 +120489,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.8672123559959879,
-        "slope": 0.15902312541877012,
+        "zScore": -0.8672123486789642,
+        "slope": 0.15902312501036944,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -120580,7 +120580,7 @@
         "code": "3702",
         "name": "大聯大",
         "sector": "",
-        "value": -0.9533609598604457,
+        "value": -0.9533609509802325,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -120661,8 +120661,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.9533609598604457,
-        "slope": 0.04456519068321226,
+        "zScore": -0.9533609509802325,
+        "slope": 0.04456519036332698,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -120755,7 +120755,7 @@
         "code": "2345",
         "name": "智邦",
         "sector": "",
-        "value": -1.1155095575366156,
+        "value": -1.1155095616020494,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -120836,8 +120836,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.1155095575366156,
-        "slope": 2.1805985933384693,
+        "zScore": -1.1155095616020494,
+        "slope": 2.1805985956301046,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -120933,7 +120933,7 @@
         "code": "2451",
         "name": "創見",
         "sector": "",
-        "value": -0.7549566740390272,
+        "value": -0.754956665631732,
         "valueLabel": "",
         "status": "unknown",
         "proxy": true,
@@ -121014,8 +121014,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.7549566740390272,
-        "slope": 0.2846657407474874,
+        "zScore": -0.754956665631732,
+        "slope": 0.2846657407421579,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -121108,7 +121108,7 @@
         "code": "2330",
         "name": "台積電",
         "sector": "",
-        "value": -0.5915021042208254,
+        "value": -0.5915020900468272,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -121189,8 +121189,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.5915021042208254,
-        "slope": 2.4104987808098435,
+        "zScore": -0.5915020900468272,
+        "slope": 2.410498774771566,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -121286,7 +121286,7 @@
         "code": "8112",
         "name": "至上",
         "sector": "",
-        "value": -0.24388799898622393,
+        "value": -0.24388799946378584,
         "valueLabel": "",
         "status": "unknown",
         "proxy": true,
@@ -121367,8 +121367,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.24388799898622393,
-        "slope": 0.042190868362923975,
+        "zScore": -0.24388799946378584,
+        "slope": 0.04219086867311916,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -121458,7 +121458,7 @@
         "code": "2382",
         "name": "廣達",
         "sector": "",
-        "value": -1.9989353225745734,
+        "value": -1.99893533280647,
         "valueLabel": "",
         "status": "unknown",
         "proxy": true,
@@ -121539,8 +121539,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.9989353225745734,
-        "slope": 0.15782978252091104,
+        "zScore": -1.99893533280647,
+        "slope": 0.15782978298201097,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -121636,7 +121636,7 @@
         "code": "3189",
         "name": "景碩",
         "sector": "",
-        "value": -0.33790683538780714,
+        "value": -0.33790683156389817,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -121717,8 +121717,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.33790683538780714,
-        "slope": 0.7644692023893009,
+        "zScore": -0.33790683156389817,
+        "slope": 0.7644692002738018,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -121806,7 +121806,7 @@
         "code": "2606",
         "name": "裕民",
         "sector": "",
-        "value": -0.07614297652766006,
+        "value": -0.07614297906757266,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -121887,8 +121887,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.07614297652766006,
-        "slope": 0.0352402221495009,
+        "zScore": -0.07614297906757266,
+        "slope": 0.03524022221282201,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -121973,7 +121973,7 @@
         "code": "8028",
         "name": "昇陽半導體",
         "sector": "",
-        "value": -3.0883440001687714,
+        "value": -3.0883439963007024,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -122054,8 +122054,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -3.0883440001687714,
-        "slope": 0.2751652167666369,
+        "zScore": -3.0883439963007024,
+        "slope": 0.2751652166628037,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -122145,7 +122145,7 @@
         "code": "6805",
         "name": "富世達",
         "sector": "",
-        "value": -1.2078376322490318,
+        "value": -1.2078376255540075,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -122226,8 +122226,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.2078376322490318,
-        "slope": 2.1792020622501544,
+        "zScore": -1.2078376255540075,
+        "slope": 2.179202065233067,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -122320,7 +122320,7 @@
         "code": "3033",
         "name": "威健",
         "sector": "",
-        "value": -1.0761973538777945,
+        "value": -1.0761973721566807,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -122401,8 +122401,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.0761973538777945,
-        "slope": 0.018909349499433688,
+        "zScore": -1.0761973721566807,
+        "slope": 0.018909349666476196,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -122492,7 +122492,7 @@
         "code": "1727",
         "name": "中華化",
         "sector": "",
-        "value": -0.14163965529660824,
+        "value": -0.14163965911492293,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -122573,8 +122573,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -0.14163965529660824,
-        "slope": 0.0686732655438942,
+        "zScore": -0.14163965911492293,
+        "slope": 0.06867326574077105,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
@@ -122626,7 +122626,7 @@
         "code": "6515",
         "name": "穎崴",
         "sector": "",
-        "value": -1.4403711239228723,
+        "value": -1.4403711255323637,
         "valueLabel": "",
         "status": "pass",
         "proxy": true,
@@ -122707,8 +122707,8 @@
         "valuationFormulaVersion": "peg-ttm-yoy-v1",
         "extremeExtrapolation": false,
         "priceBasis": "adjusted",
-        "zScore": -1.4403711239228723,
-        "slope": 8.14127315423371,
+        "zScore": -1.4403711255323637,
+        "slope": 8.141273151364844,
         "regressionStart": "2023-06-09",
         "regressionEnd": "2026-12-08",
         "regressionObservations": 850,
