@@ -215,10 +215,17 @@ def regression_contract_error(
 def growth_ranking_valuation_error(row: dict, key: str) -> str | None:
     """Validate the growth strategy's primary valuation independently of PEG."""
     error = "ranking_row_growth_valuation:" + key
-    if (key != "growth" or row.get("valuationMethod") != "growth-total-return-pe"
+    if (row.get("valuationMethod") != "growth-total-return-pe"
             or row.get("valuationFormulaVersion") != GROWTH_TOTAL_RETURN_FORMULA_VERSION
-            or row.get("growthValuationStatus") != "available"
-            or row.get("extremeExtrapolation") is not False):
+            or row.get("growthValuationStatus") not in {"available", "unavailable", "extreme"}):
+        return error
+    if row["growthValuationStatus"] != "available":
+        if key == "growth" or any(row.get(field) is not None for field in (
+                "growthTotalReturnPe", "fairPrice", "growthFairPrice", "growthBuyZonePrice",
+                "valuePrice075", "valuePrice066", "currentPeg")):
+            return error
+        return None
+    if row.get("extremeExtrapolation") is not False:
         return error
     inputs = {
         "current_price": row.get("currentPrice"), "current_pe": row.get("currentPe"),
@@ -228,14 +235,16 @@ def growth_ranking_valuation_error(row: dict, key: str) -> str | None:
     if any(not is_number(value) for value in inputs.values()):
         return error
     expected = calculate_growth_total_return_valuation(**inputs)
-    if expected["status"] != "available" or expected["total_return_pe"] < GROWTH_UNDERVALUED_MIN:
+    if expected["status"] != "available" or (key == "growth" and expected["total_return_pe"] < GROWTH_UNDERVALUED_MIN):
         return error
     fields = {
         "currentPrice": "current_price", "fairPrice": "fair_price",
         "growthFairPrice": "fair_price", "growthBuyZonePrice": "buy_zone_price",
         "growthForwardEps": "forward_eps", "growthTotalReturnPe": "total_return_pe",
-        "growthConservativeGrowth": "conservative_growth", "value": "total_return_pe",
+        "growthConservativeGrowth": "conservative_growth",
     }
+    if key == "growth":
+        fields["value"] = "total_return_pe"
     for field, source in fields.items():
         value = row.get(field)
         if not is_number(value) or not math.isclose(value, expected[source], rel_tol=1e-9, abs_tol=1e-9):

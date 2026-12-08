@@ -39,16 +39,11 @@ def test_review_checks_manifest_lineage_and_exact_export(tmp_path):
         build_review(data, '2026-11-03', 'wrong', 'a' * 40, '456')
 
 
-def test_workflow_builds_current_proof_after_export_for_all_publication_modes():
-    workflow = ( __import__('pathlib').Path(__file__).resolve().parents[1] / '.github/workflows/daily.yml').read_text()
-    export = workflow.index('- name: Build canonical screening export')
-    builder = workflow.index('- name: Build PEG review for final release')
-    publish = workflow.index('- name: Publish validated release to main')
-    assert export < builder < publish
-    block = workflow[builder:workflow.index('- uses: actions/upload-artifact@v7', builder)]
-    assert "if: inputs.source_mode != 'prepare_peg'" in block
-    assert 'scripts/build_peg_review.py' in block
-    assert 'if [ "$SOURCE_MODE" = finalize_peg ]' in block
+def test_workflow_publishes_without_generating_a_legacy_review():
+    workflow = (__import__('pathlib').Path(__file__).resolve().parents[1] / '.github/workflows/daily.yml').read_text()
+    assert 'Build canonical screening export' in workflow
+    assert 'build_peg_review.py' not in workflow
+    assert 'peg-review.json' not in workflow
 
 
 def test_review_accepts_extended_taiwan_codes_and_rejects_invalid_status(tmp_path):

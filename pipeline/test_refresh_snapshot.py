@@ -1,4 +1,5 @@
-from scripts.refresh_snapshot import _attach_valuation, _valuation_from_detail
+from pipeline.peg_ttm import legacy_valuation_from_detail as _valuation_from_detail
+from scripts.refresh_snapshot import _attach_valuation
 from scripts.refresh_snapshot import apply_official_institutional_metrics
 from scripts.refresh_snapshot import growth_health_qualifies
 from scripts.refresh_snapshot import new_entry_rows
@@ -68,9 +69,9 @@ def test_trust_strategy_keeps_only_new_entries():
 
 def test_official_trust_row_without_valuation_is_retained():
     rows = [{"code": "2330", "rank": 1, "sourceRank": 1, "previousRank": 2, "entryStatus": "retained"}]
-    result = _attach_valuation(rows, {"2330": {}}, require_peg_below_075=False)
+    result = _attach_valuation(rows, {"2330": {}})
     assert result[0]["code"] == "2330"
-    assert result[0]["currentPeg"] is None
+    assert "currentPeg" not in result[0]
     assert result[0]["sourceRank"] == 1
 
 
@@ -84,10 +85,10 @@ def test_extreme_revenue_proxy_is_not_published_as_growth_candidate():
         "fair_price": 500,
         "below_075": True,
     }}}
-    assert _attach_valuation(rows, details) == []
+    assert _attach_valuation(rows, details, require_growth_total_return_pe=1.2) == []
 
 
-def test_extreme_revenue_proxy_is_retained_for_non_growth_observation():
+def test_legacy_revenue_proxy_does_not_supply_a_price_for_a_price_observation():
     rows = [{"code": "2330", "rank": 1, "value": 25}]
     details = {"2330": {"valuation": {
         "growth_method": "three_month_revenue_proxy",
@@ -97,13 +98,13 @@ def test_extreme_revenue_proxy_is_retained_for_non_growth_observation():
         "fair_price": 500,
         "below_075": True,
     }}}
-    result = _attach_valuation(rows, details, require_peg_below_075=False, exclude_extreme=False)
+    result = _attach_valuation(rows, details)
     assert result[0]["code"] == "2330"
-    assert result[0]["extremeExtrapolation"] is True
-    assert result[0]["valuationEvidenceLevel"] == "proxy"
+    assert result[0]["growthFairPrice"] is None
+    assert result[0]["valuationEvidenceLevel"] == "unavailable"
 
 
-def test_growth_route_uses_teacher_total_return_pe_and_keeps_zulu_cross_check():
+def test_growth_route_uses_total_return_pe_even_with_legacy_valuation():
     rows = [{"code": "2330", "rank": 1, "value": 25}]
     details = {"2330": {
         "valuation": {"current_peg": 0.52, "below_075": True, "below_066": True},
@@ -131,12 +132,12 @@ def test_growth_route_uses_teacher_total_return_pe_and_keeps_zulu_cross_check():
         },
     }}
 
-    result = _attach_valuation(rows, details, valuation_key="growthValuation", require_growth_total_return_pe=1.2)
+    result = _attach_valuation(rows, details, require_growth_total_return_pe=1.2)
 
     assert len(result) == 1
     assert result[0]["growthTotalReturnPe"] == 21 / 13
     assert result[0]["growthFairPrice"] == 187.32
-    assert result[0]["currentPeg"] == 0.52
+    assert "currentPeg" not in result[0]
     assert result[0]["valuationFormulaVersion"] == "growth-total-return-pe-v1"
 
 
@@ -196,7 +197,7 @@ def test_growth_route_rejects_extreme_formal_valuation():
         "reason": "基期效應／極端外推，不發布主合理價",
     }}}
 
-    assert _attach_valuation(rows, details, valuation_key="growthValuation", require_growth_total_return_pe=1.2) == []
+    assert _attach_valuation(rows, details, require_growth_total_return_pe=1.2) == []
 
 
 def test_enrichment_preserves_merged_financial_history():
@@ -946,9 +947,8 @@ def test_build_release_merges_dated_peg_evidence_without_mutating_baseline_archi
                                    recompute_existing=True, peg_evidence_path=evidence_path)
     latest = json.loads((data / "latest.json").read_text())
     output_detail = json.loads((data / "releases" / result["run_id"] / "stocks" / "2330.json").read_text())
-    assert latest["stocks"][0]["pegReview"]["status"] == "needs_review"
-    assert latest["stocks"][0]["pegReview"]["reasonCodes"] == ["latest_statement_unverified"]
-    assert latest["stocks"][0]["pegReview"]["expectedLatestQuarter"] == "2026Q3"
+    assert "pegReview" not in latest["stocks"][0]
+    assert "pegReview" not in output_detail
     assert output_detail["healthInputs"]["financialSourceCheck"] == {
         "status": "verified", "checkedAt": "2026-10-02T09:30:00+08:00",
         "source": "issuer_document", "latestPeriod": "2025Q4",

@@ -46,7 +46,9 @@ def test_adjusted_only_research_curve_has_no_raw_quote(monkeypatch):
     assert result['quoteStatus'] == 'unknown'
     assert result['dataStatus'] == 'unknown'
     assert result['adjustedLastPrice'] == 95
-    assert refresh._valuation_from_detail(result) is None
+    from pipeline.peg_ttm import legacy_valuation_from_detail
+
+    assert legacy_valuation_from_detail(result) is None
     assert refresh._growth_valuation_from_detail(result)['status'] == 'unavailable'
 
 
@@ -99,7 +101,9 @@ def test_zulu_valuation_requires_pe_from_actual_raw_quote_date(monkeypatch):
                   'incomeQuarterly': eps_rows,
                   'valuationCurrent': {'date': '2026-10-16', 'pe': 10},
               }}
-    stale_pe_value = refresh._valuation_from_detail(detail)
+    from pipeline.peg_ttm import legacy_valuation_from_detail
+
+    stale_pe_value = legacy_valuation_from_detail(detail)
     assert stale_pe_value['current_price'] == 100
     current_ttm_eps = 2.0 + 2.0 + 2.0 + 29.43
     same_day_pe = 100 / current_ttm_eps
@@ -108,7 +112,7 @@ def test_zulu_valuation_requires_pe_from_actual_raw_quote_date(monkeypatch):
     assert stale_pe_value['pe_source_date'] is None
     same_day = {**detail, 'healthInputs': {**detail['healthInputs'],
                                           'valuationCurrent': {'date': '2026-10-15', 'pe': same_day_pe}}}
-    same_day_value = refresh._valuation_from_detail(same_day)
+    same_day_value = legacy_valuation_from_detail(same_day)
     assert same_day_value['current_price'] == 100
     assert same_day_value['current_pe'] == pytest.approx(same_day_pe)
     assert same_day_value['pe_origin'] == 'reported'

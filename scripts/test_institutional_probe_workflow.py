@@ -23,7 +23,7 @@ def test_manual_choice_and_exact_job_guards():
     assert re.search(r'source_mode:\n.*?type: choice\n.*?default: publish\n.*?options:\n.*?- publish\n.*?- institutional_probe', text, re.S)
     snapshot_guard = next(line.strip() for line in snapshot.splitlines() if line.strip().startswith('if:'))
     assert "github.ref == 'refs/heads/main'" in snapshot_guard
-    assert set(re.findall(r"inputs.source_mode == '([^']*)'", snapshot_guard)) == {'publish', 'prepare_peg', 'finalize_peg', 'ownership_recompute', ''}
+    assert set(re.findall(r"inputs.source_mode == '([^']*)'", snapshot_guard)) == {'publish', 'ownership_recompute', ''}
     assert "github.ref == 'refs/heads/main' && inputs.source_mode == 'institutional_probe'" in probe
     assert 'group: daily-snapshot' in text
     assert 'cancel-in-progress: false' in text

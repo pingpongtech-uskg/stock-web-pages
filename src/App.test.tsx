@@ -205,7 +205,7 @@ describe('growth coverage UI', () => {
     expect(markup).toContain('官方十日買超 Top10 新進榜')
     expect(markup).toContain('投信新進榜候選')
     expect(markup).toContain('<strong>3</strong>')
-    expect(markup).toContain('PEG 低於 0.75 0 檔')
+    expect(markup).not.toMatch(/PEG|祖魯/)
     expect(markup).not.toContain('<small>PEG <')
   })
 
@@ -219,7 +219,7 @@ describe('growth coverage UI', () => {
     expect(markup).toContain('同日行情可用')
     expect(markup).toContain('3.5 年價格觀察候選')
     expect(markup).toContain('健康與估值資料是旁證，不隱藏價格觀察')
-    expect(markup).toContain('PEG 低於 0.75 0 檔')
+    expect(markup).not.toMatch(/PEG|祖魯/)
   })
 })
 

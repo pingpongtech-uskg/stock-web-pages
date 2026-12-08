@@ -84,10 +84,9 @@ from scripts.fetch_ownership import OWNERSHIP_SNAPSHOT_VERSION  # noqa: E402
 from pipeline.institutional_ranking import annotate_top_n_entries  # noqa: E402
 from pipeline.valuation import (  # noqa: E402
     derive_growth_inputs,
+    GROWTH_TOTAL_RETURN_FORMULA_VERSION,
     calculate_growth_total_return_valuation,
-    calculate_zulu_valuation,
 )
-from pipeline.peg_ttm import calculate_ttm_peg, latest_completed_quarter  # noqa: E402
 from pipeline.trading_calendar import next_deadline, is_open
 from pipeline.market_indicators import build_00631l_volume_indicator  # noqa: E402
 
@@ -634,36 +633,6 @@ def _earnings_proxy_from_detail(detail: dict[str, Any]) -> dict[str, Any]:
     return {"method": "no_growth_input", "method_label": "可用營收與財務資料不足", "growth": None, "current_eps": None, "prior_eps": None}
 
 
-def _valuation_from_detail(detail: dict[str, Any]) -> dict[str, Any] | None:
-    """Build formal PEG only from comparable reported TTM EPS and YoY growth."""
-    health_inputs = detail.get("healthInputs")
-    valuation_current = health_inputs.get("valuationCurrent") if isinstance(health_inputs, dict) else None
-    if not isinstance(valuation_current, dict):
-        valuation_current = {}
-    validated = derive_growth_inputs(detail)
-    quote_day = normalized_date(detail.get("asOf"))
-    raw_quote_value = detail.get("quoteAsOf")
-    raw_quote_day = normalized_date(raw_quote_value)
-    valuation, review = calculate_ttm_peg(
-        validated["rows"], as_of=quote_day,
-        price=validated["current_price"] if quote_day is not None and raw_quote_day == quote_day and validated["price_origin"] == "reported" else None,
-        reported_pe=valuation_current.get("pe"),
-        pe_date=valuation_current.get("date"),
-        freshness_target=latest_completed_quarter(quote_day) if quote_day else None,
-        financial_check=health_inputs.get("financialSourceCheck") if isinstance(health_inputs, dict) else None,
-    )
-    review["quoteAsOf"] = raw_quote_day
-    if review["reasonCodes"] == ["missing_same_day_price"]:
-        if raw_quote_value in (None, ""):
-            review["reasonCodes"] = ["missing_quote_date"]
-        elif raw_quote_day is None:
-            review["reasonCodes"] = ["invalid_quote_date"]
-        elif raw_quote_day != quote_day:
-            review["reasonCodes"] = ["stale_quote"]
-    detail["pegReview"] = review
-    return valuation
-
-
 def _dividend_evidence(detail: dict[str, Any], current_price: float | None) -> dict[str, Any]:
     """Aggregate a complete confirmed annual cash distribution as known at cutoff."""
     audit = {"origin": "unavailable", "sourcePeriod": None, "method": "confirmed_annual_cash / same_day_close", "source": None}
@@ -743,149 +712,50 @@ def _attach_valuation(
     rows: list[dict[str, Any]],
     detail_by_code: dict[str, dict[str, Any]],
     *,
-    require_peg_below_075: bool = True,
-    exclude_extreme: bool = True,
-    valuation_key: str = "valuation",
     require_growth_total_return_pe: float | None = None,
 ) -> list[dict[str, Any]]:
     visible: list[dict[str, Any]] = []
     for row in rows:
         code = str(row.get("code"))
-        # PEG 股票策略只服務普通股；ETF／ETN／權證類代碼在此排除，
-        # 排除數另由 funnel.instrumentExcluded 誠實揭露。
         if not is_common_stock_code(code):
             continue
         detail = detail_by_code.get(code, {})
-        peg_review = detail.get("pegReview")
-        regression = detail.get("regression")
-        if not isinstance(regression, dict):
-            regression = {}
-        valuation = detail.get(valuation_key)
-        growth_route = require_growth_total_return_pe is not None or valuation_key == "growthValuation"
-        if growth_route:
-            if (
-                not isinstance(valuation, dict)
-                or valuation.get("status") != "available"
-                or valuation.get("extreme_extrapolation") is True
-                or not isinstance(valuation.get("total_return_pe"), (int, float))
-                or float(valuation["total_return_pe"]) < float(require_growth_total_return_pe or 1.2)
-            ):
+        regression = detail.get("regression") or {}
+        valuation = detail.get("growthValuation") or {}
+        available = valuation.get("status") == "available" and valuation.get("extreme_extrapolation") is not True
+        score = valuation.get("total_return_pe") if available else None
+        if require_growth_total_return_pe is not None:
+            if score is None or score < require_growth_total_return_pe:
                 continue
-            zulu_value = detail.get("valuation")
-            zulu: dict[str, Any] = zulu_value if isinstance(zulu_value, dict) else {}
-            row.update(
-                {
-                    "value": valuation.get("total_return_pe"),
-                    "valueLabel": "×",
-                    "currentPrice": valuation.get("current_price"),
-                    "fairPrice": valuation.get("fair_price"),
-                    "valuePrice075": None,
-                    "valuePrice066": None,
-                    "currentPeg": zulu.get("current_peg"),
-                    "currentPe": valuation.get("current_pe"),
-                    "currentEps": valuation.get("ttm_eps"),
-                    "valuationMethod": valuation.get("method"),
-                    "valuationGrowthInput": valuation.get("earnings_growth"),
-                    "valuationGrowthMethod": valuation.get("growth_method"),
-                    "valuationGrowthMethodLabel": valuation.get("growth_method_label"),
-                    "valuationEvidenceLevel": "formal",
-                    "valuationFormulaVersion": valuation.get("formula_version"),
-                    "extremeExtrapolation": False,
-                    "growthTotalReturnPe": valuation.get("total_return_pe"),
-                    "growthConservativeGrowth": valuation.get("conservative_growth"),
-                    "growthDividendYield": valuation.get("dividend_yield"),
-                    "growthForwardEps": valuation.get("forward_eps"),
-                    "growthFairPrice": valuation.get("fair_price"),
-                    "growthBuyZonePrice": valuation.get("buy_zone_price"),
-                    "growthValuationStatus": valuation.get("status"),
-                    "growthValuationReason": valuation.get("reason"),
-                    "priceBasis": detail.get("priceBasis"),
-                    "zScore": detail.get("zScore"),
-                    "slope": detail.get("slope"),
-                    "regressionStart": regression.get("historyStart"),
-                    "regressionEnd": regression.get("historyEnd"),
-                    "regressionObservations": regression.get("observations"),
-                    "regressionExpectedObservations": regression.get("expectedObservations"),
-                }
-            )
-            if zulu.get("below_066") or zulu.get("below_075"):
-                row["pegBand"] = "strict" if zulu.get("below_066") else "acceptable"
-            else:
-                row.pop("pegBand", None)
-            visible.append(row)
-            continue
-        if not isinstance(valuation, dict):
-            if require_peg_below_075:
-                continue
-            row.update(
-                {
-                    "valuationEvidenceLevel": "unavailable",
-                    "pegReview": peg_review,
-                    "pegReviewReason": ",".join(peg_review.get("reasonCodes", [])) if isinstance(peg_review, dict) else None,
-                    "currentPeg": None,
-                    "fairPrice": None,
-                    "valuePrice075": None,
-                    "valuePrice066": None,
-                    "currentPrice": _current_price(detail),
-                    "priceBasis": detail.get("priceBasis") or regression.get("priceBasis"),
-                    "zScore": detail.get("zScore", regression.get("z")),
-                    "slope": detail.get("slope", regression.get("slope")),
-                    "regressionStart": regression.get("historyStart"),
-                    "regressionEnd": regression.get("historyEnd"),
-                    "regressionObservations": regression.get("observations"),
-                    "regressionExpectedObservations": regression.get("expectedObservations"),
-                }
-            )
-            visible.append(row)
-            continue
-        if require_peg_below_075 and not valuation.get("below_075"):
-            continue
-        growth_method = str(valuation.get("growth_method") or "")
-        growth_method_label = str(valuation.get("growth_method_label") or "")
-        is_proxy = "proxy" in growth_method or "代理" in growth_method_label
-        growth_input = valuation.get("eps_growth")
-        fair_price = valuation.get("fair_price")
-        current_price = valuation.get("current_price")
-        extreme = False
-        if is_proxy and isinstance(growth_input, (int, float)) and math.isfinite(float(growth_input)):
-            ratio = None
-            if (
-                isinstance(fair_price, (int, float))
-                and isinstance(current_price, (int, float))
-                and float(current_price) > 0
-            ):
-                ratio = float(fair_price) / float(current_price)
-            extreme = float(growth_input) > 1.0 or (ratio is not None and ratio > 3.0)
-        if extreme and exclude_extreme:
-            continue
-        row.update(
-            {
-                "currentPrice": valuation.get("current_price"),
-                "fairPrice": valuation.get("fair_price"),
-                "valuePrice075": valuation.get("value_price_075"),
-                "valuePrice066": valuation.get("value_price_066"),
-                "currentPeg": valuation.get("current_peg"),
-                "currentPe": valuation.get("current_pe"),
-                "currentEps": valuation.get("current_eps"),
-                "pegBand": "strict" if valuation.get("below_066") else "acceptable",
-                "valuationMethod": valuation.get("method"),
-                "valuationGrowthInput": valuation.get("eps_growth"),
-                "valuationGrowthMethod": growth_method,
-                "valuationGrowthMethodLabel": growth_method_label,
-                "valuationEvidenceLevel": "proxy" if is_proxy else "formal",
-                "pegReview": peg_review,
-                "pegReviewReason": None,
-                "valuationFormulaVersion": valuation.get("formula_version"),
-                "extremeExtrapolation": extreme,
-                "priceBasis": detail.get("priceBasis"),
-                "zScore": detail.get("zScore"),
-                "slope": detail.get("slope"),
-                "regressionStart": regression.get("historyStart"),
-                "regressionEnd": regression.get("historyEnd"),
-                "regressionObservations": regression.get("observations"),
-                "regressionExpectedObservations": regression.get("expectedObservations"),
-            }
-        )
+            row.update(value=score, valueLabel="×")
+        row.update({
+            "currentPrice": valuation.get("current_price") or _current_price(detail),
+            "fairPrice": valuation.get("fair_price") if available else None,
+            "growthFairPrice": valuation.get("fair_price") if available else None,
+            "growthBuyZonePrice": valuation.get("buy_zone_price") if available else None,
+            "growthTotalReturnPe": score,
+            "growthConservativeGrowth": valuation.get("conservative_growth"),
+            "growthDividendYield": valuation.get("dividend_yield"),
+            "growthForwardEps": valuation.get("forward_eps"),
+            "growthValuationStatus": valuation.get("status", "unavailable"),
+            "growthValuationReason": valuation.get("reason", "估值資料不足"),
+            "currentPe": valuation.get("current_pe"),
+            "currentEps": valuation.get("ttm_eps"),
+            "valuationMethod": "growth-total-return-pe",
+            "valuationFormulaVersion": GROWTH_TOTAL_RETURN_FORMULA_VERSION,
+            "valuationGrowthInput": valuation.get("earnings_growth"),
+            "valuationGrowthMethod": valuation.get("growth_method", ""),
+            "valuationGrowthMethodLabel": valuation.get("growth_method_label", ""),
+            "valuationEvidenceLevel": "formal" if available else "unavailable",
+            "extremeExtrapolation": valuation.get("extreme_extrapolation") is True,
+            "priceBasis": detail.get("priceBasis") or regression.get("priceBasis"),
+            "zScore": detail.get("zScore", regression.get("z")),
+            "slope": detail.get("slope", regression.get("slope")),
+            "regressionStart": regression.get("historyStart"),
+            "regressionEnd": regression.get("historyEnd"),
+            "regressionObservations": regression.get("observations"),
+            "regressionExpectedObservations": regression.get("expectedObservations"),
+        })
         visible.append(row)
     return visible
 
@@ -1515,11 +1385,8 @@ def build_release(data_dir: Path, codes: list[str], *, as_of: str | None, offlin
     used_sources = merge_refs(used_sources, chip_source_refs)
 
     for detail in enriched:
-        valuation = _valuation_from_detail(detail)
-        if valuation is None:
-            detail.pop("valuation", None)
-        else:
-            detail["valuation"] = valuation
+        detail.pop("valuation", None)
+        detail.pop("pegReview", None)
         detail["growthValuation"] = _growth_valuation_from_detail(detail)
 
     # A is the source-published research universe.  Preserve its rank as an
@@ -1883,18 +1750,14 @@ def build_release(data_dir: Path, codes: list[str], *, as_of: str | None, offlin
         ]
         current["reason"] = f"{current.get('reason', '')}；另一路徑亦通過"
     low_base_rank = rank_low_base_rows(list(low_base_by_code.values()), institutional_rank_by_code)
-    trust_rank = _attach_valuation(trust_rank, detail_by_code, require_peg_below_075=False, exclude_extreme=False)
+    trust_rank = _attach_valuation(trust_rank, detail_by_code)
     growth_rank = _attach_valuation(
         growth_rank,
         detail_by_code,
-        valuation_key="growthValuation",
         require_growth_total_return_pe=1.2,
     )
     growth_rank = rank_rows(growth_rank, reverse=True)
-    # Low-position is a price/recovery observation.  Keep rows without PEG and
-    # extreme proxy rows so the price signal remains visible; warn in the row
-    # instead of letting valuation evidence delete the observation.
-    low_rank = _attach_valuation(low_rank, detail_by_code, require_peg_below_075=False, exclude_extreme=False)
+    low_rank = _attach_valuation(low_rank, detail_by_code)
     strict_low_base_growth_rank = _attach_valuation(strict_low_base_growth_rank, detail_by_code)
     strict_low_base_quality_rank = _attach_valuation(strict_low_base_quality_rank, detail_by_code)
     low_base_growth_rank = _attach_valuation(low_base_growth_rank, detail_by_code)
@@ -1924,16 +1787,11 @@ def build_release(data_dir: Path, codes: list[str], *, as_of: str | None, offlin
     universe_pct = tracked_count / universe * 100 if universe else None
     # Funnel stage counts are published by the producer from the full enriched
     # universe (never reconstructed from the already-filtered rankings).
-    valuation_dicts: list[dict[str, Any]] = []
-    for detail in enriched:
-        value = detail.get("valuation")
-        if isinstance(value, dict):
-            valuation_dicts.append(value)
     funnel = compute_funnel(
         universe=universe,
         price_complete=sum(1 for detail in enriched if detail.get("dataStatus") == "pass"),
         instrument_excluded=sum(not is_common_stock_code(str(row.get("code"))) for row in (universe_rows or enriched)),
-        valuations=valuation_dicts,
+        valuations=(),  # Legacy valuation counters remain readable in old releases.
         strategy_counts={"trust": len(trust_rank), "growth": len(growth_rank), "lowPosition": len(low_rank)},
         growth_candidates=len(growth_rank),
         growth_valuation_complete=sum(
@@ -2063,8 +1921,7 @@ def build_release(data_dir: Path, codes: list[str], *, as_of: str | None, offlin
             "trustValuationVisibleCount": sum(
                 1
                 for row in trust_rank
-                if isinstance(row.get("currentPeg"), (int, float))
-                and math.isfinite(float(row["currentPeg"]))
+                if row.get("growthValuationStatus") == "available"
             ),
             "lowBaseGap": low_base_gap_summary,
             "lowBaseGrowthGap": low_base_growth_gap,
@@ -2090,7 +1947,7 @@ def build_release(data_dir: Path, codes: list[str], *, as_of: str | None, offlin
         **release,
         "inputHash": hashlib.sha256(canonical).hexdigest(),
         "codeCommit": _git_head(),
-        "formulaVersions": FORMULA_VERSIONS,
+        "formulaVersions": {**FORMULA_VERSIONS, "valuation": GROWTH_TOTAL_RETURN_FORMULA_VERSION},
         "rankingsHash": rankings_hash,
         "baselineRunId": baseline.get("runId"),
         "enrichment": {

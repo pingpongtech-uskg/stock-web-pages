@@ -229,3 +229,34 @@ def calculate_ttm_peg(rows: list[dict[str, Any]], *, as_of: str | None, price: A
     review["status"] = "available"
     review["reasonCodes"] = []
     return valuation, review
+
+
+def legacy_valuation_from_detail(detail: dict[str, Any]) -> dict[str, Any] | None:
+    """Read the historical valuation contract for legacy snapshots."""
+    from pipeline.valuation import derive_growth_inputs
+    health_inputs = detail.get("healthInputs")
+    valuation_current = health_inputs.get("valuationCurrent") if isinstance(health_inputs, dict) else None
+    if not isinstance(valuation_current, dict):
+        valuation_current = {}
+    validated = derive_growth_inputs(detail)
+    quote_day = normalized_date(detail.get("asOf"))
+    raw_quote_value = detail.get("quoteAsOf")
+    raw_quote_day = normalized_date(raw_quote_value)
+    valuation, review = calculate_ttm_peg(
+        validated["rows"], as_of=quote_day,
+        price=validated["current_price"] if quote_day is not None and raw_quote_day == quote_day and validated["price_origin"] == "reported" else None,
+        reported_pe=valuation_current.get("pe"),
+        pe_date=valuation_current.get("date"),
+        freshness_target=latest_completed_quarter(quote_day) if quote_day else None,
+        financial_check=health_inputs.get("financialSourceCheck") if isinstance(health_inputs, dict) else None,
+    )
+    review["quoteAsOf"] = raw_quote_day
+    if review["reasonCodes"] == ["missing_same_day_price"]:
+        if raw_quote_value in (None, ""):
+            review["reasonCodes"] = ["missing_quote_date"]
+        elif raw_quote_day is None:
+            review["reasonCodes"] = ["invalid_quote_date"]
+        elif raw_quote_day != quote_day:
+            review["reasonCodes"] = ["stale_quote"]
+    detail["pegReview"] = review
+    return valuation

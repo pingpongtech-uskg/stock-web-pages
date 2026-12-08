@@ -46,30 +46,16 @@ def test_candidate_round_trip_and_identity(tmp_path, legacy_preview):
         restore(target, artifact, 'req-1', '2026-11-03', '123', '1', '0' * 64)
 
 
-def test_workflow_separates_preparation_from_publication():
+def test_workflow_validates_direct_screening_before_publication():
     workflow = (Path(__file__).resolve().parents[1] / '.github/workflows/daily.yml').read_text()
-    prepare = workflow.split('- name: Freeze new candidate and preview for PEG discovery', 1)[1].split('- uses: actions/download-artifact', 1)[0]
-    assert "if: inputs.source_mode == 'prepare_peg'" in prepare
-    assert 'compression-level: 0' in prepare
-    restore = workflow.split('- name: Restore exact candidate and correlated search manifest', 1)[1].split('- name: Apply fresh PEG evidence', 1)[0]
-    for key in ('requestId', 'marketDate', 'prepareRunId', 'prepareRunAttempt', 'candidateSha256'):
-        assert key in restore
-    publication = workflow.split('- name: Publish validated release to main', 1)[1].split('- uses: actions/upload-artifact', 1)[0]
-    assert "if: inputs.source_mode != 'prepare_peg'" in publication
-    assert 'scripts/publish_validated_release.sh' in publication
+    assert workflow.index('Recompute from existing enriched inputs') < workflow.index('Verify final annotated snapshot')
+    assert workflow.index('Verify final annotated snapshot') < workflow.index('Publish validated release to main')
 
 
-def test_workflow_uploads_exact_attempt_preview_as_a_single_stored_file():
+def test_workflow_has_no_candidate_dispatch_inputs_or_preview_artifact():
     workflow = (Path(__file__).resolve().parents[1] / '.github/workflows/daily.yml').read_text()
-    preview = next(step for step in workflow.split('\n      - ')
-                   if 'name: peg-preview-${{ github.run_id }}-${{ github.run_attempt }}' in step)
-    assert "if: inputs.source_mode == 'prepare_peg'" in preview
-    assert 'uses: actions/upload-artifact@v7' in preview
-    assert 'path: .artifacts/peg-candidate/preview.json\n' in preview
-    assert 'compression-level: 0' in preview
-    assert 'if-no-files-found: error' in preview
-    assert workflow.index('name: peg-candidate-${{ github.run_id }}') < workflow.index(preview)
-    assert 'name: peg-candidate-${{ inputs.prepare_run_id }}-${{ inputs.prepare_run_attempt }}' in workflow
+    for retired in ('prepare_peg', 'finalize_peg', 'peg-preview-', 'search_manifest_commit'):
+        assert retired not in workflow
 
 
 def test_preview_zip_is_small_and_binds_to_frozen_archive(tmp_path):

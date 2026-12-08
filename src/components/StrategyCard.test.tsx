@@ -81,7 +81,6 @@ describe('StrategyCard', () => {
     expect(markup).toContain('總報酬估值參考價（本站整理）')
     expect(markup).toContain('187.32')
     expect(markup).toContain('低估門檻參考價')
-    expect(markup).toContain('祖魯 PEG 交叉參考')
     expect(markup).not.toContain('籌碼參考（不影響策略篩選）')
     expect(markup).not.toContain('董監：')
   })
@@ -102,7 +101,7 @@ describe('StrategyCard', () => {
     expect(markup).toContain('1 檔')
   })
 
-  it('renders one consistent Zulu valuation and current price', () => {
+  it('shows the same total-return valuation on the trust tab', () => {
     const markup = renderToStaticMarkup(
       <StrategyCard presentation={strategyPresentations[0]} rows={[knownRow]} />,
     )
@@ -112,11 +111,8 @@ describe('StrategyCard', () => {
     expect(markup).toContain('2330')
     expect(markup).toContain('現在價格')
     expect(markup).toContain('1,000')
-    expect(markup).toContain('祖魯合理價')
-    expect(markup).toContain('1,450')
-    expect(markup).toContain('目前 PEG')
-    expect(markup).toContain('0.52')
-    expect(markup).toContain('PEG 0.66 價值帶')
+    expect(markup).toContain('187.32')
+    expect(markup).not.toMatch(/PEG|祖魯/)
     expect(markup).toContain('https://statementdog.com/analysis/2330/stock-health-check')
     expect(markup).not.toContain('成長健康：通過')
     expect(markup).not.toContain('未知')
@@ -129,8 +125,8 @@ describe('StrategyCard', () => {
       pegReview: { status: 'needs_review', reasonCodes: ['stale_quote'], currentPeriod: null, priorPeriod: null, sourceRefs: [] },
     }
     const markup = renderToStaticMarkup(<StrategyCard presentation={strategyPresentations[0]} rows={[row]} />)
-    expect(markup).toContain('待核對')
     expect(markup).not.toContain('<strong>0.52</strong>')
+    expect(markup).not.toMatch(/PEG|祖魯/)
   })
 
   it('hides retained trust rows and keeps only new entries', () => {
@@ -155,7 +151,7 @@ describe('StrategyCard', () => {
     expect(markup).not.toContain('9999')
   })
 
-  it('labels growth proxy evidence and never fabricates unavailable prices', () => {
+  it('withholds the reference price when confirmed dividends are missing', () => {
     const row: RankingRow = {
       ...knownRow,
       code: '2888',
@@ -178,10 +174,8 @@ describe('StrategyCard', () => {
       growthHealth: { status: 'pass', passCount: 3, total: 4, reason: '成長健康證據' },
     }
     const markup = renderToStaticMarkup(<StrategyCard presentation={strategyPresentations[1]} rows={[row]} />)
-    expect(markup).toContain('營收成長僅為代理，不等同 EPS 成長')
     expect(markup).toContain('總報酬估值')
     expect(markup).toContain('缺少已確認現金股利資料')
-    expect(markup).toContain('PEG 不可用')
     expect(markup).not.toContain('<strong>0.00</strong>')
   })
 
@@ -219,19 +213,15 @@ describe('StrategyCard', () => {
     expect(markup).toContain('Z -1.20')
     expect(markup).toContain('slope 0.030')
     expect(markup).toContain('現在價格')
-    expect(markup).toContain('目前 PEG')
-    expect(markup).toContain('PEG 不可用')
     expect(markup).not.toContain('成長健康：通過')
   })
 
-  it('marks a trust top10 newcomer without changing PEG display', () => {
+  it('marks a trust top10 newcomer', () => {
     const markup = renderToStaticMarkup(
       <StrategyCard presentation={strategyPresentations[0]} rows={[{ ...knownRow, entryStatus: 'new' }]} />,
     )
 
     expect(markup).toContain('新進榜')
-    expect(markup).toContain('目前 PEG')
-    expect(markup).toContain('0.52')
   })
 
   it('keeps a complete-value observation row visible without exposing machine unknown', () => {
@@ -252,10 +242,7 @@ describe('StrategyCard', () => {
     expect(markup).toContain('1 檔')
     expect(markup).toContain('3413')
     expect(markup).toContain('價格／回歸觀察')
-    expect(markup).toContain('三月營收成長代理')
     expect(markup).not.toContain('unknown')
-    expect(markup).toContain('目前 PEG')
-    expect(markup).toContain('0.52')
   })
 
   it('renders a useful empty state when no known rows remain', () => {
@@ -264,11 +251,10 @@ describe('StrategyCard', () => {
     )
 
     expect(markup).toContain('3.5 年回歸 Z ≤ 0')
-    expect(markup).toContain('PEG 缺值不會排除低位觀察')
     expect(markup).not.toContain('9999')
   })
 
-  it('labels proxy scenario prices and warns on extreme extrapolation', () => {
+  it('hides stale scenario prices on extreme extrapolation', () => {
     const proxyRow: RankingRow = {
       ...knownRow,
       code: '2382',
@@ -280,6 +266,8 @@ describe('StrategyCard', () => {
       currentPe: 14.66,
       currentEps: 22.95,
       extremeExtrapolation: true,
+      growthValuationStatus: 'extreme',
+      growthValuationReason: '極端外推',
       currentPrice: 336.5,
       fairPrice: 11301.25,
       valuePrice075: 8475.94,
@@ -295,13 +283,9 @@ describe('StrategyCard', () => {
       <StrategyCard presentation={strategyPresentations[0]} rows={[proxyRow]} />,
     )
 
-    expect(markup).toContain('代理情境價（PEG=0.75）')
-    expect(markup).toContain('代理情境價（PEG=0.66）')
-    expect(markup).toContain('高成長不可直接外推')
-    expect(markup).toContain('代理情境價為現價 33.6 倍')
-    expect(markup).toContain('成長輸入 177.4%')
     expect(markup).toContain('回歸 2023-03-13～2026-09-11（853/853 筆，Adj Close）')
-    expect(markup).not.toContain('PEG 0.75 價值帶')
+    expect(markup).toContain('極端外推')
+    expect(markup).not.toContain('總報酬估值參考價（本站整理）</small>')
     expect(markup).not.toContain('未知')
   })
 
@@ -320,48 +304,8 @@ describe('StrategyCard', () => {
     expect(markup).toContain('投信十日資料不完整')
   })
 
-  it('shows a concrete PEG reason and EPS evidence on the individual stock row', () => {
-    const row: RankingRow = {
-      ...knownRow,
-      currentPeg: undefined,
-      pegReview: {
-        status: 'not_applicable', reasonCodes: ['declining_growth'],
-        currentPeriod: '2025Q1–2025Q4', priorPeriod: '2024Q1–2024Q4',
-        currentTtmEps: 2, priorTtmEps: 4, epsGrowthPct: -50, asOf: '2026-03-01',
-        quoteAsOf: '2026-03-01',
-        latestEvidencePublishedAt: '2026-02-15T12:00:00Z', sourceRefs: [],
-      },
-    }
-    const markup = renderToStaticMarkup(<StrategyCard presentation={strategyPresentations[0]} rows={[row]} />)
-    expect(markup).toContain('TTM EPS 年增率為負')
-    expect(markup).toContain('本期 EPS 2')
-    expect(markup).toContain('前期 EPS 4')
-    expect(markup).toContain('計算截止日 2026-03-01（非行情日期）')
-    expect(markup).toContain('行情日期 2026-03-01')
-  })
 
-  it('shows period and quote date alongside an available PEG', () => {
-    const row: RankingRow = {
-      ...knownRow,
-      pegReview: {
-        status: 'available', reasonCodes: [],
-        currentPeriod: '2025Q3–2026Q2', priorPeriod: '2024Q3–2025Q2',
-        expectedLatestQuarter: null, quoteAsOf: '2026-11-03', sourceRefs: [],
-      },
-    }
-    const markup = renderToStaticMarkup(<StrategyCard presentation={strategyPresentations[0]} rows={[row]} />)
-    expect(markup).toContain('EPS 期別 2025Q3–2026Q2')
-    expect(markup).toContain('行情日期 2026-11-03')
-  })
 
-  it('shows the observed quarter count when PEG history is insufficient', () => {
-    const row: RankingRow = {
-      ...knownRow,
-      pegReview: { status: 'needs_review', reasonCodes: ['insufficient_quarters'], currentPeriod: null, priorPeriod: null, availableQuarterCount: 3, sourceRefs: [] },
-    }
-    const markup = renderToStaticMarkup(<StrategyCard presentation={strategyPresentations[0]} rows={[row]} />)
-    expect(markup).toContain('可用季度 3/8')
-  })
 })
 
 
