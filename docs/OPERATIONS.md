@@ -63,8 +63,8 @@ Backfill uses only the six retained real market dates: 2026-09-08, 2026-09-11, 2
 
 Free FinMind supplementation may leave partial financial coverage. Report the selected count, complete valuation input count, missing-input reasons and remaining queue separately. A successful validated screening can still be degraded; a missing input never becomes zero, pass, or a fabricated historical value.
 
-## Growth valuation publication contract
+## Total-return valuation publication contract
 
-Growth rankings use `growth-total-return-pe-v1` as their primary valuation; Zulu PEG is an optional cross-reference. The publication verifier must validate the primary method, version, availability, input numbers and recomputed growth outputs independently of PEG. Never fabricate PEG or remove a valid growth fair price to pass the gate. Ordinary PEG strategies retain their complete PEG requirements.
+New releases use `growth-total-return-pe-v1` across the three strategies. The publication verifier checks the method, version, availability, inputs and recomputed outputs. Growth rankings require a ratio of at least 1.2. Trust and low-position rankings retain rows with unavailable valuation. The verifier continues to accept historical valuation formats.
 
 On 2026-10-16, Actions run `38884306409` acquired current official data but failed with `ranking_row_valuation_partial:growth`: the old gate required optional PEG alongside a valid growth fair price. `scripts/test_growth_ranking_contract.py` now exercises actual producer output without PEG and rejects incomplete, inconsistent or extreme growth estimates. This regression belongs in the existing pre-publication Python test gate.

@@ -3,7 +3,6 @@ import { Component, createContext, useContext, useEffect, useState, Fragment, ty
 import { HistoryPanel } from './components/HistoryPanel'
 import { MarketVolumeIndicator } from './components/MarketVolumeIndicator'
 import { StrategyCard } from './components/StrategyCard'
-import { PegReviewSection } from './components/PegReviewSection'
 import { DataStatus } from './components/DataStatus'
 import { PublicationNotice } from './components/PublicationNotice'
 import { loadLatestRelease, type LoadedRelease } from './data/api'
@@ -76,10 +75,28 @@ export interface DashboardStrategyBlock {
   rows: RankingRow[]
 }
 
-export function dashboardStrategyRows(release: Pick<Release, 'rankings'>): DashboardStrategyBlock[] {
+export function dashboardStrategyRows(release: Pick<Release, 'rankings'> & Partial<Pick<Release, 'stocks'>>): DashboardStrategyBlock[] {
+  const valuations = release.stocks && new Map(release.stocks.map((stock) => [stock.code, stock.growthValuation]))
   return strategyPresentations.map((presentation) => ({
     presentation,
-    rows: release.rankings[presentation.key],
+    rows: valuations ? release.rankings[presentation.key].map((row) => {
+      const valuation = valuations.get(row.code)
+      if (row.growthValuationStatus || !valuation) return row
+      return {
+        ...row,
+        currentPe: valuation.current_pe,
+        valuationMethod: valuation.method,
+        valuationGrowthMethodLabel: valuation.growth_method_label,
+        growthValuationStatus: valuation.status,
+        growthValuationReason: valuation.reason,
+        growthTotalReturnPe: valuation.total_return_pe,
+        growthFairPrice: valuation.fair_price,
+        growthBuyZonePrice: valuation.buy_zone_price,
+        growthConservativeGrowth: valuation.conservative_growth,
+        growthDividendYield: valuation.dividend_yield,
+        growthForwardEps: valuation.forward_eps,
+      }
+    }) : release.rankings[presentation.key],
   }))
 }
 
@@ -185,7 +202,7 @@ function DashboardContent({ release, dataSource, contentHash, onReload, refreshE
           <div>
             <p className="site-kicker">TAIWAN STOCK RESEARCH</p>
             <h1>台股三策略選股</h1>
-            <p className="dashboard-intro">主要 PEG 依連續可比的 TTM EPS 年增率計算；逐檔查核清單說明待核對與不適用項目。切換策略 tab 查看候選與估值證據。</p>
+            <p className="dashboard-intro">切換策略查看候選與總報酬估值。</p>
           </div>
           <div className="dashboard-meta" aria-label="資料資訊">
             <button className="history-nav-button" onClick={historyView ? returnToLatest : showHistory} aria-pressed={historyView}>{historyView ? '返回最新發布' : '歷史篩選'}</button>
@@ -208,7 +225,6 @@ function DashboardContent({ release, dataSource, contentHash, onReload, refreshE
           trustSignalCount={release.summary.trustSignalCount}
           trustNewEntryCount={release.summary.trustNewEntryCount}
         />
-        <PegReviewSection stocks={release.stocks} />
 
         <div className="strategy-tabs" role="tablist" aria-label="股票策略">
           {blocks.map((block, index) => {
@@ -355,10 +371,9 @@ export function CoverageFunnelView({ funnel, strategy, coverage, growthStocks = 
       </>
         : <>
           <p>{strategy === 'trust'
-            ? `投信訊號：Top10 新進榜 ${trustSignalCount ?? '—'} 檔；新進榜確認 ${trustNewEntryCount ?? '—'} 檔。條件只依官方排名差集，不受 PE／PEG 缺值影響。`
+            ? `投信訊號：Top10 新進榜 ${trustSignalCount ?? '—'} 檔；新進榜確認 ${trustNewEntryCount ?? '—'} 檔。條件依官方排名差集判定。`
             : '低位條件：同一 A 母體、合格調整價與 3.5 年回歸可用、Z ≤ 0、slope > 0；健康與估值資料是旁證，不隱藏價格觀察。'}</p>
           {strategy === 'trust' && <p>本次比較只涵蓋發布資料日 {marketDate || '未知'}；較新交易日尚未驗證。</p>}
-          <p>估值旁證：祖魯 PEG 可計算 {funnel.valuationComplete} 檔 · PEG 低於 0.75 {funnel.pegCandidates} 檔 · 正式 EPS {funnel.formalValuations} 檔 · 代理估算 {funnel.proxyValuations} 檔；不作此策略必要門檻。</p>
         </>}
     </section>
   )
