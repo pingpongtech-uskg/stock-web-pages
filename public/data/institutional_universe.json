@@ -514,7 +514,7 @@
       "TPEx:insti/dailyTrade"
     ],
     "sourceMethod": "兩市場每日投信買進／賣出；TPEx 張數轉股；最近10個市場日累積；不在子集合內重算",
-    "asOfFetchedAt": "2026-12-09T12:01:41+00:00",
+    "asOfFetchedAt": "2026-12-09T13:01:34+00:00",
     "marketDates": [
       "2026-12-09",
       "2026-12-08",
@@ -9823,24 +9823,25 @@
       "evidenceLevel": "verified_cached_after_refresh_failure",
       "markets": {
         "TWSE": {
-          "evidenceLevel": "fresh_response",
-          "reportedDate": "2026-12-09",
-          "unit": "shares",
           "market": "TWSE",
           "rawSha256": "2b625057436959f752e59bcb3ef50a40cbe59f1fbb738895d99edb81a99589f2",
-          "retrievedAt": "2026-12-09T12:01:16.588793Z",
+          "unit": "shares",
+          "retrievedAt": "2026-12-09T13:01:21.384356Z",
+          "evidenceLevel": "fresh_response",
+          "reportedDate": "2026-12-09",
           "requestDate": "2026-12-09"
         },
         "TPEx": {
-          "evidenceLevel": "verified_cached_after_refresh_failure",
-          "reportedDate": "2026-12-09",
-          "unit": "shares",
           "market": "TPEx",
           "rawSha256": "765443b6f71b330a1db9369671140e2fe4fd6a0d969a607ba9299c312b80bfbf",
+          "unit": "shares",
           "retrievedAt": "2026-12-09T11:01:11.842168Z",
+          "evidenceLevel": "verified_cached_after_refresh_failure",
+          "reportedDate": "2026-12-09",
           "requestDate": "2026-12-09",
           "refreshFailure": {
-            "category": "transport_error"
+            "category": "http_5xx",
+            "status": 525
           }
         }
       },
@@ -9849,24 +9850,25 @@
           "marketDate": "2026-12-09",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-09",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "2b625057436959f752e59bcb3ef50a40cbe59f1fbb738895d99edb81a99589f2",
-              "retrievedAt": "2026-12-09T12:01:16.588793Z",
+              "unit": "shares",
+              "retrievedAt": "2026-12-09T13:01:21.384356Z",
+              "evidenceLevel": "fresh_response",
+              "reportedDate": "2026-12-09",
               "requestDate": "2026-12-09"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cached_after_refresh_failure",
-              "reportedDate": "2026-12-09",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "765443b6f71b330a1db9369671140e2fe4fd6a0d969a607ba9299c312b80bfbf",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T11:01:11.842168Z",
+              "evidenceLevel": "verified_cached_after_refresh_failure",
+              "reportedDate": "2026-12-09",
               "requestDate": "2026-12-09",
               "refreshFailure": {
-                "category": "transport_error"
+                "category": "http_5xx",
+                "status": 525
               }
             }
           }
@@ -9875,21 +9877,21 @@
           "marketDate": "2026-12-08",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-08",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "53cab5a297efe21af5ae4ae1862110a41c6c94fd69ddd6a3bd745b693409a093",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:17.750041Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-08",
               "requestDate": "2026-12-08"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-08",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "47118c9d3656706e320a66375f033cf7fb09efcfde01e4ccfb8091433aa9e87a",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:20.984347Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-08",
               "requestDate": "2026-12-08"
             }
           }
@@ -9898,21 +9900,21 @@
           "marketDate": "2026-12-07",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-07",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "3389a2560d208168fb165863af3b60f581dd665f85d71e60431184065bee3a7b",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:23.413538Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-07",
               "requestDate": "2026-12-07"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-07",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "f0003d06626e85c8650dd4a005ec966c733bea01e1c5c8413c6cff9b699fdb00",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:25.460940Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-07",
               "requestDate": "2026-12-07"
             }
           }
@@ -9921,21 +9923,21 @@
           "marketDate": "2026-12-04",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-04",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "74185aca56ec1a647ca67a7999b088b058b5985b59fa92105b5fcad05788836e",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:28.087513Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-04",
               "requestDate": "2026-12-04"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-04",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "3f8f28bd1d134bc53e2a838ac34526ad87b4d656844582ef972a3037d3011c6e",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:29.948269Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-04",
               "requestDate": "2026-12-04"
             }
           }
@@ -9944,21 +9946,21 @@
           "marketDate": "2026-12-03",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-03",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "7cd1aa3bc8e88522e10043f6c7c31c79ecb2ab3b2170c185b41f0cc8c5ecb891",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:31.338727Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-03",
               "requestDate": "2026-12-03"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-03",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "38be6406ab89d32ed9564751456867aebc47e2ef1549235ca1d6bd70bc96da66",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:33.390022Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-03",
               "requestDate": "2026-12-03"
             }
           }
@@ -9967,21 +9969,21 @@
           "marketDate": "2026-12-02",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-02",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "a5ffbdfe7520aa5319ca02636437e0db5aa9768c43b5eee5aec636a1f695cdd2",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:35.049361Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-02",
               "requestDate": "2026-12-02"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-02",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "b1cbea96b28598b90ef71104f887fae1d62009d4f8aa85fcda229b4420ebe942",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:37.046205Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-02",
               "requestDate": "2026-12-02"
             }
           }
@@ -9990,21 +9992,21 @@
           "marketDate": "2026-12-01",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-01",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "0df3049cb7f1bbf1c53372e3899c455c6d0480302b96629f9acfd16d6b443765",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:38.717348Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-01",
               "requestDate": "2026-12-01"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-01",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "83ed7cc4e691f3f70f9ad63d86745fdeb9a1fb48b70c742cde06a1df2413af81",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:41.390167Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-12-01",
               "requestDate": "2026-12-01"
             }
           }
@@ -10013,21 +10015,21 @@
           "marketDate": "2026-11-30",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-30",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "f45a03523cf7f88d156dd78d4db0e7babb056074d84f744decd88349183db841",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:43.132757Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-30",
               "requestDate": "2026-11-30"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-30",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "331ebe58494d8f4d26860c1967d52d69c542e89b945209ea975e2754f2270c69",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:45.594363Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-30",
               "requestDate": "2026-11-30"
             }
           }
@@ -10036,21 +10038,21 @@
           "marketDate": "2026-11-27",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-27",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "d50c84ffe10144ce400854102eb90cb6e51c6e44bb5df7c2c0a4392e163a709b",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:46.786993Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-27",
               "requestDate": "2026-11-27"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-27",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "943b7f0e97bdc967b59e234865f3eb1684a383de6b28230bfeaea9323320745f",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:48.368938Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-27",
               "requestDate": "2026-11-27"
             }
           }
@@ -10059,21 +10061,21 @@
           "marketDate": "2026-11-26",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-26",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "976a04b0d0a3531a56a7837db80e2ebdca1442cbc8dd466314f88a318c9a2a0a",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:49.526045Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-26",
               "requestDate": "2026-11-26"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-26",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "bf88b7544a947acd366f5f70e3c19481cf039cd5dc7618b97b1d70f82d038e4b",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:54.832617Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-26",
               "requestDate": "2026-11-26"
             }
           }
@@ -10082,21 +10084,21 @@
           "marketDate": "2026-11-25",
           "markets": {
             "TWSE": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-25",
-              "unit": "shares",
               "market": "TWSE",
               "rawSha256": "7dd788dc77e53c99a1fd5bd241132ab0e8a96bd3e197212b21ed0d7f0ef20fe4",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:57.317369Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-25",
               "requestDate": "2026-11-25"
             },
             "TPEx": {
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-11-25",
-              "unit": "shares",
               "market": "TPEx",
               "rawSha256": "21e64d24a5d6bc61cb32556ef7fd9a27829adbf22dd271b75db7dbc339b47149",
+              "unit": "shares",
               "retrievedAt": "2026-12-09T10:02:58.692578Z",
+              "evidenceLevel": "verified_cache_replay",
+              "reportedDate": "2026-11-25",
               "requestDate": "2026-11-25"
             }
           }
