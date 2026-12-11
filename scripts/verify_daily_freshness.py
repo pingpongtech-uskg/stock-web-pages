@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import re
 import sys
 from datetime import date
@@ -184,7 +185,29 @@ def _save_annotated_manifest(data_dir: Path, release: dict[str, Any], manifest: 
     save(data_dir / "releases" / release["runId"] / "manifest.json", updated)
 
 
-def annotate_publish_advisory(data_dir: Path, config_path: Path, requested_market_date: str | None = None) -> list[str]:
+def _has_current_raw_close(detail: dict[str, Any], expected_market_date: str) -> bool:
+    price = detail.get("lastPrice")
+    valid_quote = (
+        detail.get("quoteBasis") == "raw_close"
+        and detail.get("quoteAsOf") == expected_market_date
+        and isinstance(price, (int, float))
+        and not isinstance(price, bool)
+    )
+    if not valid_quote:
+        return False
+    try:
+        return math.isfinite(float(price)) and price > 0
+    except (OverflowError, ValueError):
+        return False
+
+
+def annotate_publish_advisory(
+    data_dir: Path,
+    config_path: Path,
+    requested_market_date: str | None = None,
+    *,
+    require_current_raw_close: bool = False,
+) -> list[str]:
     """Persist data gaps as visible degraded-release metadata instead of blocking publication."""
     latest_path = data_dir / "latest.json"
     release = load(latest_path)
@@ -196,7 +219,14 @@ def annotate_publish_advisory(data_dir: Path, config_path: Path, requested_marke
             raise ValueError("requested_market_date_invalid") from exc
     manifest = _original_manifest(data_dir, release)
     errors = freshness_errors(data_dir, config_path, requested_market_date)
-    expected = requested_market_date or latest_market_date(load(config_path)) or str(release.get("marketDate") or "")
+    configured_market_date = latest_market_date(load(config_path))
+    expected = requested_market_date or configured_market_date or str(release.get("marketDate") or "")
+    details = _release_details(data_dir, release)
+    raw_close_market_date = requested_market_date or configured_market_date
+    if require_current_raw_close and raw_close_market_date and not any(
+        _has_current_raw_close(detail, raw_close_market_date) for detail in details
+    ):
+        raise ValueError(f"systemic_raw_close_outage:{raw_close_market_date}")
     warnings: list[dict[str, Any]] = []
     by_stock: dict[str, list[str]] = {}
     stock_messages: dict[str, list[str]] = {}
@@ -265,6 +295,7 @@ def main() -> int:
     parser.add_argument("--market-date")
     parser.add_argument("--universe-only", action="store_true")
     parser.add_argument("--publish-advisory", action="store_true", help="publish data freshness gaps as warnings instead of failing the release")
+    parser.add_argument("--require-current-raw-close", action="store_true", help="block advisory publication when no stock has a valid raw close for the requested market date")
     args = parser.parse_args()
     try:
         if args.universe_only:
@@ -275,7 +306,10 @@ def main() -> int:
             if (load(Path(args.config)).get('universe') or {}).get('stale'):
                 errors.append('official_universe_stale')
         elif args.publish_advisory:
-            errors = annotate_publish_advisory(Path(args.data_dir), Path(args.config), args.market_date)
+            errors = annotate_publish_advisory(
+                Path(args.data_dir), Path(args.config), args.market_date,
+                require_current_raw_close=args.require_current_raw_close,
+            )
         else:
             errors = freshness_errors(Path(args.data_dir), Path(args.config), args.market_date)
     except (OSError, ValueError, json.JSONDecodeError) as exc:

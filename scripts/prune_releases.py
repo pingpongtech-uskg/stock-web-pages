@@ -11,6 +11,10 @@ def _total_bytes(data: Path) -> int:
     return sum(path.stat().st_size for path in data.rglob('*') if path.is_file())
 
 
+def _archive_v1_bytes(data: Path) -> int:
+    return _total_bytes(data / 'archive' / 'v1')
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument('--data-dir', type=Path, required=True)
@@ -53,9 +57,11 @@ def main(argv=None):
         if path.name not in keep:
             shutil.rmtree(path)
 
+    archive_bytes = _archive_v1_bytes(data)
     total = _total_bytes(data)
+    measured = total - archive_bytes
     for path in reversed(dirs):
-        if total <= args.max_bytes:
+        if measured <= args.max_bytes:
             break
         if path.name == current or path.name not in keep:
             continue
@@ -63,9 +69,12 @@ def main(argv=None):
         keep.remove(path.name)
         print(f'prune_removed_for_size={path.name}')
         total = _total_bytes(data)
+        measured = total - archive_bytes
 
-    if total > args.max_bytes:
-        print(f'prune_blocked=size:{total}')
+    print(f'prune_measured_bytes={measured}')
+    print(f'prune_archive_v1_bytes={archive_bytes}')
+    if measured > args.max_bytes:
+        print(f'prune_blocked=size:{measured}')
         return 1
     print('prune_ok')
     return 0

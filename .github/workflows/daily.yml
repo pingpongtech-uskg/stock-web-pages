@@ -253,7 +253,7 @@ jobs:
         run: python scripts/refresh_snapshot.py --recompute-existing --as-of "$MARKET_DATE" --output public/data --ownership-snapshot .cache/ownership_snapshot.json
       - run: python scripts/verify_snapshot.py --require-growth-coverage
       - name: Publish latest data with per-stock freshness warnings
-        run: python scripts/verify_daily_freshness.py --market-date "$MARKET_DATE" --data-dir public/data --config config/tracked_symbols.json --publish-advisory
+        run: python scripts/verify_daily_freshness.py --market-date "$MARKET_DATE" --data-dir public/data --config config/tracked_symbols.json --publish-advisory --require-current-raw-close
       - name: Verify final annotated snapshot numbers and manifest
         run: python scripts/verify_snapshot.py --require-growth-coverage
       - name: Build lightweight publication fingerprint

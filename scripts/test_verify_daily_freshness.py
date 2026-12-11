@@ -167,6 +167,57 @@ def test_publish_advisory_keeps_release_and_marks_only_affected_stock(tmp_path, 
     assert '6173' in capsys.readouterr().out
 
 
+def test_daily_raw_close_guard_blocks_zero_current_raw_quotes_without_writing(tmp_path):
+    from scripts.verify_daily_freshness import annotate_publish_advisory
+
+    data = tmp_path / 'data'
+    stocks = data / 'releases' / 'run' / 'stocks'
+    stocks.mkdir(parents=True)
+    config = tmp_path / 'config.json'
+    config.write_text(json.dumps({'universe': {'marketDates': ['2026-12-10']}}))
+    latest_path = data / 'latest.json'
+    latest = {'runId': 'run', 'marketDate': '2026-12-10', 'stocks': [{'code': code} for code in ('2330', '2317', '2881')], 'rankings': {}}
+    latest_path.write_text(json.dumps(latest))
+    for code, detail in {
+        '2330': {'lastPrice': 100, 'quoteAsOf': '2026-12-10', 'quoteBasis': 'adjusted'},
+        '2317': {'lastPrice': 100, 'quoteAsOf': '2026-12-09', 'quoteBasis': 'raw_close'},
+        '2881': {'lastPrice': True, 'quoteAsOf': '2026-12-10', 'quoteBasis': 'raw_close'},
+    }.items():
+        (stocks / f'{code}.json').write_text(json.dumps(detail))
+    before = latest_path.read_bytes()
+
+    import pytest
+    with pytest.raises(ValueError, match='systemic_raw_close_outage:2026-12-10'):
+        annotate_publish_advisory(data, config, require_current_raw_close=True)
+    assert latest_path.read_bytes() == before
+
+
+def test_daily_raw_close_guard_allows_per_stock_gaps_with_one_current_quote(tmp_path):
+    from scripts.verify_daily_freshness import annotate_publish_advisory
+
+    data = tmp_path / 'data'
+    stocks = data / 'releases' / 'run' / 'stocks'
+    stocks.mkdir(parents=True)
+    config = tmp_path / 'config.json'
+    config.write_text(json.dumps({'universe': {'marketDates': ['2026-12-10']}}))
+    (stocks / '2330.json').write_text(json.dumps({
+        'lastPrice': 100, 'quoteAsOf': '2026-12-10', 'quoteBasis': 'raw_close',
+    }))
+    (stocks / '2317.json').write_text(json.dumps({
+        'lastPrice': None, 'quoteAsOf': None, 'quoteBasis': 'unknown',
+    }))
+    latest_path = data / 'latest.json'
+    latest_path.write_text(json.dumps({
+        'runId': 'run', 'marketDate': '2026-12-10', 'stocks': [{'code': '2330'}, {'code': '2317'}], 'rankings': {},
+    }))
+
+    errors = annotate_publish_advisory(data, config, require_current_raw_close=True)
+    updated = json.loads(latest_path.read_text())
+    assert errors
+    assert updated['freshness'] == 'degraded'
+    assert updated['dataQuality']['affectedStockCount'] >= 1
+
+
 def publisher_fixture(tmp_path, monkeypatch, *, current=False, old_annotations=False):
     from datetime import date, timedelta
     from scripts import refresh_snapshot

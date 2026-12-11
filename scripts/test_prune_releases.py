@@ -52,6 +52,25 @@ def test_prune_keeps_current_if_size_guard_cannot_be_met(tmp_path, capsys):
     assert 'prune_blocked=size:' in capsys.readouterr().out
 
 
+def test_prune_size_cap_excludes_preserved_v1_archive(tmp_path, capsys):
+    data = tmp_path / 'data'
+    current = _release(data, 'current', 100, 1)
+    _latest(data, 'current')
+    archive = data / 'archive' / 'v1'
+    archive.mkdir(parents=True)
+    archive_file = archive / 'history.json'
+    archive_file.write_bytes(b'a' * 500)
+    measured_bytes = (data / 'latest.json').stat().st_size + 100
+
+    assert main(['--data-dir', str(data), '--max-bytes', '200']) == 0
+
+    output = capsys.readouterr().out
+    assert current.exists()
+    assert archive_file.exists()
+    assert f'prune_measured_bytes={measured_bytes}' in output
+    assert 'prune_archive_v1_bytes=500' in output
+
+
 def test_prune_guard_missing_current(tmp_path, capsys):
     data = tmp_path / 'data'
     releases = data / 'releases'
