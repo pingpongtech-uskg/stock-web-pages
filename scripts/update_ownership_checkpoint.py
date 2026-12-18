@@ -229,6 +229,99 @@ def advance_state(state: dict,roster: list[str],priority: list[str],verified_mar
             'receipts':state['receipts'],'directorPeriods':state.get('directorPeriods',{})}
 
 
+def _retained_rows(state: dict) -> list[dict]:
+    """Keep trend months, scheduled jobs and the latest actual 12-month pair."""
+    from pipeline.ownership_inputs import merge_ownership_rows
+    month=state['verifiedMarketDate'][:7]
+    periods={code:{*state['targetMonths'],month} for code in state['roster']}
+    for job in state['jobs']:
+        if job['code'] in periods:
+            periods[job['code']].add(job['period'])
+    latest={}
+    for row in state['rows']:
+        code=row['code']
+        if code in periods and row['period']<month and row.get('directorSupervisorPct') is not None:
+            latest[code]=max(latest.get(code,''),row['period'])
+    for code,period in [*latest.items(),*state.get('directorPeriods',{}).items()]:
+        if code in periods:
+            periods[code].update([period,shift_month(period,-12)])
+    rows=[]
+    for row in state['rows']:
+        if row['period'] not in periods.get(row['code'],()):
+            continue
+        observations=row.get('sourceObservations') or [row]
+        daily=[obs for obs in observations if obs.get('sourceURL')==TDCC_URL]
+        if len(daily)<2:
+            rows.append(row)
+            continue
+        # Match the evaluator's latest date, retaining conflicting values on that date.
+        newest=max(obs['sourceDate'] for obs in daily)
+        distinct={}
+        for obs in daily:
+            if obs['sourceDate']==newest:
+                key=_canonical({k:v for k,v in obs.items() if k not in {'retrievedAt','rawReceiptPath','rawSha256'}})
+                distinct[key]=obs
+        selected={id(obs) for obs in distinct.values()}
+        kept=[obs for obs in observations if obs.get('sourceURL')!=TDCC_URL or id(obs) in selected]
+        rows.extend(merge_ownership_rows(kept))
+    return rows
+
+
+def _evidence_keys(receipt,active,periods):
+    """One discovery response may still prove dates omitted by later refreshes."""
+    source=receipt['source']
+    if source in {'DIRECTOR_PERIODS','TDCC_DATES','TDCC_LATEST'}:
+        yield source,receipt['sourceURL']
+        if source=='DIRECTOR_PERIODS':
+            for row in receipt['rows']:
+                if (row['code'],row['period']) in periods:
+                    yield source,row['code'],row['period']
+        return
+    if receipt['rows']:
+        return
+    params=receipt['parameters']
+    if source=='MOPS' and params.get('companyId'):
+        period=f"{int(params['year'])+1911:04d}-{int(params['month']):02d}"
+        key=(source,params['companyId'],period)
+    elif source=='TDCC' and params.get('stockNo'):
+        selected=params['scaDate']
+        key=(source,params['stockNo'],selected[:4]+'-'+selected[4:6])
+    else:
+        return
+    if key in active:
+        yield key
+
+
+def compact_checkpoint(state: dict,directory: Path) -> dict:
+    """Persist live evidence before collecting obsolete content-addressed files."""
+    rows=_retained_rows(state)
+    linked={obs['rawReceiptPath'] for row in rows for obs in row.get('sourceObservations') or [row]}
+    discovery={}
+    active={(job['source'],job['code'],job['period']) for job in state['jobs']}
+    periods={(code,month) for code,month in state.get('directorPeriods',{}).items() if code in state['roster']}
+    for receipt in state['receipts']:
+        for key in _evidence_keys(receipt,active,periods):
+            if key not in discovery or receipt['retrievedAt']>=discovery[key]['retrievedAt']:
+                discovery[key]=receipt
+    linked.update('receipts/'+r['receiptFile'] for r in discovery.values())
+    retained={r['receiptFile']:r for r in state['receipts'] if 'receipts/'+r['receiptFile'] in linked}
+    if len(retained)!=len(linked):
+        raise ValueError('missing ownership evidence')
+    result={**state,'rows':rows,'receipts':list(retained.values())}
+    files=safe_directory(directory/'receipts')
+    live=set(retained)|{r['rawFile'] for r in retained.values()}
+    obsolete=[]
+    for path in files.glob('*'):
+        if path.is_symlink() or not path.is_file() or not re.fullmatch(r'[a-f0-9]{64}\.(?:raw|json)',path.name):
+            raise ValueError('invalid ownership receipt file')
+        if path.name not in live:
+            obsolete.append(path)
+    save_state(directory,result)
+    for path in obsolete:
+        path.unlink()
+    return result
+
+
 def _hash(raw):
     return hashlib.sha256(raw).hexdigest()
 
@@ -528,6 +621,7 @@ def main(argv=None):
             state=import_bootstrap(state,directory,Path(args.bootstrap_directory))
         result=state if args.import_only else run_batch(state,directory,make_worker(directory,state['roster'],args.verified_market_date),max_requests=args.max_requests,
                          max_runtime_seconds=args.max_runtime_seconds)
+        result=compact_checkpoint(result,directory)
         output=Path(args.snapshot_output)
         _save_snapshot(output,_snapshot(result))
         manifest=build_manifest(directory,output,args.source_git_commit,request_id=args.request_id,
