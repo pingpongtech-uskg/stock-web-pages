@@ -18,7 +18,7 @@ export interface StrategyPresentation {
   accent: StrategyAccent
 }
 
-export const GROWTH_TOTAL_RETURN_FORMULA = '保守獲利成長率 = 多年度 EPS 年複合成長率（CAGR）× 0.8。保守獲利成長率與已確認現金股利殖利率各自換算為百分點，相加得到總報酬率。總報酬本益比 = 總報酬率（百分點）÷ 目前 PE。Forward EPS = TTM EPS ×（1 + 保守獲利成長率的小數值）。總報酬估值參考價 = Forward EPS × 總報酬率（百分點）。總報酬本益比 ≥ 1.2 才列低估研究候選。缺已確認股利、缺多年度 EPS 或遇極端外推，估值參考價顯示為不可用。'
+export const GROWTH_TOTAL_RETURN_FORMULA = '保守獲利成長率 = 多年度 EPS 年複合成長率（CAGR）× 0.8。保守獲利成長率與已確認現金股利殖利率各自換算為百分點，相加得到總報酬率。總報酬本益比 = 總報酬率（百分點）÷ 目前 PE。E = TTM EPS，g = 保守獲利成長率（百分點，16.7% 取 16.7），D = 最近已確認的年度每股現金股利。參考價 P = (E × g + √((E × g)² + 400 × k × E × D)) ÷ (2 × k)。總報酬估值參考價 k = 1.0，低估門檻參考價 k = 1.2。總報酬本益比 ≥ 1.2 才列低估研究候選。缺已確認股利、缺多年度 EPS 或遇極端外推，估值參考價顯示為不可用。'
 
 export const strategyPresentations: readonly StrategyPresentation[] = [
   {

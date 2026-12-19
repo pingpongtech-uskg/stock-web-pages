@@ -11,7 +11,9 @@ describe('strategy presentation', () => {
     expect(GROWTH_TOTAL_RETURN_FORMULA).toContain('多年度 EPS 年複合成長率（CAGR）× 0.8')
     expect(GROWTH_TOTAL_RETURN_FORMULA).toContain('各自換算為百分點')
     expect(GROWTH_TOTAL_RETURN_FORMULA).toContain('總報酬本益比 ≥ 1.2')
-    expect(GROWTH_TOTAL_RETURN_FORMULA).not.toMatch(/PEG|祖魯/)
+    expect(GROWTH_TOTAL_RETURN_FORMULA).not.toMatch(/PEG|祖魯|Forward EPS/)
+    expect(GROWTH_TOTAL_RETURN_FORMULA).toContain('400 × k × E × D')
+    expect(GROWTH_TOTAL_RETURN_FORMULA).toContain('低估門檻參考價 k = 1.2')
   })
 
   it('explains the actual trust and low-position empty conditions', () => {

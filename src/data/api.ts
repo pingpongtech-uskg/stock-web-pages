@@ -15,7 +15,7 @@ const ROW_NULLABLE_NUMBERS = [
 ] as const
 
 type UnknownRecord = Record<string, unknown>
-const RELEASE_CACHE_KEY = 'taiwan-stock-research:last-valid-release:v1'
+const RELEASE_CACHE_KEY = 'taiwan-stock-research:last-valid-release:v2'
 
 function isRecord(value: unknown): value is UnknownRecord {
   return typeof value === 'object' && value !== null && !Array.isArray(value)

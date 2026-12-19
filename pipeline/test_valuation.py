@@ -120,7 +120,7 @@ def test_teacher_total_return_pe_uses_conservative_growth_and_dividend():
         current_pe=13,
         ttm_eps=100 / 13,
         earnings_growth=0.20,
-        dividend_yield=0.05,
+        dividend_yield=0.05, cash_dividend=5,
     )
 
     assert result["status"] == "available"
@@ -129,9 +129,32 @@ def test_teacher_total_return_pe_uses_conservative_growth_and_dividend():
     assert math.isclose(result["total_return_pct"], 21.0)
     assert math.isclose(result["total_return_pe"], 21 / 13)
     assert math.isclose(result["fair_pe"], 21.0)
-    assert math.isclose(result["fair_price"], result["forward_eps"] * 21.0)
-    assert math.isclose(result["buy_zone_price"], result["forward_eps"] * (21.0 / 1.2))
+    for field, k in (("fair_price", 1.0), ("buy_zone_price", 1.2)):
+        p = result[field]
+        assert math.isclose((16 + 500 / p) / (p / (100 / 13)), k)
+    assert not math.isclose(result["buy_zone_price"], result["fair_price"] / 1.2)
     assert result["undervalued"] is True
+
+
+@pytest.mark.parametrize("cash", [0, 5, None, -1, math.nan, math.inf])
+def test_reference_prices_use_confirmed_cash_independent_of_quote(cash):
+    def at(price):
+        return calculate_growth_total_return_valuation(
+            current_price=price, current_pe=price / 6.43, ttm_eps=6.43,
+            earnings_growth=0.2088428973144587, dividend_yield=(cash or 0) / price,
+            cash_dividend=cash,
+        )
+
+    a, b = at(73.4), at(95)
+    if cash is None or not math.isfinite(cash) or cash < 0:
+        assert a["status"] == "unavailable"
+        assert a["fair_price"] is a["buy_zone_price"] is None
+        return
+    assert a["total_return_pe"] != b["total_return_pe"]
+    for field, k in (("fair_price", 1.0), ("buy_zone_price", 1.2)):
+        assert a[field] == b[field]
+        p = a[field]
+        assert math.isclose((100 * a["conservative_growth"] + 100 * cash / p) * 6.43 / p, k)
 
 
 def test_stable_eps_growth_uses_multi_year_cagr_not_single_ltm_jump():
@@ -157,7 +180,7 @@ def test_teacher_total_return_pe_fails_closed_for_missing_dividend_and_extreme_g
         current_price=100, current_pe=10, ttm_eps=10, earnings_growth=0.30, dividend_yield=None,
     )
     extreme = calculate_growth_total_return_valuation(
-        current_price=100, current_pe=10, ttm_eps=10, earnings_growth=1.50, dividend_yield=0.05,
+        current_price=100, current_pe=10, ttm_eps=10, earnings_growth=1.50, dividend_yield=0.05, cash_dividend=5,
     )
 
     assert missing_dividend["status"] == "unavailable"

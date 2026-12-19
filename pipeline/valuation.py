@@ -230,6 +230,12 @@ def derive_growth_inputs(detail: dict[str, Any]) -> dict[str, Any]:
             "ttm_eps_reason": eps_reason}
 
 
+def _reference_price(eps: float, growth_points: float, cash: float, k: float) -> float:
+    """Positive solution of (growth_points + 100 * cash / P) / (P / eps) = k."""
+    eg = eps * growth_points
+    return (eg + math.sqrt(eg * eg + 400.0 * k * eps * cash)) / (2.0 * k)
+
+
 def calculate_growth_total_return_valuation(
     *,
     current_price: float | int | None,
@@ -237,6 +243,7 @@ def calculate_growth_total_return_valuation(
     ttm_eps: float | int | None,
     earnings_growth: float | int | None,
     dividend_yield: float | int | None,
+    cash_dividend: float | int | None = None,
     growth_method: str = "five_year_eps_cagr",
     growth_method_label: str = "多年度 EPS CAGR（可得完整年度）",
 ) -> dict[str, Any]:
@@ -276,7 +283,8 @@ def calculate_growth_total_return_valuation(
     if growth is None or growth <= 0:
         base["reason"] = "缺少可驗證的正向多年度 EPS 成長"
         return base
-    if dividend is None or dividend < 0:
+    cash = _finite(cash_dividend)
+    if dividend is None or dividend < 0 or cash is None or cash < 0:
         base["reason"] = "缺少已確認現金股利資料"
         return base
 
@@ -285,14 +293,16 @@ def calculate_growth_total_return_valuation(
     total_return_pe = total_return_pct / pe
     forward_eps = eps * (1.0 + conservative)
     fair_pe = total_return_pct
-    fair_price = forward_eps * fair_pe
-    buy_zone_price = forward_eps * (fair_pe / GROWTH_UNDERVALUED_MIN)
+    fair_price = _reference_price(eps, conservative * 100.0, cash, 1.0)
+    buy_zone_price = _reference_price(eps, conservative * 100.0, cash, GROWTH_UNDERVALUED_MIN)
     finite_values = (conservative, total_return_pct, total_return_pe, forward_eps, fair_price, buy_zone_price)
     if not all(math.isfinite(value) and value > 0 for value in finite_values):
         base["reason"] = "估值結果非有限正數"
         return base
 
-    extreme = growth > GROWTH_EXTREME_RATE_MAX or fair_price / price > GROWTH_EXTREME_PRICE_RATIO_MAX
+    # Preserve historical screening eligibility independently of the new display prices.
+    screening_ratio = forward_eps * fair_pe / price
+    extreme = growth > GROWTH_EXTREME_RATE_MAX or screening_ratio > GROWTH_EXTREME_PRICE_RATIO_MAX
     base.update(
         {
             "status": "extreme" if extreme else "available",

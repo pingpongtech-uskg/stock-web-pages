@@ -234,7 +234,11 @@ def growth_ranking_valuation_error(row: dict, key: str) -> str | None:
     }
     if any(not is_number(value) for value in inputs.values()):
         return error
-    expected = calculate_growth_total_return_valuation(**inputs)
+    # Ranking rows store the unrounded yield and close, not a separate cash field.
+    # Recover cash only for this independent serialization check.
+    expected = calculate_growth_total_return_valuation(
+        **inputs, cash_dividend=inputs["current_price"] * inputs["dividend_yield"],
+    )
     if expected["status"] != "available" or (key == "growth" and expected["total_return_pe"] < GROWTH_UNDERVALUED_MIN):
         return error
     fields = {

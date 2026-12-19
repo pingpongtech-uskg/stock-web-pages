@@ -686,6 +686,7 @@ def _growth_valuation_from_detail(detail: dict[str, Any]) -> dict[str, Any]:
     result = calculate_growth_total_return_valuation(
         current_price=current_price, current_pe=pe, ttm_eps=eps,
         earnings_growth=growth.get("growth"), dividend_yield=dividend["value"],
+        cash_dividend=dividend.get("cashPerShare"),
         growth_method=str(growth.get("method") or "no_stable_growth"),
         growth_method_label=str(growth.get("method_label") or "完整年度 EPS 資料不足"),
     )

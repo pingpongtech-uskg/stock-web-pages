@@ -9,7 +9,7 @@ from scripts.verify_snapshot import ranking_valuation_error
 def growth_row():
     valuation = calculate_growth_total_return_valuation(
         current_price=100, current_pe=10, ttm_eps=10,
-        earnings_growth=0.2, dividend_yield=0.02,
+        earnings_growth=0.2, dividend_yield=0.02, cash_dividend=2,
     )
     return _attach_valuation(
         [{"code": "2330"}], {"2330": {"growthValuation": valuation}},
@@ -48,7 +48,7 @@ def test_trust_accepts_the_same_valuation_without_using_it_as_a_ranking_gate():
 def test_only_growth_rank_applies_the_inclusive_total_return_threshold(dividend_yield, qualifies):
     valuation = calculate_growth_total_return_valuation(
         current_price=100, current_pe=10, ttm_eps=10,
-        earnings_growth=0.125, dividend_yield=dividend_yield,
+        earnings_growth=0.125, dividend_yield=dividend_yield, cash_dividend=100 * dividend_yield,
     )
     details = {"2330": {"growthValuation": valuation}}
     growth = _attach_valuation([{"code": "2330"}], details, require_growth_total_return_pe=1.2)
