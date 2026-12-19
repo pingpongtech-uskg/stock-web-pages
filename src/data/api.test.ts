@@ -391,7 +391,7 @@ describe('published growth health evidence', () => {
   it('loads the published producer snapshot from the network instead of silently returning an older browser release', async () => {
     const body = JSON.stringify(publishedSnapshot)
     const published = JSON.parse(body)
-    const key = 'taiwan-stock-research:last-valid-release:v1'
+    const key = 'taiwan-stock-research:last-valid-release:v2'
     const previous = window.localStorage.getItem(key)
     window.localStorage.setItem(key, JSON.stringify(validRelease()))
     vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, text: async () => body })))
