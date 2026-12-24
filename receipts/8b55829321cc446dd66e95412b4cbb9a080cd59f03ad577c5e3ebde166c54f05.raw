@@ -47,8 +47,8 @@
     <!--[if lt IE 10]><script src="/portal/lib/html5shiv.min.js"></script><![endif]-->
     <script src="/portal/static/js/jquery-3.6.4.min.js" type="text/javascript"></script>
     <title>集保戶股權分散表-TDCC 臺灣集中保管結算所</title>
-    <link href="/portal/static/css/brixdown.css?ts=17973253.2" rel="stylesheet">
-    <link href="/portal/static/css/main.css?ts=17973253.2" rel="stylesheet">
+    <link href="/portal/static/css/brixdown.css?ts=17981029.26" rel="stylesheet">
+    <link href="/portal/static/css/main.css?ts=17981029.26" rel="stylesheet">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZZ1MN4BZ8"></script>
     <script>
@@ -264,7 +264,7 @@
 
             <input type="hidden" name="method" value="submit" id="method" />
             
-                <input type="hidden" name="firDate" value="20261211" id="firDate" />
+                <input type="hidden" name="firDate" value="20261218" id="firDate" />
             
 
             <table width="100%" style="max-width: 700px;margin: auto;">
@@ -274,6 +274,8 @@
                     </td>
                     <td width="550">
                         <select name="scaDate" id="scaDate">
+                            
+                                <option value="20261218" >20261218</option>
                             
                                 <option value="20261211" >20261211</option>
                             
@@ -287,7 +289,7 @@
                             
                                 <option value="20261106" >20261106</option>
                             
-                                <option value="20261030" >20261030</option>
+                                <option value="20261030" selected>20261030</option>
                             
                                 <option value="20261022" >20261022</option>
                             
@@ -297,7 +299,7 @@
                             
                                 <option value="20261002" >20261002</option>
                             
-                                <option value="20260924" selected>20260924</option>
+                                <option value="20260924" >20260924</option>
                             
                                 <option value="20260918" >20260918</option>
                             
@@ -375,8 +377,6 @@
                             
                                 <option value="20251226" >20251226</option>
                             
-                                <option value="20251219" >20251219</option>
-                            
                         </select>
                     </td>
                 </tr>
@@ -387,7 +387,7 @@
                     </td>
                     <td>
                         <label for="StockNo" class="show-for-sr">請輸入證券代號</label>
-                        <input type="text" name="stockNo" id="StockNo" value="6548" placeholder="請輸入證券代號"/>
+                        <input type="text" name="stockNo" id="StockNo" value="5289" placeholder="請輸入證券代號"/>
                     </td>
                 </tr>
                 <tr>
@@ -411,11 +411,11 @@
 
         <div>
             <p>
-                證券代號：6548  
+                證券代號：5289  
                 <br>
-                證券名稱：長科*
+                證券名稱：宜鼎
             </p>
-            <span class="font" style="font-size: 0.813em;">資料日期：115年09月24日</span>
+            <span class="font" style="font-size: 0.813em;">資料日期：115年10月30日</span>
         </div>
 
         <div class="table-frame securities-overview m-t-20">
@@ -435,128 +435,128 @@
                             <tr>
                                 <td align="center">1</td>
                                 <td align="center">1-999</td>
-                                <td align="right">6,915</td>
-                                <td align="right">1,515,786</td>
-                                <td align="right">0.15</td>
+                                <td align="right">71,125</td>
+                                <td align="right">6,749,241</td>
+                                <td align="right">6.86</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">2</td>
                                 <td align="center">1,000-5,000</td>
-                                <td align="right">18,861</td>
-                                <td align="right">36,061,692</td>
-                                <td align="right">3.79</td>
+                                <td align="right">11,930</td>
+                                <td align="right">20,087,137</td>
+                                <td align="right">20.42</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">3</td>
                                 <td align="center">5,001-10,000</td>
-                                <td align="right">1,910</td>
-                                <td align="right">15,288,983</td>
-                                <td align="right">1.60</td>
+                                <td align="right">1,080</td>
+                                <td align="right">7,215,819</td>
+                                <td align="right">7.33</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">4</td>
                                 <td align="center">10,001-15,000</td>
-                                <td align="right">607</td>
-                                <td align="right">7,837,684</td>
-                                <td align="right">0.82</td>
+                                <td align="right">337</td>
+                                <td align="right">4,009,839</td>
+                                <td align="right">4.07</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">5</td>
                                 <td align="center">15,001-20,000</td>
-                                <td align="right">320</td>
-                                <td align="right">5,946,878</td>
-                                <td align="right">0.62</td>
+                                <td align="right">158</td>
+                                <td align="right">2,691,056</td>
+                                <td align="right">2.73</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">6</td>
                                 <td align="center">20,001-30,000</td>
-                                <td align="right">294</td>
-                                <td align="right">7,640,433</td>
-                                <td align="right">0.80</td>
+                                <td align="right">167</td>
+                                <td align="right">3,986,266</td>
+                                <td align="right">4.05</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">7</td>
                                 <td align="center">30,001-40,000</td>
-                                <td align="right">125</td>
-                                <td align="right">4,512,805</td>
-                                <td align="right">0.47</td>
+                                <td align="right">73</td>
+                                <td align="right">2,470,896</td>
+                                <td align="right">2.51</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">8</td>
                                 <td align="center">40,001-50,000</td>
-                                <td align="right">91</td>
-                                <td align="right">4,241,287</td>
-                                <td align="right">0.44</td>
+                                <td align="right">38</td>
+                                <td align="right">1,681,413</td>
+                                <td align="right">1.70</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">9</td>
                                 <td align="center">50,001-100,000</td>
-                                <td align="right">152</td>
-                                <td align="right">10,843,495</td>
-                                <td align="right">1.14</td>
+                                <td align="right">88</td>
+                                <td align="right">6,084,745</td>
+                                <td align="right">6.18</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">10</td>
                                 <td align="center">100,001-200,000</td>
-                                <td align="right">71</td>
-                                <td align="right">10,459,050</td>
-                                <td align="right">1.10</td>
+                                <td align="right">46</td>
+                                <td align="right">6,213,118</td>
+                                <td align="right">6.31</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">11</td>
                                 <td align="center">200,001-400,000</td>
-                                <td align="right">46</td>
-                                <td align="right">13,159,502</td>
-                                <td align="right">1.38</td>
+                                <td align="right">32</td>
+                                <td align="right">8,290,308</td>
+                                <td align="right">8.42</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">12</td>
                                 <td align="center">400,001-600,000</td>
-                                <td align="right">17</td>
-                                <td align="right">8,634,241</td>
-                                <td align="right">0.90</td>
+                                <td align="right">14</td>
+                                <td align="right">6,729,585</td>
+                                <td align="right">6.84</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">13</td>
                                 <td align="center">600,001-800,000</td>
-                                <td align="right">12</td>
-                                <td align="right">7,850,380</td>
-                                <td align="right">0.82</td>
+                                <td align="right">6</td>
+                                <td align="right">3,984,514</td>
+                                <td align="right">4.05</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">14</td>
                                 <td align="center">800,001-1,000,000</td>
-                                <td align="right">11</td>
-                                <td align="right">9,811,348</td>
-                                <td align="right">1.03</td>
+                                <td align="right">0</td>
+                                <td align="right">0</td>
+                                <td align="right">0.00</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">15</td>
                                 <td align="center">1,000,001以上</td>
-                                <td align="right">54</td>
-                                <td align="right">806,661,136</td>
-                                <td align="right">84.87</td>
+                                <td align="right">8</td>
+                                <td align="right">18,148,994</td>
+                                <td align="right">18.45</td>
                             </tr>
                         
                             <tr>
                                 <td align="center">16</td>
                                 <td align="center">合　計</td>
-                                <td align="right">29,486</td>
-                                <td align="right">950,464,700</td>
+                                <td align="right">85,102</td>
+                                <td align="right">98,342,931</td>
                                 <td align="right">100.00</td>
                             </tr>
                         
@@ -718,9 +718,9 @@
 
 <a href="#" id="scroll-to-top" title="回到頁面頂部" aria-label="回到頁面頂部"><span class="sr-only">回到頁面頂部</span></a>
 <div id="invisible"></div>
-<script src="/portal/static/js/main.js?ts=17973253.2" type="text/javascript"></script>
+<script src="/portal/static/js/main.js?ts=17981029.26" type="text/javascript"></script>
 <script src="/portal/static/js/line/loader.min.js" type="text/javascript" async="async" defer="defer"></script>
-<script src="/portal/static/js/page.js?ts=17973253.2" type="text/javascript"></script>
+<script src="/portal/static/js/page.js?ts=17981029.26" type="text/javascript"></script>
 <script type="text/javascript">
     $(function () {
         if(false) {
