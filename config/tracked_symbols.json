@@ -1,118 +1,122 @@
 {
   "stale": false,
   "symbols": [
-    "3702",
-    "1301",
     "6505",
+    "1301",
+    "3702",
+    "2303",
     "3036",
     "2382",
-    "2303",
     "3706",
-    "2317",
     "2882",
     "2301",
+    "2317",
+    "2451",
     "2851",
     "2408",
-    "2451",
-    "2376",
     "1229",
-    "2887",
-    "2610",
+    "2376",
+    "2885",
     "2548",
-    "8926",
-    "2353",
     "6669",
-    "3260",
+    "8926",
     "2609",
+    "4938",
+    "3260",
     "2027",
     "2344",
+    "9945",
     "3005",
     "2313",
-    "2501",
-    "4938",
-    "6285",
     "5347",
+    "2353",
+    "2501",
+    "2610",
+    "6285",
     "6213",
-    "2603",
     "3596",
-    "2883",
-    "2607",
-    "2606",
-    "2049",
-    "8069",
-    "2393",
-    "2316",
     "2356",
-    "6488",
-    "2542",
-    "5871",
-    "1802",
-    "2002",
+    "2049",
+    "2606",
     "8299",
-    "3010",
-    "2385",
     "3231",
-    "2347",
+    "6488",
+    "2316",
     "2464",
+    "2607",
+    "2385",
     "5483",
-    "2597",
-    "6147",
-    "3105",
+    "2393",
+    "2002",
+    "5871",
+    "3037",
+    "6139",
+    "3481",
+    "3010",
+    "8069",
     "1319",
-    "1477",
+    "2597",
+    "1605",
+    "3105",
+    "1101",
     "5269",
     "4919",
-    "6121",
-    "2855",
-    "2637",
-    "1605",
-    "6176",
-    "2308",
-    "1519",
-    "2006",
-    "2395",
-    "9933",
-    "6139",
-    "1101",
-    "9939",
     "5536",
-    "6753",
+    "9934",
+    "1802",
+    "1477",
+    "2637",
+    "6176",
+    "1519",
+    "2308",
+    "3680",
+    "3529",
+    "2855",
     "5904",
+    "6121",
+    "6753",
+    "2480",
     "6446",
     "1210",
-    "3529",
-    "1232",
-    "8464",
-    "3037",
-    "9934",
-    "3532",
+    "9939",
     "5388",
-    "1476",
+    "2395",
+    "4147",
+    "1232",
+    "6147",
+    "2006",
     "6415",
-    "3680",
-    "5289",
-    "8112",
-    "2337",
-    "3533",
+    "6214",
+    "8464",
+    "3532",
+    "6531",
     "3090",
-    "8039",
+    "2404",
+    "3533",
+    "2330",
+    "5289",
     "6231",
     "3653",
+    "2357",
+    "4174",
     "3605",
-    "2330",
-    "9941"
+    "5263"
   ],
   "metadata": {
-    "3702": {
-      "name": "大聯大",
+    "6505": {
+      "name": "台塑化",
       "market": "TWSE"
     },
     "1301": {
       "name": "台塑",
       "market": "TWSE"
     },
-    "6505": {
-      "name": "台塑化",
+    "3702": {
+      "name": "大聯大",
+      "market": "TWSE"
+    },
+    "2303": {
+      "name": "聯電",
       "market": "TWSE"
     },
     "3036": {
@@ -123,16 +127,8 @@
       "name": "廣達",
       "market": "TWSE"
     },
-    "2303": {
-      "name": "聯電",
-      "market": "TWSE"
-    },
     "3706": {
       "name": "神達",
-      "market": "TWSE"
-    },
-    "2317": {
-      "name": "鴻海",
       "market": "TWSE"
     },
     "2882": {
@@ -143,6 +139,14 @@
       "name": "光寶科",
       "market": "TWSE"
     },
+    "2317": {
+      "name": "鴻海",
+      "market": "TWSE"
+    },
+    "2451": {
+      "name": "創見",
+      "market": "TWSE"
+    },
     "2851": {
       "name": "中再保",
       "market": "TWSE"
@@ -151,49 +155,41 @@
       "name": "南亞科",
       "market": "TWSE"
     },
-    "2451": {
-      "name": "創見",
+    "1229": {
+      "name": "聯華",
       "market": "TWSE"
     },
     "2376": {
       "name": "技嘉",
       "market": "TWSE"
     },
-    "1229": {
-      "name": "聯華",
-      "market": "TWSE"
-    },
-    "2887": {
-      "name": "台新新光金",
-      "market": "TWSE"
-    },
-    "2610": {
-      "name": "華航",
+    "2885": {
+      "name": "元大金",
       "market": "TWSE"
     },
     "2548": {
       "name": "華固",
       "market": "TWSE"
     },
+    "6669": {
+      "name": "緯穎",
+      "market": "TWSE"
+    },
     "8926": {
       "name": "台汽電",
       "market": "TWSE"
     },
-    "2353": {
-      "name": "宏碁",
+    "2609": {
+      "name": "陽明",
       "market": "TWSE"
     },
-    "6669": {
-      "name": "緯穎",
+    "4938": {
+      "name": "和碩",
       "market": "TWSE"
     },
     "3260": {
       "name": "威剛",
       "market": "TPEx"
-    },
-    "2609": {
-      "name": "陽明",
-      "market": "TWSE"
     },
     "2027": {
       "name": "大成鋼",
@@ -201,6 +197,10 @@
     },
     "2344": {
       "name": "華邦電",
+      "market": "TWSE"
+    },
+    "9945": {
+      "name": "潤泰新",
       "market": "TWSE"
     },
     "3005": {
@@ -211,132 +211,128 @@
       "name": "華通",
       "market": "TWSE"
     },
+    "5347": {
+      "name": "世界",
+      "market": "TPEx"
+    },
+    "2353": {
+      "name": "宏碁",
+      "market": "TWSE"
+    },
     "2501": {
       "name": "國建",
       "market": "TWSE"
     },
-    "4938": {
-      "name": "和碩",
+    "2610": {
+      "name": "華航",
       "market": "TWSE"
     },
     "6285": {
       "name": "啟碁",
       "market": "TWSE"
     },
-    "5347": {
-      "name": "世界",
-      "market": "TPEx"
-    },
     "6213": {
       "name": "聯茂",
-      "market": "TWSE"
-    },
-    "2603": {
-      "name": "長榮",
       "market": "TWSE"
     },
     "3596": {
       "name": "智易",
       "market": "TWSE"
     },
-    "2883": {
-      "name": "凱基金",
-      "market": "TWSE"
-    },
-    "2607": {
-      "name": "榮運",
-      "market": "TWSE"
-    },
-    "2606": {
-      "name": "裕民",
+    "2356": {
+      "name": "英業達",
       "market": "TWSE"
     },
     "2049": {
       "name": "上銀",
       "market": "TWSE"
     },
-    "8069": {
-      "name": "元太",
-      "market": "TPEx"
-    },
-    "2393": {
-      "name": "億光",
-      "market": "TWSE"
-    },
-    "2316": {
-      "name": "楠梓電",
-      "market": "TWSE"
-    },
-    "2356": {
-      "name": "英業達",
-      "market": "TWSE"
-    },
-    "6488": {
-      "name": "環球晶",
-      "market": "TPEx"
-    },
-    "2542": {
-      "name": "興富發",
-      "market": "TWSE"
-    },
-    "5871": {
-      "name": "中租-KY",
-      "market": "TWSE"
-    },
-    "1802": {
-      "name": "台玻",
-      "market": "TWSE"
-    },
-    "2002": {
-      "name": "中鋼",
+    "2606": {
+      "name": "裕民",
       "market": "TWSE"
     },
     "8299": {
       "name": "群聯",
       "market": "TPEx"
     },
-    "3010": {
-      "name": "華立",
-      "market": "TWSE"
-    },
-    "2385": {
-      "name": "群光",
-      "market": "TWSE"
-    },
     "3231": {
       "name": "緯創",
       "market": "TWSE"
     },
-    "2347": {
-      "name": "聯強",
+    "6488": {
+      "name": "環球晶",
+      "market": "TPEx"
+    },
+    "2316": {
+      "name": "楠梓電",
       "market": "TWSE"
     },
     "2464": {
       "name": "盟立",
       "market": "TWSE"
     },
+    "2607": {
+      "name": "榮運",
+      "market": "TWSE"
+    },
+    "2385": {
+      "name": "群光",
+      "market": "TWSE"
+    },
     "5483": {
       "name": "中美晶",
       "market": "TPEx"
     },
-    "2597": {
-      "name": "潤弘",
+    "2393": {
+      "name": "億光",
       "market": "TWSE"
     },
-    "6147": {
-      "name": "頎邦",
-      "market": "TPEx"
+    "2002": {
+      "name": "中鋼",
+      "market": "TWSE"
     },
-    "3105": {
-      "name": "穩懋",
+    "5871": {
+      "name": "中租-KY",
+      "market": "TWSE"
+    },
+    "3037": {
+      "name": "欣興",
+      "market": "TWSE"
+    },
+    "6139": {
+      "name": "亞翔",
+      "market": "TWSE"
+    },
+    "3481": {
+      "name": "群創",
+      "market": "TWSE"
+    },
+    "3010": {
+      "name": "華立",
+      "market": "TWSE"
+    },
+    "8069": {
+      "name": "元太",
       "market": "TPEx"
     },
     "1319": {
       "name": "東陽",
       "market": "TWSE"
     },
-    "1477": {
-      "name": "聚陽",
+    "2597": {
+      "name": "潤弘",
+      "market": "TWSE"
+    },
+    "1605": {
+      "name": "華新",
+      "market": "TWSE"
+    },
+    "3105": {
+      "name": "穩懋",
+      "market": "TPEx"
+    },
+    "1101": {
+      "name": "台泥",
       "market": "TWSE"
     },
     "5269": {
@@ -347,69 +343,65 @@
       "name": "新唐",
       "market": "TWSE"
     },
-    "6121": {
-      "name": "新普",
+    "5536": {
+      "name": "聖暉*",
       "market": "TPEx"
     },
-    "2855": {
-      "name": "統一證",
+    "9934": {
+      "name": "成霖",
+      "market": "TWSE"
+    },
+    "1802": {
+      "name": "台玻",
+      "market": "TWSE"
+    },
+    "1477": {
+      "name": "聚陽",
       "market": "TWSE"
     },
     "2637": {
       "name": "慧洋-KY",
       "market": "TWSE"
     },
-    "1605": {
-      "name": "華新",
-      "market": "TWSE"
-    },
     "6176": {
       "name": "瑞儀",
-      "market": "TWSE"
-    },
-    "2308": {
-      "name": "台達電",
       "market": "TWSE"
     },
     "1519": {
       "name": "華城",
       "market": "TWSE"
     },
-    "2006": {
-      "name": "東和鋼鐵",
+    "2308": {
+      "name": "台達電",
       "market": "TWSE"
     },
-    "2395": {
-      "name": "研華",
+    "3680": {
+      "name": "家登",
+      "market": "TPEx"
+    },
+    "3529": {
+      "name": "力旺",
+      "market": "TPEx"
+    },
+    "2855": {
+      "name": "統一證",
       "market": "TWSE"
     },
-    "9933": {
-      "name": "中鼎",
-      "market": "TWSE"
+    "5904": {
+      "name": "寶雅*",
+      "market": "TPEx"
     },
-    "6139": {
-      "name": "亞翔",
-      "market": "TWSE"
-    },
-    "1101": {
-      "name": "台泥",
-      "market": "TWSE"
-    },
-    "9939": {
-      "name": "宏全",
-      "market": "TWSE"
-    },
-    "5536": {
-      "name": "聖暉*",
+    "6121": {
+      "name": "新普",
       "market": "TPEx"
     },
     "6753": {
       "name": "龍德造船",
       "market": "TWSE"
     },
-    "5904": {
-      "name": "寶雅*",
-      "market": "TPEx"
+    "2480": {
+      "name": "敦陽科",
+      "market": "TWSE"
     },
     "6446": {
       "name": "藥華藥",
@@ -419,69 +411,73 @@
       "name": "大成",
       "market": "TWSE"
     },
-    "3529": {
-      "name": "力旺",
-      "market": "TPEx"
-    },
-    "1232": {
-      "name": "大統益",
-      "market": "TWSE"
-    },
-    "8464": {
-      "name": "億豐",
-      "market": "TWSE"
-    },
-    "3037": {
-      "name": "欣興",
-      "market": "TWSE"
-    },
-    "9934": {
-      "name": "成霖",
-      "market": "TWSE"
-    },
-    "3532": {
-      "name": "台勝科",
+    "9939": {
+      "name": "宏全",
       "market": "TWSE"
     },
     "5388": {
       "name": "中磊",
       "market": "TWSE"
     },
-    "1476": {
-      "name": "儒鴻",
+    "2395": {
+      "name": "研華",
+      "market": "TWSE"
+    },
+    "4147": {
+      "name": "中裕",
+      "market": "TPEx"
+    },
+    "1232": {
+      "name": "大統益",
+      "market": "TWSE"
+    },
+    "6147": {
+      "name": "頎邦",
+      "market": "TPEx"
+    },
+    "2006": {
+      "name": "東和鋼鐵",
       "market": "TWSE"
     },
     "6415": {
       "name": "矽力*-KY",
       "market": "TWSE"
     },
-    "3680": {
-      "name": "家登",
-      "market": "TPEx"
-    },
-    "5289": {
-      "name": "宜鼎",
-      "market": "TPEx"
-    },
-    "8112": {
-      "name": "至上",
+    "6214": {
+      "name": "精誠",
       "market": "TWSE"
     },
-    "2337": {
-      "name": "旺宏",
+    "8464": {
+      "name": "億豐",
       "market": "TWSE"
     },
-    "3533": {
-      "name": "嘉澤",
+    "3532": {
+      "name": "台勝科",
+      "market": "TWSE"
+    },
+    "6531": {
+      "name": "愛普*",
       "market": "TWSE"
     },
     "3090": {
       "name": "日電貿",
       "market": "TWSE"
     },
-    "8039": {
-      "name": "台虹",
+    "2404": {
+      "name": "漢唐",
       "market": "TWSE"
+    },
+    "3533": {
+      "name": "嘉澤",
+      "market": "TWSE"
+    },
+    "2330": {
+      "name": "台積電",
+      "market": "TWSE"
+    },
+    "5289": {
+      "name": "宜鼎",
+      "market": "TPEx"
     },
     "6231": {
       "name": "系微",
@@ -491,17 +487,21 @@
       "name": "健策",
       "market": "TWSE"
     },
+    "2357": {
+      "name": "華碩",
+      "market": "TWSE"
+    },
+    "4174": {
+      "name": "浩鼎",
+      "market": "TPEx"
+    },
     "3605": {
       "name": "宏致",
       "market": "TWSE"
     },
-    "2330": {
-      "name": "台積電",
-      "market": "TWSE"
-    },
-    "9941": {
-      "name": "裕融",
-      "market": "TWSE"
+    "5263": {
+      "name": "智崴",
+      "market": "TPEx"
     }
   },
   "purpose": "A：TWSE＋TPEx 官方投信十日買賣超前100；所有策略共用此研究母體",
@@ -514,8 +514,20 @@
       "TPEx:insti/dailyTrade"
     ],
     "sourceMethod": "兩市場每日投信買進／賣出；TPEx 張數轉股；最近10個市場日累積；不在子集合內重算",
-    "asOfFetchedAt": "2026-12-30T10:01:15+00:00",
+    "asOfFetchedAt": "2026-12-31T10:01:16+00:00",
     "marketDates": [
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-24",
+      "2026-12-23",
+      "2026-12-22",
+      "2026-12-21",
+      "2026-12-18",
+      "2026-12-17"
+    ],
+    "previousMarketDates": [
       "2026-12-30",
       "2026-12-29",
       "2026-12-28",
@@ -527,28 +539,16 @@
       "2026-12-17",
       "2026-12-16"
     ],
-    "previousMarketDates": [
-      "2026-12-29",
-      "2026-12-28",
-      "2026-12-24",
-      "2026-12-23",
-      "2026-12-22",
-      "2026-12-21",
-      "2026-12-18",
-      "2026-12-17",
-      "2026-12-16",
-      "2026-12-15"
-    ],
     "rows": [
       {
         "rank": 1,
         "sourceRank": 1,
-        "code": "3702",
-        "name": "大聯大",
+        "code": "6505",
+        "name": "台塑化",
         "market": "TWSE",
-        "netShares": 139738376,
-        "net": "139738376",
-        "previousRank": 1,
+        "netShares": 140241798,
+        "net": "140241798",
+        "previousRank": 3,
         "entryStatus": "retained"
       },
       {
@@ -557,53 +557,53 @@
         "code": "1301",
         "name": "台塑",
         "market": "TWSE",
-        "netShares": 127295233,
-        "net": "127295233",
+        "netShares": 135846233,
+        "net": "135846233",
         "previousRank": 2,
         "entryStatus": "retained"
       },
       {
         "rank": 3,
         "sourceRank": 3,
-        "code": "6505",
-        "name": "台塑化",
+        "code": "3702",
+        "name": "大聯大",
         "market": "TWSE",
-        "netShares": 125512530,
-        "net": "125512530",
-        "previousRank": 3,
+        "netShares": 129463280,
+        "net": "129463280",
+        "previousRank": 1,
         "entryStatus": "retained"
       },
       {
         "rank": 4,
         "sourceRank": 4,
-        "code": "3036",
-        "name": "文曄",
+        "code": "2303",
+        "name": "聯電",
         "market": "TWSE",
-        "netShares": 98051499,
-        "net": "98051499",
-        "previousRank": 4,
+        "netShares": 117466914,
+        "net": "117466914",
+        "previousRank": 6,
         "entryStatus": "retained"
       },
       {
         "rank": 5,
         "sourceRank": 5,
-        "code": "2382",
-        "name": "廣達",
+        "code": "3036",
+        "name": "文曄",
         "market": "TWSE",
-        "netShares": 89798142,
-        "net": "89798142",
-        "previousRank": 5,
+        "netShares": 94498604,
+        "net": "94498604",
+        "previousRank": 4,
         "entryStatus": "retained"
       },
       {
         "rank": 6,
         "sourceRank": 6,
-        "code": "2303",
-        "name": "聯電",
+        "code": "2382",
+        "name": "廣達",
         "market": "TWSE",
-        "netShares": 89219648,
-        "net": "89219648",
-        "previousRank": 6,
+        "netShares": 89325866,
+        "net": "89325866",
+        "previousRank": 5,
         "entryStatus": "retained"
       },
       {
@@ -612,130 +612,130 @@
         "code": "3706",
         "name": "神達",
         "market": "TWSE",
-        "netShares": 68472743,
-        "net": "68472743",
+        "netShares": 70821743,
+        "net": "70821743",
         "previousRank": 7,
         "entryStatus": "retained"
       },
       {
         "rank": 8,
         "sourceRank": 8,
-        "code": "2317",
-        "name": "鴻海",
+        "code": "2882",
+        "name": "國泰金",
         "market": "TWSE",
-        "netShares": 54169253,
-        "net": "54169253",
-        "previousRank": 8,
+        "netShares": 62482684,
+        "net": "62482684",
+        "previousRank": 9,
         "entryStatus": "retained"
       },
       {
         "rank": 9,
         "sourceRank": 9,
-        "code": "2882",
-        "name": "國泰金",
+        "code": "2301",
+        "name": "光寶科",
         "market": "TWSE",
-        "netShares": 53700278,
-        "net": "53700278",
-        "previousRank": 9,
+        "netShares": 57395721,
+        "net": "57395721",
+        "previousRank": 10,
         "entryStatus": "retained"
       },
       {
         "rank": 10,
         "sourceRank": 10,
-        "code": "2301",
-        "name": "光寶科",
+        "code": "2317",
+        "name": "鴻海",
         "market": "TWSE",
-        "netShares": 52854232,
-        "net": "52854232",
-        "previousRank": 10,
+        "netShares": 53465618,
+        "net": "53465618",
+        "previousRank": 8,
         "entryStatus": "retained"
       },
       {
         "rank": 11,
         "sourceRank": 11,
-        "code": "2851",
-        "name": "中再保",
+        "code": "2451",
+        "name": "創見",
         "market": "TWSE",
-        "netShares": 46125000,
-        "net": "46125000",
-        "previousRank": 12,
+        "netShares": 44395215,
+        "net": "44395215",
+        "previousRank": 13,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 12,
         "sourceRank": 12,
-        "code": "2408",
-        "name": "南亞科",
+        "code": "2851",
+        "name": "中再保",
         "market": "TWSE",
-        "netShares": 41180364,
-        "net": "41180364",
-        "previousRank": 13,
+        "netShares": 40364000,
+        "net": "40364000",
+        "previousRank": 11,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 13,
         "sourceRank": 13,
-        "code": "2451",
-        "name": "創見",
+        "code": "2408",
+        "name": "南亞科",
         "market": "TWSE",
-        "netShares": 37621315,
-        "net": "37621315",
-        "previousRank": 14,
+        "netShares": 39486869,
+        "net": "39486869",
+        "previousRank": 12,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 14,
         "sourceRank": 14,
-        "code": "2376",
-        "name": "技嘉",
+        "code": "1229",
+        "name": "聯華",
         "market": "TWSE",
-        "netShares": 36555680,
-        "net": "36555680",
+        "netShares": 33741506,
+        "net": "33741506",
         "previousRank": 15,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 15,
         "sourceRank": 15,
-        "code": "1229",
-        "name": "聯華",
+        "code": "2376",
+        "name": "技嘉",
         "market": "TWSE",
-        "netShares": 35996506,
-        "net": "35996506",
-        "previousRank": 16,
+        "netShares": 32499680,
+        "net": "32499680",
+        "previousRank": 14,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 16,
         "sourceRank": 16,
-        "code": "2887",
-        "name": "台新新光金",
+        "code": "2885",
+        "name": "元大金",
         "market": "TWSE",
-        "netShares": 31459396,
-        "net": "31459396",
-        "previousRank": 11,
+        "netShares": 27741976,
+        "net": "27741976",
+        "previousRank": null,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 17,
         "sourceRank": 17,
-        "code": "2610",
-        "name": "華航",
+        "code": "2548",
+        "name": "華固",
         "market": "TWSE",
-        "netShares": 31367367,
-        "net": "31367367",
-        "previousRank": 17,
+        "netShares": 27482863,
+        "net": "27482863",
+        "previousRank": 18,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 18,
         "sourceRank": 18,
-        "code": "2548",
-        "name": "華固",
+        "code": "6669",
+        "name": "緯穎",
         "market": "TWSE",
-        "netShares": 31312863,
-        "net": "31312863",
-        "previousRank": 18,
+        "netShares": 25949502,
+        "net": "25949502",
+        "previousRank": 21,
         "entryStatus": "not_applicable"
       },
       {
@@ -744,31 +744,31 @@
         "code": "8926",
         "name": "台汽電",
         "market": "TWSE",
-        "netShares": 29914228,
-        "net": "29914228",
-        "previousRank": 20,
+        "netShares": 25612569,
+        "net": "25612569",
+        "previousRank": 19,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 20,
         "sourceRank": 20,
-        "code": "2353",
-        "name": "宏碁",
+        "code": "2609",
+        "name": "陽明",
         "market": "TWSE",
-        "netShares": 29119819,
-        "net": "29119819",
-        "previousRank": 25,
+        "netShares": 25048973,
+        "net": "25048973",
+        "previousRank": 23,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 21,
         "sourceRank": 21,
-        "code": "6669",
-        "name": "緯穎",
+        "code": "4938",
+        "name": "和碩",
         "market": "TWSE",
-        "netShares": 27602397,
-        "net": "27602397",
-        "previousRank": 21,
+        "netShares": 24109449,
+        "net": "24109449",
+        "previousRank": 29,
         "entryStatus": "not_applicable"
       },
       {
@@ -777,42 +777,42 @@
         "code": "3260",
         "name": "威剛",
         "market": "TPEx",
-        "netShares": 27076980,
-        "net": "27076980",
-        "previousRank": 19,
+        "netShares": 23999427,
+        "net": "23999427",
+        "previousRank": 22,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 23,
         "sourceRank": 23,
-        "code": "2609",
-        "name": "陽明",
+        "code": "2027",
+        "name": "大成鋼",
         "market": "TWSE",
-        "netShares": 26541973,
-        "net": "26541973",
-        "previousRank": 23,
+        "netShares": 23790266,
+        "net": "23790266",
+        "previousRank": 24,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 24,
         "sourceRank": 24,
-        "code": "2027",
-        "name": "大成鋼",
+        "code": "2344",
+        "name": "華邦電",
         "market": "TWSE",
-        "netShares": 25834665,
-        "net": "25834665",
-        "previousRank": 24,
+        "netShares": 23135173,
+        "net": "23135173",
+        "previousRank": 25,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 25,
         "sourceRank": 25,
-        "code": "2344",
-        "name": "華邦電",
+        "code": "9945",
+        "name": "潤泰新",
         "market": "TWSE",
-        "netShares": 23227017,
-        "net": "23227017",
-        "previousRank": 22,
+        "netShares": 21002283,
+        "net": "21002283",
+        "previousRank": 187,
         "entryStatus": "not_applicable"
       },
       {
@@ -821,9 +821,9 @@
         "code": "3005",
         "name": "神基",
         "market": "TWSE",
-        "netShares": 20940760,
-        "net": "20940760",
-        "previousRank": 27,
+        "netShares": 20679104,
+        "net": "20679104",
+        "previousRank": 26,
         "entryStatus": "not_applicable"
       },
       {
@@ -832,75 +832,75 @@
         "code": "2313",
         "name": "華通",
         "market": "TWSE",
-        "netShares": 19678059,
-        "net": "19678059",
-        "previousRank": 26,
+        "netShares": 18957040,
+        "net": "18957040",
+        "previousRank": 27,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 28,
         "sourceRank": 28,
-        "code": "2501",
-        "name": "國建",
-        "market": "TWSE",
-        "netShares": 18698000,
-        "net": "18698000",
-        "previousRank": 28,
+        "code": "5347",
+        "name": "世界",
+        "market": "TPEx",
+        "netShares": 18360020,
+        "net": "18360020",
+        "previousRank": 31,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 29,
         "sourceRank": 29,
-        "code": "4938",
-        "name": "和碩",
+        "code": "2353",
+        "name": "宏碁",
         "market": "TWSE",
-        "netShares": 18619199,
-        "net": "18619199",
-        "previousRank": 32,
+        "netShares": 17355513,
+        "net": "17355513",
+        "previousRank": 20,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 30,
         "sourceRank": 30,
-        "code": "6285",
-        "name": "啟碁",
+        "code": "2501",
+        "name": "國建",
         "market": "TWSE",
-        "netShares": 15765085,
-        "net": "15765085",
-        "previousRank": 29,
+        "netShares": 16718000,
+        "net": "16718000",
+        "previousRank": 28,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 31,
         "sourceRank": 31,
-        "code": "5347",
-        "name": "世界",
-        "market": "TPEx",
-        "netShares": 15520020,
-        "net": "15520020",
-        "previousRank": 33,
+        "code": "2610",
+        "name": "華航",
+        "market": "TWSE",
+        "netShares": 15447367,
+        "net": "15447367",
+        "previousRank": 17,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 32,
         "sourceRank": 32,
-        "code": "6213",
-        "name": "聯茂",
+        "code": "6285",
+        "name": "啟碁",
         "market": "TWSE",
-        "netShares": 11055606,
-        "net": "11055606",
-        "previousRank": 34,
+        "netShares": 15320085,
+        "net": "15320085",
+        "previousRank": 30,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 33,
         "sourceRank": 33,
-        "code": "2603",
-        "name": "長榮",
+        "code": "6213",
+        "name": "聯茂",
         "market": "TWSE",
-        "netShares": 10094114,
-        "net": "10094114",
-        "previousRank": 31,
+        "netShares": 11378606,
+        "net": "11378606",
+        "previousRank": 32,
         "entryStatus": "not_applicable"
       },
       {
@@ -909,31 +909,31 @@
         "code": "3596",
         "name": "智易",
         "market": "TWSE",
-        "netShares": 9643603,
-        "net": "9643603",
-        "previousRank": 37,
+        "netShares": 10271503,
+        "net": "10271503",
+        "previousRank": 34,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 35,
         "sourceRank": 35,
-        "code": "2883",
-        "name": "凱基金",
+        "code": "2356",
+        "name": "英業達",
         "market": "TWSE",
-        "netShares": 8806127,
-        "net": "8806127",
-        "previousRank": 30,
+        "netShares": 8569668,
+        "net": "8569668",
+        "previousRank": 42,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 36,
         "sourceRank": 36,
-        "code": "2607",
-        "name": "榮運",
+        "code": "2049",
+        "name": "上銀",
         "market": "TWSE",
-        "netShares": 8492419,
-        "net": "8492419",
-        "previousRank": 39,
+        "netShares": 8076694,
+        "net": "8076694",
+        "previousRank": 38,
         "entryStatus": "not_applicable"
       },
       {
@@ -942,41 +942,41 @@
         "code": "2606",
         "name": "裕民",
         "market": "TWSE",
-        "netShares": 8354799,
-        "net": "8354799",
-        "previousRank": 35,
+        "netShares": 8032799,
+        "net": "8032799",
+        "previousRank": 37,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 38,
         "sourceRank": 38,
-        "code": "2049",
-        "name": "上銀",
-        "market": "TWSE",
-        "netShares": 7743694,
-        "net": "7743694",
-        "previousRank": 40,
+        "code": "8299",
+        "name": "群聯",
+        "market": "TPEx",
+        "netShares": 8000331,
+        "net": "8000331",
+        "previousRank": 48,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 39,
         "sourceRank": 39,
-        "code": "8069",
-        "name": "元太",
-        "market": "TPEx",
-        "netShares": 7523580,
-        "net": "7523580",
-        "previousRank": 44,
+        "code": "3231",
+        "name": "緯創",
+        "market": "TWSE",
+        "netShares": 7967219,
+        "net": "7967219",
+        "previousRank": 51,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 40,
         "sourceRank": 40,
-        "code": "2393",
-        "name": "億光",
-        "market": "TWSE",
-        "netShares": 7425763,
-        "net": "7425763",
+        "code": "6488",
+        "name": "環球晶",
+        "market": "TPEx",
+        "netShares": 7664208,
+        "net": "7664208",
         "previousRank": 43,
         "entryStatus": "not_applicable"
       },
@@ -994,56 +994,56 @@
       {
         "rank": 42,
         "sourceRank": 42,
-        "code": "2356",
-        "name": "英業達",
+        "code": "2464",
+        "name": "盟立",
         "market": "TWSE",
-        "netShares": 7225668,
-        "net": "7225668",
-        "previousRank": 51,
+        "netShares": 7172000,
+        "net": "7172000",
+        "previousRank": 53,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 43,
         "sourceRank": 43,
-        "code": "6488",
-        "name": "環球晶",
-        "market": "TPEx",
-        "netShares": 6608619,
-        "net": "6608619",
-        "previousRank": 61,
+        "code": "2607",
+        "name": "榮運",
+        "market": "TWSE",
+        "netShares": 7028419,
+        "net": "7028419",
+        "previousRank": 36,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 44,
         "sourceRank": 44,
-        "code": "2542",
-        "name": "興富發",
+        "code": "2385",
+        "name": "群光",
         "market": "TWSE",
-        "netShares": 6277408,
-        "net": "6277408",
-        "previousRank": 38,
+        "netShares": 6812904,
+        "net": "6812904",
+        "previousRank": 50,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 45,
         "sourceRank": 45,
-        "code": "5871",
-        "name": "中租-KY",
-        "market": "TWSE",
-        "netShares": 5997607,
-        "net": "5997607",
-        "previousRank": 42,
+        "code": "5483",
+        "name": "中美晶",
+        "market": "TPEx",
+        "netShares": 6073645,
+        "net": "6073645",
+        "previousRank": 54,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 46,
         "sourceRank": 46,
-        "code": "1802",
-        "name": "台玻",
+        "code": "2393",
+        "name": "億光",
         "market": "TWSE",
-        "netShares": 5477952,
-        "net": "5477952",
-        "previousRank": 45,
+        "netShares": 5718863,
+        "net": "5718863",
+        "previousRank": 40,
         "entryStatus": "not_applicable"
       },
       {
@@ -1060,78 +1060,78 @@
       {
         "rank": 48,
         "sourceRank": 48,
-        "code": "8299",
-        "name": "群聯",
-        "market": "TPEx",
-        "netShares": 5244104,
-        "net": "5244104",
-        "previousRank": 50,
+        "code": "5871",
+        "name": "中租-KY",
+        "market": "TWSE",
+        "netShares": 5001117,
+        "net": "5001117",
+        "previousRank": 45,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 49,
         "sourceRank": 49,
-        "code": "3010",
-        "name": "華立",
+        "code": "3037",
+        "name": "欣興",
         "market": "TWSE",
-        "netShares": 5208540,
-        "net": "5208540",
-        "previousRank": 48,
+        "netShares": 4734192,
+        "net": "4734192",
+        "previousRank": 83,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 50,
         "sourceRank": 50,
-        "code": "2385",
-        "name": "群光",
+        "code": "6139",
+        "name": "亞翔",
         "market": "TWSE",
-        "netShares": 5055978,
-        "net": "5055978",
-        "previousRank": 65,
+        "netShares": 4668612,
+        "net": "4668612",
+        "previousRank": 72,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 51,
         "sourceRank": 51,
-        "code": "3231",
-        "name": "緯創",
+        "code": "3481",
+        "name": "群創",
         "market": "TWSE",
-        "netShares": 4800936,
-        "net": "4800936",
-        "previousRank": 159,
+        "netShares": 4657277,
+        "net": "4657277",
+        "previousRank": null,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 52,
         "sourceRank": 52,
-        "code": "2347",
-        "name": "聯強",
+        "code": "3010",
+        "name": "華立",
         "market": "TWSE",
-        "netShares": 4766958,
-        "net": "4766958",
-        "previousRank": 36,
+        "netShares": 4459744,
+        "net": "4459744",
+        "previousRank": 49,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 53,
         "sourceRank": 53,
-        "code": "2464",
-        "name": "盟立",
-        "market": "TWSE",
-        "netShares": 4540000,
-        "net": "4540000",
-        "previousRank": 49,
+        "code": "8069",
+        "name": "元太",
+        "market": "TPEx",
+        "netShares": 4130033,
+        "net": "4130033",
+        "previousRank": 39,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 54,
         "sourceRank": 54,
-        "code": "5483",
-        "name": "中美晶",
-        "market": "TPEx",
-        "netShares": 4134516,
-        "net": "4134516",
-        "previousRank": 64,
+        "code": "1319",
+        "name": "東陽",
+        "market": "TWSE",
+        "netShares": 3733898,
+        "net": "3733898",
+        "previousRank": 58,
         "entryStatus": "not_applicable"
       },
       {
@@ -1140,20 +1140,20 @@
         "code": "2597",
         "name": "潤弘",
         "market": "TWSE",
-        "netShares": 4014945,
-        "net": "4014945",
-        "previousRank": 52,
+        "netShares": 3714171,
+        "net": "3714171",
+        "previousRank": 55,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 56,
         "sourceRank": 56,
-        "code": "6147",
-        "name": "頎邦",
-        "market": "TPEx",
-        "netShares": 3876000,
-        "net": "3876000",
-        "previousRank": 46,
+        "code": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "netShares": 3636903,
+        "net": "3636903",
+        "previousRank": 65,
         "entryStatus": "not_applicable"
       },
       {
@@ -1162,97 +1162,97 @@
         "code": "3105",
         "name": "穩懋",
         "market": "TPEx",
-        "netShares": 3560184,
-        "net": "3560184",
-        "previousRank": 56,
+        "netShares": 3616095,
+        "net": "3616095",
+        "previousRank": 57,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 58,
         "sourceRank": 58,
-        "code": "1319",
-        "name": "東陽",
+        "code": "1101",
+        "name": "台泥",
         "market": "TWSE",
-        "netShares": 3394898,
-        "net": "3394898",
-        "previousRank": 53,
+        "netShares": 3250038,
+        "net": "3250038",
+        "previousRank": 73,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 59,
         "sourceRank": 59,
-        "code": "1477",
-        "name": "聚陽",
+        "code": "5269",
+        "name": "祥碩",
         "market": "TWSE",
-        "netShares": 3379779,
-        "net": "3379779",
-        "previousRank": 58,
+        "netShares": 3173109,
+        "net": "3173109",
+        "previousRank": 60,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 60,
         "sourceRank": 60,
-        "code": "5269",
-        "name": "祥碩",
+        "code": "4919",
+        "name": "新唐",
         "market": "TWSE",
-        "netShares": 3322109,
-        "net": "3322109",
-        "previousRank": 57,
+        "netShares": 2975681,
+        "net": "2975681",
+        "previousRank": 61,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 61,
         "sourceRank": 61,
-        "code": "4919",
-        "name": "新唐",
-        "market": "TWSE",
-        "netShares": 2962867,
-        "net": "2962867",
-        "previousRank": 62,
+        "code": "5536",
+        "name": "聖暉*",
+        "market": "TPEx",
+        "netShares": 2898339,
+        "net": "2898339",
+        "previousRank": 75,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 62,
         "sourceRank": 62,
-        "code": "6121",
-        "name": "新普",
-        "market": "TPEx",
-        "netShares": 2938816,
-        "net": "2938816",
-        "previousRank": 54,
+        "code": "9934",
+        "name": "成霖",
+        "market": "TWSE",
+        "netShares": 2648000,
+        "net": "2648000",
+        "previousRank": 84,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 63,
         "sourceRank": 63,
-        "code": "2855",
-        "name": "統一證",
+        "code": "1802",
+        "name": "台玻",
         "market": "TWSE",
-        "netShares": 2842917,
-        "net": "2842917",
-        "previousRank": 55,
+        "netShares": 2594952,
+        "net": "2594952",
+        "previousRank": 46,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 64,
         "sourceRank": 64,
-        "code": "2637",
-        "name": "慧洋-KY",
+        "code": "1477",
+        "name": "聚陽",
         "market": "TWSE",
-        "netShares": 2543297,
-        "net": "2543297",
-        "previousRank": 60,
+        "netShares": 2570779,
+        "net": "2570779",
+        "previousRank": 59,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 65,
         "sourceRank": 65,
-        "code": "1605",
-        "name": "華新",
+        "code": "2637",
+        "name": "慧洋-KY",
         "market": "TWSE",
-        "netShares": 2514966,
-        "net": "2514966",
-        "previousRank": null,
+        "netShares": 2543297,
+        "net": "2543297",
+        "previousRank": 64,
         "entryStatus": "not_applicable"
       },
       {
@@ -1261,383 +1261,383 @@
         "code": "6176",
         "name": "瑞儀",
         "market": "TWSE",
-        "netShares": 2465915,
-        "net": "2465915",
-        "previousRank": 83,
+        "netShares": 2480930,
+        "net": "2480930",
+        "previousRank": 66,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 67,
         "sourceRank": 67,
-        "code": "2308",
-        "name": "台達電",
+        "code": "1519",
+        "name": "華城",
         "market": "TWSE",
-        "netShares": 2399361,
-        "net": "2399361",
-        "previousRank": 104,
+        "netShares": 2300502,
+        "net": "2300502",
+        "previousRank": 68,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 68,
         "sourceRank": 68,
-        "code": "1519",
-        "name": "華城",
+        "code": "2308",
+        "name": "台達電",
         "market": "TWSE",
-        "netShares": 2388853,
-        "net": "2388853",
+        "netShares": 2120425,
+        "net": "2120425",
         "previousRank": 67,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 69,
         "sourceRank": 69,
-        "code": "2006",
-        "name": "東和鋼鐵",
-        "market": "TWSE",
-        "netShares": 2260336,
-        "net": "2260336",
-        "previousRank": 66,
+        "code": "3680",
+        "name": "家登",
+        "market": "TPEx",
+        "netShares": 2020476,
+        "net": "2020476",
+        "previousRank": 89,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 70,
         "sourceRank": 70,
-        "code": "2395",
-        "name": "研華",
-        "market": "TWSE",
-        "netShares": 2220973,
-        "net": "2220973",
-        "previousRank": 59,
+        "code": "3529",
+        "name": "力旺",
+        "market": "TPEx",
+        "netShares": 1986347,
+        "net": "1986347",
+        "previousRank": 80,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 71,
         "sourceRank": 71,
-        "code": "9933",
-        "name": "中鼎",
+        "code": "2855",
+        "name": "統一證",
         "market": "TWSE",
-        "netShares": 2137061,
-        "net": "2137061",
-        "previousRank": 69,
+        "netShares": 1931517,
+        "net": "1931517",
+        "previousRank": 63,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 72,
         "sourceRank": 72,
-        "code": "6139",
-        "name": "亞翔",
-        "market": "TWSE",
-        "netShares": 2132027,
-        "net": "2132027",
-        "previousRank": 68,
+        "code": "5904",
+        "name": "寶雅*",
+        "market": "TPEx",
+        "netShares": 1915300,
+        "net": "1915300",
+        "previousRank": 77,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 73,
         "sourceRank": 73,
-        "code": "1101",
-        "name": "台泥",
-        "market": "TWSE",
-        "netShares": 2071038,
-        "net": "2071038",
-        "previousRank": null,
+        "code": "6121",
+        "name": "新普",
+        "market": "TPEx",
+        "netShares": 1891481,
+        "net": "1891481",
+        "previousRank": 62,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 74,
         "sourceRank": 74,
-        "code": "9939",
-        "name": "宏全",
-        "market": "TWSE",
-        "netShares": 2023602,
-        "net": "2023602",
-        "previousRank": 70,
-        "entryStatus": "not_applicable"
-      },
-      {
-        "rank": 75,
-        "sourceRank": 75,
-        "code": "5536",
-        "name": "聖暉*",
-        "market": "TPEx",
-        "netShares": 1993113,
-        "net": "1993113",
-        "previousRank": 72,
-        "entryStatus": "not_applicable"
-      },
-      {
-        "rank": 76,
-        "sourceRank": 76,
         "code": "6753",
         "name": "龍德造船",
         "market": "TWSE",
         "netShares": 1851000,
         "net": "1851000",
-        "previousRank": 80,
+        "previousRank": 76,
+        "entryStatus": "not_applicable"
+      },
+      {
+        "rank": 75,
+        "sourceRank": 75,
+        "code": "2480",
+        "name": "敦陽科",
+        "market": "TWSE",
+        "netShares": 1783572,
+        "net": "1783572",
+        "previousRank": 101,
+        "entryStatus": "not_applicable"
+      },
+      {
+        "rank": 76,
+        "sourceRank": 76,
+        "code": "6446",
+        "name": "藥華藥",
+        "market": "TWSE",
+        "netShares": 1719691,
+        "net": "1719691",
+        "previousRank": 78,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 77,
         "sourceRank": 77,
-        "code": "5904",
-        "name": "寶雅*",
-        "market": "TPEx",
-        "netShares": 1837700,
-        "net": "1837700",
-        "previousRank": 102,
+        "code": "1210",
+        "name": "大成",
+        "market": "TWSE",
+        "netShares": 1672992,
+        "net": "1672992",
+        "previousRank": 79,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 78,
         "sourceRank": 78,
-        "code": "6446",
-        "name": "藥華藥",
+        "code": "9939",
+        "name": "宏全",
         "market": "TWSE",
-        "netShares": 1834385,
-        "net": "1834385",
+        "netShares": 1663602,
+        "net": "1663602",
         "previousRank": 74,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 79,
         "sourceRank": 79,
-        "code": "1210",
-        "name": "大成",
+        "code": "5388",
+        "name": "中磊",
         "market": "TWSE",
-        "netShares": 1832992,
-        "net": "1832992",
-        "previousRank": 71,
+        "netShares": 1650164,
+        "net": "1650164",
+        "previousRank": 86,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 80,
         "sourceRank": 80,
-        "code": "3529",
-        "name": "力旺",
-        "market": "TPEx",
-        "netShares": 1783597,
-        "net": "1783597",
-        "previousRank": 77,
+        "code": "2395",
+        "name": "研華",
+        "market": "TWSE",
+        "netShares": 1633463,
+        "net": "1633463",
+        "previousRank": 70,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 81,
         "sourceRank": 81,
-        "code": "1232",
-        "name": "大統益",
-        "market": "TWSE",
-        "netShares": 1765000,
-        "net": "1765000",
-        "previousRank": 76,
+        "code": "4147",
+        "name": "中裕",
+        "market": "TPEx",
+        "netShares": 1457000,
+        "net": "1457000",
+        "previousRank": 118,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 82,
         "sourceRank": 82,
-        "code": "8464",
-        "name": "億豐",
+        "code": "1232",
+        "name": "大統益",
         "market": "TWSE",
-        "netShares": 1676081,
-        "net": "1676081",
-        "previousRank": 79,
+        "netShares": 1443000,
+        "net": "1443000",
+        "previousRank": 81,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 83,
         "sourceRank": 83,
-        "code": "3037",
-        "name": "欣興",
-        "market": "TWSE",
-        "netShares": 1654422,
-        "net": "1654422",
-        "previousRank": null,
+        "code": "6147",
+        "name": "頎邦",
+        "market": "TPEx",
+        "netShares": 1438000,
+        "net": "1438000",
+        "previousRank": 56,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 84,
         "sourceRank": 84,
-        "code": "9934",
-        "name": "成霖",
+        "code": "2006",
+        "name": "東和鋼鐵",
         "market": "TWSE",
-        "netShares": 1648000,
-        "net": "1648000",
-        "previousRank": 93,
+        "netShares": 1437349,
+        "net": "1437349",
+        "previousRank": 69,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 85,
         "sourceRank": 85,
-        "code": "3532",
-        "name": "台勝科",
+        "code": "6415",
+        "name": "矽力*-KY",
         "market": "TWSE",
-        "netShares": 1585421,
-        "net": "1585421",
-        "previousRank": 73,
+        "netShares": 1415323,
+        "net": "1415323",
+        "previousRank": 88,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 86,
         "sourceRank": 86,
-        "code": "5388",
-        "name": "中磊",
+        "code": "6214",
+        "name": "精誠",
         "market": "TWSE",
-        "netShares": 1546020,
-        "net": "1546020",
-        "previousRank": 81,
+        "netShares": 1390787,
+        "net": "1390787",
+        "previousRank": 102,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 87,
         "sourceRank": 87,
-        "code": "1476",
-        "name": "儒鴻",
+        "code": "8464",
+        "name": "億豐",
         "market": "TWSE",
-        "netShares": 1545514,
-        "net": "1545514",
-        "previousRank": 75,
+        "netShares": 1379892,
+        "net": "1379892",
+        "previousRank": 82,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 88,
         "sourceRank": 88,
-        "code": "6415",
-        "name": "矽力*-KY",
+        "code": "3532",
+        "name": "台勝科",
         "market": "TWSE",
-        "netShares": 1517323,
-        "net": "1517323",
-        "previousRank": 82,
+        "netShares": 1370421,
+        "net": "1370421",
+        "previousRank": 85,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 89,
         "sourceRank": 89,
-        "code": "3680",
-        "name": "家登",
-        "market": "TPEx",
-        "netShares": 1492812,
-        "net": "1492812",
-        "previousRank": 94,
+        "code": "6531",
+        "name": "愛普*",
+        "market": "TWSE",
+        "netShares": 1292428,
+        "net": "1292428",
+        "previousRank": null,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 90,
         "sourceRank": 90,
-        "code": "5289",
-        "name": "宜鼎",
-        "market": "TPEx",
-        "netShares": 1435700,
-        "net": "1435700",
-        "previousRank": 85,
+        "code": "3090",
+        "name": "日電貿",
+        "market": "TWSE",
+        "netShares": 1286101,
+        "net": "1286101",
+        "previousRank": 94,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 91,
         "sourceRank": 91,
-        "code": "8112",
-        "name": "至上",
+        "code": "2404",
+        "name": "漢唐",
         "market": "TWSE",
-        "netShares": 1399304,
-        "net": "1399304",
-        "previousRank": 63,
+        "netShares": 1270734,
+        "net": "1270734",
+        "previousRank": 104,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 92,
         "sourceRank": 92,
-        "code": "2337",
-        "name": "旺宏",
+        "code": "3533",
+        "name": "嘉澤",
         "market": "TWSE",
-        "netShares": 1356163,
-        "net": "1356163",
-        "previousRank": 86,
+        "netShares": 1251762,
+        "net": "1251762",
+        "previousRank": 93,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 93,
         "sourceRank": 93,
-        "code": "3533",
-        "name": "嘉澤",
+        "code": "2330",
+        "name": "台積電",
         "market": "TWSE",
-        "netShares": 1293662,
-        "net": "1293662",
-        "previousRank": 88,
+        "netShares": 1143613,
+        "net": "1143613",
+        "previousRank": 99,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 94,
         "sourceRank": 94,
-        "code": "3090",
-        "name": "日電貿",
-        "market": "TWSE",
-        "netShares": 1278101,
-        "net": "1278101",
-        "previousRank": 96,
+        "code": "5289",
+        "name": "宜鼎",
+        "market": "TPEx",
+        "netShares": 1128600,
+        "net": "1128600",
+        "previousRank": 90,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 95,
         "sourceRank": 95,
-        "code": "8039",
-        "name": "台虹",
-        "market": "TWSE",
-        "netShares": 1225206,
-        "net": "1225206",
-        "previousRank": 78,
+        "code": "6231",
+        "name": "系微",
+        "market": "TPEx",
+        "netShares": 1088000,
+        "net": "1088000",
+        "previousRank": 96,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 96,
         "sourceRank": 96,
-        "code": "6231",
-        "name": "系微",
-        "market": "TPEx",
-        "netShares": 1180000,
-        "net": "1180000",
-        "previousRank": 84,
+        "code": "3653",
+        "name": "健策",
+        "market": "TWSE",
+        "netShares": 993208,
+        "net": "993208",
+        "previousRank": 97,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 97,
         "sourceRank": 97,
-        "code": "3653",
-        "name": "健策",
+        "code": "2357",
+        "name": "華碩",
         "market": "TWSE",
-        "netShares": 1098872,
-        "net": "1098872",
-        "previousRank": 87,
+        "netShares": 988795,
+        "net": "988795",
+        "previousRank": 122,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 98,
         "sourceRank": 98,
-        "code": "3605",
-        "name": "宏致",
-        "market": "TWSE",
-        "netShares": 1084000,
-        "net": "1084000",
-        "previousRank": 122,
+        "code": "4174",
+        "name": "浩鼎",
+        "market": "TPEx",
+        "netShares": 975000,
+        "net": "975000",
+        "previousRank": 103,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 99,
         "sourceRank": 99,
-        "code": "2330",
-        "name": "台積電",
+        "code": "3605",
+        "name": "宏致",
         "market": "TWSE",
-        "netShares": 1061138,
-        "net": "1061138",
-        "previousRank": null,
+        "netShares": 954000,
+        "net": "954000",
+        "previousRank": 98,
         "entryStatus": "not_applicable"
       },
       {
         "rank": 100,
         "sourceRank": 100,
-        "code": "9941",
-        "name": "裕融",
-        "market": "TWSE",
-        "netShares": 1054777,
-        "net": "1054777",
-        "previousRank": 89,
+        "code": "5263",
+        "name": "智崴",
+        "market": "TPEx",
+        "netShares": 911000,
+        "net": "911000",
+        "previousRank": 107,
         "entryStatus": "not_applicable"
       }
     ],
@@ -1646,189 +1646,189 @@
         "code": "3702",
         "name": "大聯大",
         "market": "TWSE",
-        "netShares": 141414808,
+        "netShares": 139738376,
         "rank": 1
       },
       {
         "code": "1301",
         "name": "台塑",
         "market": "TWSE",
-        "netShares": 119176761,
+        "netShares": 127295233,
         "rank": 2
       },
       {
         "code": "6505",
         "name": "台塑化",
         "market": "TWSE",
-        "netShares": 111110177,
+        "netShares": 125512530,
         "rank": 3
       },
       {
         "code": "3036",
         "name": "文曄",
         "market": "TWSE",
-        "netShares": 98703499,
+        "netShares": 98051499,
         "rank": 4
       },
       {
         "code": "2382",
         "name": "廣達",
         "market": "TWSE",
-        "netShares": 89544359,
+        "netShares": 89798142,
         "rank": 5
       },
       {
         "code": "2303",
         "name": "聯電",
         "market": "TWSE",
-        "netShares": 86741722,
+        "netShares": 89219648,
         "rank": 6
       },
       {
         "code": "3706",
         "name": "神達",
         "market": "TWSE",
-        "netShares": 68686743,
+        "netShares": 68472743,
         "rank": 7
       },
       {
         "code": "2317",
         "name": "鴻海",
         "market": "TWSE",
-        "netShares": 53600264,
+        "netShares": 54169253,
         "rank": 8
       },
       {
         "code": "2882",
         "name": "國泰金",
         "market": "TWSE",
-        "netShares": 53143715,
+        "netShares": 53700278,
         "rank": 9
       },
       {
         "code": "2301",
         "name": "光寶科",
         "market": "TWSE",
-        "netShares": 49111619,
+        "netShares": 52854232,
         "rank": 10
-      },
-      {
-        "code": "2887",
-        "name": "台新新光金",
-        "market": "TWSE",
-        "netShares": 47531326,
-        "rank": 11
       },
       {
         "code": "2851",
         "name": "中再保",
         "market": "TWSE",
-        "netShares": 46138000,
-        "rank": 12
+        "netShares": 46125000,
+        "rank": 11
       },
       {
         "code": "2408",
         "name": "南亞科",
         "market": "TWSE",
-        "netShares": 40932818,
-        "rank": 13
+        "netShares": 41180364,
+        "rank": 12
       },
       {
         "code": "2451",
         "name": "創見",
         "market": "TWSE",
-        "netShares": 36660115,
-        "rank": 14
+        "netShares": 37621315,
+        "rank": 13
       },
       {
         "code": "2376",
         "name": "技嘉",
         "market": "TWSE",
-        "netShares": 35058680,
-        "rank": 15
+        "netShares": 36555680,
+        "rank": 14
       },
       {
         "code": "1229",
         "name": "聯華",
         "market": "TWSE",
-        "netShares": 34452506,
+        "netShares": 35996506,
+        "rank": 15
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "market": "TWSE",
+        "netShares": 31459396,
         "rank": 16
       },
       {
         "code": "2610",
         "name": "華航",
         "market": "TWSE",
-        "netShares": 32017367,
+        "netShares": 31367367,
         "rank": 17
       },
       {
         "code": "2548",
         "name": "華固",
         "market": "TWSE",
-        "netShares": 31012863,
+        "netShares": 31312863,
         "rank": 18
-      },
-      {
-        "code": "3260",
-        "name": "威剛",
-        "market": "TPEx",
-        "netShares": 30705164,
-        "rank": 19
       },
       {
         "code": "8926",
         "name": "台汽電",
         "market": "TWSE",
-        "netShares": 30321228,
+        "netShares": 29914228,
+        "rank": 19
+      },
+      {
+        "code": "2353",
+        "name": "宏碁",
+        "market": "TWSE",
+        "netShares": 29119819,
         "rank": 20
       },
       {
         "code": "6669",
         "name": "緯穎",
         "market": "TWSE",
-        "netShares": 27237692,
+        "netShares": 27602397,
         "rank": 21
       },
       {
-        "code": "2344",
-        "name": "華邦電",
-        "market": "TWSE",
-        "netShares": 23223671,
+        "code": "3260",
+        "name": "威剛",
+        "market": "TPEx",
+        "netShares": 27076980,
         "rank": 22
       },
       {
         "code": "2609",
         "name": "陽明",
         "market": "TWSE",
-        "netShares": 23141973,
+        "netShares": 26541973,
         "rank": 23
       },
       {
         "code": "2027",
         "name": "大成鋼",
         "market": "TWSE",
-        "netShares": 22917390,
+        "netShares": 25834665,
         "rank": 24
       },
       {
-        "code": "2353",
-        "name": "宏碁",
+        "code": "2344",
+        "name": "華邦電",
         "market": "TWSE",
-        "netShares": 21713805,
+        "netShares": 23227017,
         "rank": 25
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "market": "TWSE",
-        "netShares": 20956712,
-        "rank": 26
       },
       {
         "code": "3005",
         "name": "神基",
         "market": "TWSE",
-        "netShares": 19134974,
+        "netShares": 20940760,
+        "rank": 26
+      },
+      {
+        "code": "2313",
+        "name": "華通",
+        "market": "TWSE",
+        "netShares": 19678059,
         "rank": 27
       },
       {
@@ -1839,548 +1839,558 @@
         "rank": 28
       },
       {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "netShares": 17604085,
-        "rank": 29
-      },
-      {
-        "code": "2883",
-        "name": "凱基金",
-        "market": "TWSE",
-        "netShares": 16833824,
-        "rank": 30
-      },
-      {
-        "code": "2603",
-        "name": "長榮",
-        "market": "TWSE",
-        "netShares": 12692986,
-        "rank": 31
-      },
-      {
         "code": "4938",
         "name": "和碩",
         "market": "TWSE",
-        "netShares": 11491165,
-        "rank": 32
+        "netShares": 18619199,
+        "rank": 29
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "market": "TWSE",
+        "netShares": 15765085,
+        "rank": 30
       },
       {
         "code": "5347",
         "name": "世界",
         "market": "TPEx",
-        "netShares": 11275020,
-        "rank": 33
+        "netShares": 15520020,
+        "rank": 31
       },
       {
         "code": "6213",
         "name": "聯茂",
         "market": "TWSE",
-        "netShares": 10688830,
-        "rank": 34
+        "netShares": 11055606,
+        "rank": 32
       },
       {
-        "code": "2606",
-        "name": "裕民",
+        "code": "2603",
+        "name": "長榮",
         "market": "TWSE",
-        "netShares": 8929799,
-        "rank": 35
-      },
-      {
-        "code": "2347",
-        "name": "聯強",
-        "market": "TWSE",
-        "netShares": 8774118,
-        "rank": 36
+        "netShares": 10094114,
+        "rank": 33
       },
       {
         "code": "3596",
         "name": "智易",
         "market": "TWSE",
-        "netShares": 8735171,
-        "rank": 37
+        "netShares": 9643603,
+        "rank": 34
       },
       {
-        "code": "2542",
-        "name": "興富發",
+        "code": "2883",
+        "name": "凱基金",
         "market": "TWSE",
-        "netShares": 8291908,
-        "rank": 38
+        "netShares": 8806127,
+        "rank": 35
       },
       {
         "code": "2607",
         "name": "榮運",
         "market": "TWSE",
-        "netShares": 7989419,
-        "rank": 39
+        "netShares": 8492419,
+        "rank": 36
+      },
+      {
+        "code": "2606",
+        "name": "裕民",
+        "market": "TWSE",
+        "netShares": 8354799,
+        "rank": 37
       },
       {
         "code": "2049",
         "name": "上銀",
         "market": "TWSE",
-        "netShares": 7857694,
+        "netShares": 7743694,
+        "rank": 38
+      },
+      {
+        "code": "8069",
+        "name": "元太",
+        "market": "TPEx",
+        "netShares": 7523580,
+        "rank": 39
+      },
+      {
+        "code": "2393",
+        "name": "億光",
+        "market": "TWSE",
+        "netShares": 7425763,
         "rank": 40
       },
       {
         "code": "2316",
         "name": "楠梓電",
         "market": "TWSE",
-        "netShares": 7556642,
+        "netShares": 7305642,
         "rank": 41
+      },
+      {
+        "code": "2356",
+        "name": "英業達",
+        "market": "TWSE",
+        "netShares": 7225668,
+        "rank": 42
+      },
+      {
+        "code": "6488",
+        "name": "環球晶",
+        "market": "TPEx",
+        "netShares": 6608619,
+        "rank": 43
+      },
+      {
+        "code": "2542",
+        "name": "興富發",
+        "market": "TWSE",
+        "netShares": 6277408,
+        "rank": 44
       },
       {
         "code": "5871",
         "name": "中租-KY",
         "market": "TWSE",
-        "netShares": 7268608,
-        "rank": 42
-      },
-      {
-        "code": "2393",
-        "name": "億光",
-        "market": "TWSE",
-        "netShares": 7127930,
-        "rank": 43
-      },
-      {
-        "code": "8069",
-        "name": "元太",
-        "market": "TPEx",
-        "netShares": 6436580,
-        "rank": 44
+        "netShares": 5997607,
+        "rank": 45
       },
       {
         "code": "1802",
         "name": "台玻",
         "market": "TWSE",
-        "netShares": 5451952,
-        "rank": 45
-      },
-      {
-        "code": "6147",
-        "name": "頎邦",
-        "market": "TPEx",
-        "netShares": 5340000,
+        "netShares": 5477952,
         "rank": 46
       },
       {
         "code": "2002",
         "name": "中鋼",
         "market": "TWSE",
-        "netShares": 5010276,
+        "netShares": 5448175,
         "rank": 47
-      },
-      {
-        "code": "3010",
-        "name": "華立",
-        "market": "TWSE",
-        "netShares": 4775322,
-        "rank": 48
-      },
-      {
-        "code": "2464",
-        "name": "盟立",
-        "market": "TWSE",
-        "netShares": 4505000,
-        "rank": 49
       },
       {
         "code": "8299",
         "name": "群聯",
         "market": "TPEx",
-        "netShares": 4351104,
-        "rank": 50
+        "netShares": 5244104,
+        "rank": 48
       },
       {
-        "code": "2356",
-        "name": "英業達",
+        "code": "3010",
+        "name": "華立",
         "market": "TWSE",
-        "netShares": 4347668,
-        "rank": 51
-      },
-      {
-        "code": "2597",
-        "name": "潤弘",
-        "market": "TWSE",
-        "netShares": 4307945,
-        "rank": 52
-      },
-      {
-        "code": "1319",
-        "name": "東陽",
-        "market": "TWSE",
-        "netShares": 3700898,
-        "rank": 53
-      },
-      {
-        "code": "6121",
-        "name": "新普",
-        "market": "TPEx",
-        "netShares": 3422300,
-        "rank": 54
-      },
-      {
-        "code": "2855",
-        "name": "統一證",
-        "market": "TWSE",
-        "netShares": 3387017,
-        "rank": 55
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "TPEx",
-        "netShares": 3381762,
-        "rank": 56
-      },
-      {
-        "code": "5269",
-        "name": "祥碩",
-        "market": "TWSE",
-        "netShares": 3346109,
-        "rank": 57
-      },
-      {
-        "code": "1477",
-        "name": "聚陽",
-        "market": "TWSE",
-        "netShares": 3325779,
-        "rank": 58
-      },
-      {
-        "code": "2395",
-        "name": "研華",
-        "market": "TWSE",
-        "netShares": 3240027,
-        "rank": 59
-      },
-      {
-        "code": "2637",
-        "name": "慧洋-KY",
-        "market": "TWSE",
-        "netShares": 3179297,
-        "rank": 60
-      },
-      {
-        "code": "6488",
-        "name": "環球晶",
-        "market": "TPEx",
-        "netShares": 3081619,
-        "rank": 61
-      },
-      {
-        "code": "4919",
-        "name": "新唐",
-        "market": "TWSE",
-        "netShares": 2996867,
-        "rank": 62
-      },
-      {
-        "code": "8112",
-        "name": "至上",
-        "market": "TWSE",
-        "netShares": 2786491,
-        "rank": 63
-      },
-      {
-        "code": "5483",
-        "name": "中美晶",
-        "market": "TPEx",
-        "netShares": 2724516,
-        "rank": 64
+        "netShares": 5208540,
+        "rank": 49
       },
       {
         "code": "2385",
         "name": "群光",
         "market": "TWSE",
-        "netShares": 2636092,
+        "netShares": 5055978,
+        "rank": 50
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "market": "TWSE",
+        "netShares": 4800936,
+        "rank": 51
+      },
+      {
+        "code": "2347",
+        "name": "聯強",
+        "market": "TWSE",
+        "netShares": 4766958,
+        "rank": 52
+      },
+      {
+        "code": "2464",
+        "name": "盟立",
+        "market": "TWSE",
+        "netShares": 4540000,
+        "rank": 53
+      },
+      {
+        "code": "5483",
+        "name": "中美晶",
+        "market": "TPEx",
+        "netShares": 4134516,
+        "rank": 54
+      },
+      {
+        "code": "2597",
+        "name": "潤弘",
+        "market": "TWSE",
+        "netShares": 4014945,
+        "rank": 55
+      },
+      {
+        "code": "6147",
+        "name": "頎邦",
+        "market": "TPEx",
+        "netShares": 3876000,
+        "rank": 56
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "market": "TPEx",
+        "netShares": 3560184,
+        "rank": 57
+      },
+      {
+        "code": "1319",
+        "name": "東陽",
+        "market": "TWSE",
+        "netShares": 3394898,
+        "rank": 58
+      },
+      {
+        "code": "1477",
+        "name": "聚陽",
+        "market": "TWSE",
+        "netShares": 3379779,
+        "rank": 59
+      },
+      {
+        "code": "5269",
+        "name": "祥碩",
+        "market": "TWSE",
+        "netShares": 3322109,
+        "rank": 60
+      },
+      {
+        "code": "4919",
+        "name": "新唐",
+        "market": "TWSE",
+        "netShares": 2962867,
+        "rank": 61
+      },
+      {
+        "code": "6121",
+        "name": "新普",
+        "market": "TPEx",
+        "netShares": 2938816,
+        "rank": 62
+      },
+      {
+        "code": "2855",
+        "name": "統一證",
+        "market": "TWSE",
+        "netShares": 2842917,
+        "rank": 63
+      },
+      {
+        "code": "2637",
+        "name": "慧洋-KY",
+        "market": "TWSE",
+        "netShares": 2543297,
+        "rank": 64
+      },
+      {
+        "code": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "netShares": 2514966,
         "rank": 65
       },
       {
-        "code": "2006",
-        "name": "東和鋼鐵",
+        "code": "6176",
+        "name": "瑞儀",
         "market": "TWSE",
-        "netShares": 2455336,
+        "netShares": 2465915,
         "rank": 66
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "market": "TWSE",
+        "netShares": 2399361,
+        "rank": 67
       },
       {
         "code": "1519",
         "name": "華城",
         "market": "TWSE",
-        "netShares": 2355853,
-        "rank": 67
+        "netShares": 2388853,
+        "rank": 68
       },
       {
-        "code": "6139",
-        "name": "亞翔",
+        "code": "2006",
+        "name": "東和鋼鐵",
         "market": "TWSE",
-        "netShares": 2202027,
-        "rank": 68
+        "netShares": 2260336,
+        "rank": 69
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "market": "TWSE",
+        "netShares": 2220973,
+        "rank": 70
       },
       {
         "code": "9933",
         "name": "中鼎",
         "market": "TWSE",
-        "netShares": 2052061,
-        "rank": 69
+        "netShares": 2137061,
+        "rank": 71
+      },
+      {
+        "code": "6139",
+        "name": "亞翔",
+        "market": "TWSE",
+        "netShares": 2132027,
+        "rank": 72
+      },
+      {
+        "code": "1101",
+        "name": "台泥",
+        "market": "TWSE",
+        "netShares": 2071038,
+        "rank": 73
       },
       {
         "code": "9939",
         "name": "宏全",
         "market": "TWSE",
         "netShares": 2023602,
-        "rank": 70
-      },
-      {
-        "code": "1210",
-        "name": "大成",
-        "market": "TWSE",
-        "netShares": 1932992,
-        "rank": 71
+        "rank": 74
       },
       {
         "code": "5536",
         "name": "聖暉*",
         "market": "TPEx",
-        "netShares": 1932113,
-        "rank": 72
+        "netShares": 1993113,
+        "rank": 75
       },
       {
-        "code": "3532",
-        "name": "台勝科",
+        "code": "6753",
+        "name": "龍德造船",
         "market": "TWSE",
-        "netShares": 1884421,
-        "rank": 73
+        "netShares": 1851000,
+        "rank": 76
+      },
+      {
+        "code": "5904",
+        "name": "寶雅*",
+        "market": "TPEx",
+        "netShares": 1837700,
+        "rank": 77
       },
       {
         "code": "6446",
         "name": "藥華藥",
         "market": "TWSE",
-        "netShares": 1849737,
-        "rank": 74
+        "netShares": 1834385,
+        "rank": 78
       },
       {
-        "code": "1476",
-        "name": "儒鴻",
+        "code": "1210",
+        "name": "大成",
         "market": "TWSE",
-        "netShares": 1765249,
-        "rank": 75
+        "netShares": 1832992,
+        "rank": 79
+      },
+      {
+        "code": "3529",
+        "name": "力旺",
+        "market": "TPEx",
+        "netShares": 1783597,
+        "rank": 80
       },
       {
         "code": "1232",
         "name": "大統益",
         "market": "TWSE",
         "netShares": 1765000,
-        "rank": 76
-      },
-      {
-        "code": "3529",
-        "name": "力旺",
-        "market": "TPEx",
-        "netShares": 1736597,
-        "rank": 77
-      },
-      {
-        "code": "8039",
-        "name": "台虹",
-        "market": "TWSE",
-        "netShares": 1727206,
-        "rank": 78
+        "rank": 81
       },
       {
         "code": "8464",
         "name": "億豐",
         "market": "TWSE",
-        "netShares": 1669081,
-        "rank": 79
-      },
-      {
-        "code": "6753",
-        "name": "龍德造船",
-        "market": "TWSE",
-        "netShares": 1651000,
-        "rank": 80
-      },
-      {
-        "code": "5388",
-        "name": "中磊",
-        "market": "TWSE",
-        "netShares": 1538425,
-        "rank": 81
-      },
-      {
-        "code": "6415",
-        "name": "矽力*-KY",
-        "market": "TWSE",
-        "netShares": 1519323,
+        "netShares": 1676081,
         "rank": 82
       },
       {
-        "code": "6176",
-        "name": "瑞儀",
+        "code": "3037",
+        "name": "欣興",
         "market": "TWSE",
-        "netShares": 1467931,
+        "netShares": 1654422,
         "rank": 83
-      },
-      {
-        "code": "6231",
-        "name": "系微",
-        "market": "TPEx",
-        "netShares": 1444000,
-        "rank": 84
-      },
-      {
-        "code": "5289",
-        "name": "宜鼎",
-        "market": "TPEx",
-        "netShares": 1441700,
-        "rank": 85
-      },
-      {
-        "code": "2337",
-        "name": "旺宏",
-        "market": "TWSE",
-        "netShares": 1355163,
-        "rank": 86
-      },
-      {
-        "code": "3653",
-        "name": "健策",
-        "market": "TWSE",
-        "netShares": 1162605,
-        "rank": 87
-      },
-      {
-        "code": "3533",
-        "name": "嘉澤",
-        "market": "TWSE",
-        "netShares": 1138662,
-        "rank": 88
-      },
-      {
-        "code": "9941",
-        "name": "裕融",
-        "market": "TWSE",
-        "netShares": 1104777,
-        "rank": 89
-      },
-      {
-        "code": "6214",
-        "name": "精誠",
-        "market": "TWSE",
-        "netShares": 1057105,
-        "rank": 90
-      },
-      {
-        "code": "2467",
-        "name": "志聖",
-        "market": "TWSE",
-        "netShares": 1050820,
-        "rank": 91
-      },
-      {
-        "code": "4174",
-        "name": "浩鼎",
-        "market": "TPEx",
-        "netShares": 975000,
-        "rank": 92
       },
       {
         "code": "9934",
         "name": "成霖",
         "market": "TWSE",
-        "netShares": 948000,
-        "rank": 93
+        "netShares": 1648000,
+        "rank": 84
+      },
+      {
+        "code": "3532",
+        "name": "台勝科",
+        "market": "TWSE",
+        "netShares": 1585421,
+        "rank": 85
+      },
+      {
+        "code": "5388",
+        "name": "中磊",
+        "market": "TWSE",
+        "netShares": 1546020,
+        "rank": 86
+      },
+      {
+        "code": "1476",
+        "name": "儒鴻",
+        "market": "TWSE",
+        "netShares": 1545514,
+        "rank": 87
+      },
+      {
+        "code": "6415",
+        "name": "矽力*-KY",
+        "market": "TWSE",
+        "netShares": 1517323,
+        "rank": 88
       },
       {
         "code": "3680",
         "name": "家登",
         "market": "TPEx",
-        "netShares": 934812,
-        "rank": 94
+        "netShares": 1492812,
+        "rank": 89
       },
       {
-        "code": "6782",
-        "name": "視陽",
+        "code": "5289",
+        "name": "宜鼎",
+        "market": "TPEx",
+        "netShares": 1435700,
+        "rank": 90
+      },
+      {
+        "code": "8112",
+        "name": "至上",
         "market": "TWSE",
-        "netShares": 928300,
-        "rank": 95
+        "netShares": 1399304,
+        "rank": 91
+      },
+      {
+        "code": "2337",
+        "name": "旺宏",
+        "market": "TWSE",
+        "netShares": 1356163,
+        "rank": 92
+      },
+      {
+        "code": "3533",
+        "name": "嘉澤",
+        "market": "TWSE",
+        "netShares": 1293662,
+        "rank": 93
       },
       {
         "code": "3090",
         "name": "日電貿",
         "market": "TWSE",
-        "netShares": 919101,
+        "netShares": 1278101,
+        "rank": 94
+      },
+      {
+        "code": "8039",
+        "name": "台虹",
+        "market": "TWSE",
+        "netShares": 1225206,
+        "rank": 95
+      },
+      {
+        "code": "6231",
+        "name": "系微",
+        "market": "TPEx",
+        "netShares": 1180000,
         "rank": 96
       },
       {
-        "code": "2504",
-        "name": "國產",
+        "code": "3653",
+        "name": "健策",
         "market": "TWSE",
-        "netShares": 900692,
+        "netShares": 1098872,
         "rank": 97
       },
       {
-        "code": "3029",
-        "name": "零壹",
+        "code": "3605",
+        "name": "宏致",
         "market": "TWSE",
-        "netShares": 882755,
+        "netShares": 1084000,
         "rank": 98
       },
       {
-        "code": "2645",
-        "name": "長榮航太",
+        "code": "2330",
+        "name": "台積電",
         "market": "TWSE",
-        "netShares": 878979,
+        "netShares": 1061138,
         "rank": 99
       },
       {
-        "code": "5263",
-        "name": "智崴",
-        "market": "TPEx",
-        "netShares": 849000,
+        "code": "9941",
+        "name": "裕融",
+        "market": "TWSE",
+        "netShares": 1054777,
         "rank": 100
       }
     ],
     "top10": [
       {
-        "code": "3702",
-        "name": "大聯大",
+        "code": "6505",
+        "name": "台塑化",
         "market": "TWSE",
-        "netShares": 139738376,
+        "netShares": 140241798,
         "rank": 1,
         "sourceRank": 1,
-        "previousRank": 1,
+        "previousRank": 3,
         "entryStatus": "retained"
       },
       {
         "code": "1301",
         "name": "台塑",
         "market": "TWSE",
-        "netShares": 127295233,
+        "netShares": 135846233,
         "rank": 2,
         "sourceRank": 2,
         "previousRank": 2,
         "entryStatus": "retained"
       },
       {
-        "code": "6505",
-        "name": "台塑化",
+        "code": "3702",
+        "name": "大聯大",
         "market": "TWSE",
-        "netShares": 125512530,
+        "netShares": 129463280,
         "rank": 3,
         "sourceRank": 3,
-        "previousRank": 3,
+        "previousRank": 1,
+        "entryStatus": "retained"
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "netShares": 117466914,
+        "rank": 4,
+        "sourceRank": 4,
+        "previousRank": 6,
         "entryStatus": "retained"
       },
       {
         "code": "3036",
         "name": "文曄",
         "market": "TWSE",
-        "netShares": 98051499,
-        "rank": 4,
-        "sourceRank": 4,
+        "netShares": 94498604,
+        "rank": 5,
+        "sourceRank": 5,
         "previousRank": 4,
         "entryStatus": "retained"
       },
@@ -2388,49 +2398,29 @@
         "code": "2382",
         "name": "廣達",
         "market": "TWSE",
-        "netShares": 89798142,
-        "rank": 5,
-        "sourceRank": 5,
-        "previousRank": 5,
-        "entryStatus": "retained"
-      },
-      {
-        "code": "2303",
-        "name": "聯電",
-        "market": "TWSE",
-        "netShares": 89219648,
+        "netShares": 89325866,
         "rank": 6,
         "sourceRank": 6,
-        "previousRank": 6,
+        "previousRank": 5,
         "entryStatus": "retained"
       },
       {
         "code": "3706",
         "name": "神達",
         "market": "TWSE",
-        "netShares": 68472743,
+        "netShares": 70821743,
         "rank": 7,
         "sourceRank": 7,
         "previousRank": 7,
         "entryStatus": "retained"
       },
       {
-        "code": "2317",
-        "name": "鴻海",
-        "market": "TWSE",
-        "netShares": 54169253,
-        "rank": 8,
-        "sourceRank": 8,
-        "previousRank": 8,
-        "entryStatus": "retained"
-      },
-      {
         "code": "2882",
         "name": "國泰金",
         "market": "TWSE",
-        "netShares": 53700278,
-        "rank": 9,
-        "sourceRank": 9,
+        "netShares": 62482684,
+        "rank": 8,
+        "sourceRank": 8,
         "previousRank": 9,
         "entryStatus": "retained"
       },
@@ -2438,10 +2428,20 @@
         "code": "2301",
         "name": "光寶科",
         "market": "TWSE",
-        "netShares": 52854232,
+        "netShares": 57395721,
+        "rank": 9,
+        "sourceRank": 9,
+        "previousRank": 10,
+        "entryStatus": "retained"
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "market": "TWSE",
+        "netShares": 53465618,
         "rank": 10,
         "sourceRank": 10,
-        "previousRank": 10,
+        "previousRank": 8,
         "entryStatus": "retained"
       }
     ],
@@ -2450,74 +2450,743 @@
         "code": "3702",
         "name": "大聯大",
         "market": "TWSE",
-        "netShares": 141414808,
+        "netShares": 139738376,
         "rank": 1
       },
       {
         "code": "1301",
         "name": "台塑",
         "market": "TWSE",
-        "netShares": 119176761,
+        "netShares": 127295233,
         "rank": 2
       },
       {
         "code": "6505",
         "name": "台塑化",
         "market": "TWSE",
-        "netShares": 111110177,
+        "netShares": 125512530,
         "rank": 3
       },
       {
         "code": "3036",
         "name": "文曄",
         "market": "TWSE",
-        "netShares": 98703499,
+        "netShares": 98051499,
         "rank": 4
       },
       {
         "code": "2382",
         "name": "廣達",
         "market": "TWSE",
-        "netShares": 89544359,
+        "netShares": 89798142,
         "rank": 5
       },
       {
         "code": "2303",
         "name": "聯電",
         "market": "TWSE",
-        "netShares": 86741722,
+        "netShares": 89219648,
         "rank": 6
       },
       {
         "code": "3706",
         "name": "神達",
         "market": "TWSE",
-        "netShares": 68686743,
+        "netShares": 68472743,
         "rank": 7
       },
       {
         "code": "2317",
         "name": "鴻海",
         "market": "TWSE",
-        "netShares": 53600264,
+        "netShares": 54169253,
         "rank": 8
       },
       {
         "code": "2882",
         "name": "國泰金",
         "market": "TWSE",
-        "netShares": 53143715,
+        "netShares": 53700278,
         "rank": 9
       },
       {
         "code": "2301",
         "name": "光寶科",
         "market": "TWSE",
-        "netShares": 49111619,
+        "netShares": 52854232,
         "rank": 10
       }
     ],
     "dailyRows": [
+      {
+        "date": "2026-12-31",
+        "rows": [
+          {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 31210900,
+            "sellShares": 733000,
+            "netShares": 30477900
+          },
+          {
+            "code": "2303",
+            "name": "聯電",
+            "market": "TWSE",
+            "buyShares": 28078000,
+            "sellShares": 2648000,
+            "netShares": 25430000
+          },
+          {
+            "code": "9945",
+            "name": "潤泰新",
+            "market": "TWSE",
+            "buyShares": 21000000,
+            "sellShares": 0,
+            "netShares": 21000000
+          },
+          {
+            "code": "2882",
+            "name": "國泰金",
+            "market": "TWSE",
+            "buyShares": 8667000,
+            "sellShares": 552000,
+            "netShares": 8115000
+          },
+          {
+            "code": "2451",
+            "name": "創見",
+            "market": "TWSE",
+            "buyShares": 8163000,
+            "sellShares": 523000,
+            "netShares": 7640000
+          },
+          {
+            "code": "4938",
+            "name": "和碩",
+            "market": "TWSE",
+            "buyShares": 5926861,
+            "sellShares": 7000,
+            "netShares": 5919861
+          },
+          {
+            "code": "3702",
+            "name": "大聯大",
+            "market": "TWSE",
+            "buyShares": 5249514,
+            "sellShares": 43000,
+            "netShares": 5206514
+          },
+          {
+            "code": "2301",
+            "name": "光寶科",
+            "market": "TWSE",
+            "buyShares": 5181251,
+            "sellShares": 70000,
+            "netShares": 5111251
+          },
+          {
+            "code": "3481",
+            "name": "群創",
+            "market": "TWSE",
+            "buyShares": 4700000,
+            "sellShares": 0,
+            "netShares": 4700000
+          },
+          {
+            "code": "3036",
+            "name": "文曄",
+            "market": "TWSE",
+            "buyShares": 4474307,
+            "sellShares": 806000,
+            "netShares": 3668307
+          },
+          {
+            "code": "6505",
+            "name": "台塑化",
+            "market": "TWSE",
+            "buyShares": 2997430,
+            "sellShares": 0,
+            "netShares": 2997430
+          },
+          {
+            "code": "6139",
+            "name": "亞翔",
+            "market": "TWSE",
+            "buyShares": 2895000,
+            "sellShares": 1000,
+            "netShares": 2894000
+          },
+          {
+            "code": "3706",
+            "name": "神達",
+            "market": "TWSE",
+            "buyShares": 5041000,
+            "sellShares": 2247000,
+            "netShares": 2794000
+          },
+          {
+            "code": "1229",
+            "name": "聯華",
+            "market": "TWSE",
+            "buyShares": 2769000,
+            "sellShares": 0,
+            "netShares": 2769000
+          },
+          {
+            "code": "2464",
+            "name": "盟立",
+            "market": "TWSE",
+            "buyShares": 2712000,
+            "sellShares": 0,
+            "netShares": 2712000
+          },
+          {
+            "code": "2027",
+            "name": "大成鋼",
+            "market": "TWSE",
+            "buyShares": 2610601,
+            "sellShares": 16000,
+            "netShares": 2594601
+          },
+          {
+            "code": "2609",
+            "name": "陽明",
+            "market": "TWSE",
+            "buyShares": 2098000,
+            "sellShares": 20000,
+            "netShares": 2078000
+          },
+          {
+            "code": "2385",
+            "name": "群光",
+            "market": "TWSE",
+            "buyShares": 2013000,
+            "sellShares": 16000,
+            "netShares": 1997000
+          },
+          {
+            "code": "2376",
+            "name": "技嘉",
+            "market": "TWSE",
+            "buyShares": 1681000,
+            "sellShares": 2000,
+            "netShares": 1679000
+          },
+          {
+            "code": "2356",
+            "name": "英業達",
+            "market": "TWSE",
+            "buyShares": 3084000,
+            "sellShares": 1445000,
+            "netShares": 1639000
+          },
+          {
+            "code": "3005",
+            "name": "神基",
+            "market": "TWSE",
+            "buyShares": 1698004,
+            "sellShares": 70000,
+            "netShares": 1628004
+          },
+          {
+            "code": "3037",
+            "name": "欣興",
+            "market": "TWSE",
+            "buyShares": 1825709,
+            "sellShares": 255001,
+            "netShares": 1570708
+          },
+          {
+            "code": "3596",
+            "name": "智易",
+            "market": "TWSE",
+            "buyShares": 1446000,
+            "sellShares": 0,
+            "netShares": 1446000
+          },
+          {
+            "code": "1605",
+            "name": "華新",
+            "market": "TWSE",
+            "buyShares": 1163325,
+            "sellShares": 0,
+            "netShares": 1163325
+          },
+          {
+            "code": "9934",
+            "name": "成霖",
+            "market": "TWSE",
+            "buyShares": 1000000,
+            "sellShares": 0,
+            "netShares": 1000000
+          },
+          {
+            "code": "6285",
+            "name": "啟碁",
+            "market": "TWSE",
+            "buyShares": 953000,
+            "sellShares": 0,
+            "netShares": 953000
+          },
+          {
+            "code": "2606",
+            "name": "裕民",
+            "market": "TWSE",
+            "buyShares": 966000,
+            "sellShares": 14000,
+            "netShares": 952000
+          },
+          {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 735000,
+            "sellShares": 0,
+            "netShares": 735000
+          },
+          {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 795000,
+            "sellShares": 128000,
+            "netShares": 667000
+          },
+          {
+            "code": "2330",
+            "name": "台積電",
+            "market": "TWSE",
+            "buyShares": 886292,
+            "sellShares": 315705,
+            "netShares": 570587
+          },
+          {
+            "code": "2382",
+            "name": "廣達",
+            "market": "TWSE",
+            "buyShares": 2508836,
+            "sellShares": 1957000,
+            "netShares": 551836
+          },
+          {
+            "code": "1319",
+            "name": "東陽",
+            "market": "TWSE",
+            "buyShares": 520000,
+            "sellShares": 0,
+            "netShares": 520000
+          },
+          {
+            "code": "2313",
+            "name": "華通",
+            "market": "TWSE",
+            "buyShares": 504981,
+            "sellShares": 0,
+            "netShares": 504981
+          },
+          {
+            "code": "2637",
+            "name": "慧洋-KY",
+            "market": "TWSE",
+            "buyShares": 400000,
+            "sellShares": 0,
+            "netShares": 400000
+          },
+          {
+            "code": "2049",
+            "name": "上銀",
+            "market": "TWSE",
+            "buyShares": 380000,
+            "sellShares": 0,
+            "netShares": 380000
+          },
+          {
+            "code": "6214",
+            "name": "精誠",
+            "market": "TWSE",
+            "buyShares": 438000,
+            "sellShares": 89830,
+            "netShares": 348170
+          },
+          {
+            "code": "2404",
+            "name": "漢唐",
+            "market": "TWSE",
+            "buyShares": 294000,
+            "sellShares": 1000,
+            "netShares": 293000
+          },
+          {
+            "code": "6669",
+            "name": "緯穎",
+            "market": "TWSE",
+            "buyShares": 232130,
+            "sellShares": 0,
+            "netShares": 232130
+          },
+          {
+            "code": "3653",
+            "name": "健策",
+            "market": "TWSE",
+            "buyShares": 130955,
+            "sellShares": 0,
+            "netShares": 130955
+          },
+          {
+            "code": "5388",
+            "name": "中磊",
+            "market": "TWSE",
+            "buyShares": 93993,
+            "sellShares": 0,
+            "netShares": 93993
+          },
+          {
+            "code": "2308",
+            "name": "台達電",
+            "market": "TWSE",
+            "buyShares": 60131,
+            "sellShares": 9000,
+            "netShares": 51131
+          },
+          {
+            "code": "2597",
+            "name": "潤弘",
+            "market": "TWSE",
+            "buyShares": 220000,
+            "sellShares": 198129,
+            "netShares": 21871
+          },
+          {
+            "code": "6176",
+            "name": "瑞儀",
+            "market": "TWSE",
+            "buyShares": 12135,
+            "sellShares": 0,
+            "netShares": 12135
+          },
+          {
+            "code": "2344",
+            "name": "華邦電",
+            "market": "TWSE",
+            "buyShares": 9156,
+            "sellShares": 0,
+            "netShares": 9156
+          },
+          {
+            "code": "3010",
+            "name": "華立",
+            "market": "TWSE",
+            "buyShares": 8535,
+            "sellShares": 0,
+            "netShares": 8535
+          },
+          {
+            "code": "3090",
+            "name": "日電貿",
+            "market": "TWSE",
+            "buyShares": 8000,
+            "sellShares": 0,
+            "netShares": 8000
+          },
+          {
+            "code": "2353",
+            "name": "宏碁",
+            "market": "TWSE",
+            "buyShares": 7844157,
+            "sellShares": 17000000,
+            "netShares": -9155843
+          },
+          {
+            "code": "2610",
+            "name": "華航",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 7896000,
+            "netShares": -7896000
+          },
+          {
+            "code": "3231",
+            "name": "緯創",
+            "market": "TWSE",
+            "buyShares": 2017121,
+            "sellShares": 4662890,
+            "netShares": -2645769
+          },
+          {
+            "code": "2408",
+            "name": "南亞科",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 1607000,
+            "netShares": -1607000
+          },
+          {
+            "code": "8926",
+            "name": "台汽電",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 508675,
+            "netShares": -508675
+          },
+          {
+            "code": "2317",
+            "name": "鴻海",
+            "market": "TWSE",
+            "buyShares": 1124471,
+            "sellShares": 1567906,
+            "netShares": -443435
+          },
+          {
+            "code": "2006",
+            "name": "東和鋼鐵",
+            "market": "TWSE",
+            "buyShares": 111000,
+            "sellShares": 471002,
+            "netShares": -360002
+          },
+          {
+            "code": "2393",
+            "name": "億光",
+            "market": "TWSE",
+            "buyShares": 15392,
+            "sellShares": 348000,
+            "netShares": -332608
+          },
+          {
+            "code": "1477",
+            "name": "聚陽",
+            "market": "TWSE",
+            "buyShares": 18000,
+            "sellShares": 284000,
+            "netShares": -266000
+          },
+          {
+            "code": "5269",
+            "name": "祥碩",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 144000,
+            "netShares": -144000
+          },
+          {
+            "code": "2851",
+            "name": "中再保",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 100000,
+            "netShares": -100000
+          },
+          {
+            "code": "2855",
+            "name": "統一證",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 100000,
+            "netShares": -100000
+          },
+          {
+            "code": "8464",
+            "name": "億豐",
+            "market": "TWSE",
+            "buyShares": 17000,
+            "sellShares": 108303,
+            "netShares": -91303
+          },
+          {
+            "code": "2395",
+            "name": "研華",
+            "market": "TWSE",
+            "buyShares": 84829,
+            "sellShares": 135000,
+            "netShares": -50171
+          },
+          {
+            "code": "1519",
+            "name": "華城",
+            "market": "TWSE",
+            "buyShares": 8000,
+            "sellShares": 52488,
+            "netShares": -44488
+          },
+          {
+            "code": "6446",
+            "name": "藥華藥",
+            "market": "TWSE",
+            "buyShares": 34000,
+            "sellShares": 58631,
+            "netShares": -24631
+          },
+          {
+            "code": "6415",
+            "name": "矽力*-KY",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 15000,
+            "netShares": -15000
+          },
+          {
+            "code": "5871",
+            "name": "中租-KY",
+            "market": "TWSE",
+            "buyShares": 25550,
+            "sellShares": 35000,
+            "netShares": -9450
+          },
+          {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 3000,
+            "netShares": -3000
+          },
+          {
+            "code": "3105",
+            "name": "穩懋",
+            "market": "TPEx",
+            "buyShares": 1332611,
+            "sellShares": 551700,
+            "netShares": 780911
+          },
+          {
+            "code": "3260",
+            "name": "威剛",
+            "market": "TPEx",
+            "buyShares": 3347,
+            "sellShares": 1639300,
+            "netShares": -1635953
+          },
+          {
+            "code": "3529",
+            "name": "力旺",
+            "market": "TPEx",
+            "buyShares": 256000,
+            "sellShares": 52250,
+            "netShares": 203750
+          },
+          {
+            "code": "3680",
+            "name": "家登",
+            "market": "TPEx",
+            "buyShares": 528000,
+            "sellShares": 336,
+            "netShares": 527664
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 900000,
+            "sellShares": 0,
+            "netShares": 900000
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 80000,
+            "sellShares": 0,
+            "netShares": 80000
+          },
+          {
+            "code": "5289",
+            "name": "宜鼎",
+            "market": "TPEx",
+            "buyShares": 60000,
+            "sellShares": 366100,
+            "netShares": -306100
+          },
+          {
+            "code": "5347",
+            "name": "世界",
+            "market": "TPEx",
+            "buyShares": 4268000,
+            "sellShares": 5000,
+            "netShares": 4263000
+          },
+          {
+            "code": "5483",
+            "name": "中美晶",
+            "market": "TPEx",
+            "buyShares": 2336000,
+            "sellShares": 20000,
+            "netShares": 2316000
+          },
+          {
+            "code": "5536",
+            "name": "聖暉*",
+            "market": "TPEx",
+            "buyShares": 1187000,
+            "sellShares": 1600,
+            "netShares": 1185400
+          },
+          {
+            "code": "5904",
+            "name": "寶雅*",
+            "market": "TPEx",
+            "buyShares": 90000,
+            "sellShares": 12400,
+            "netShares": 77600
+          },
+          {
+            "code": "6121",
+            "name": "新普",
+            "market": "TPEx",
+            "buyShares": 274216,
+            "sellShares": 631800,
+            "netShares": -357584
+          },
+          {
+            "code": "6147",
+            "name": "頎邦",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 3000,
+            "netShares": -3000
+          },
+          {
+            "code": "6231",
+            "name": "系微",
+            "market": "TPEx",
+            "buyShares": 50000,
+            "sellShares": 0,
+            "netShares": 50000
+          },
+          {
+            "code": "6488",
+            "name": "環球晶",
+            "market": "TPEx",
+            "buyShares": 1808000,
+            "sellShares": 1200,
+            "netShares": 1806800
+          },
+          {
+            "code": "8069",
+            "name": "元太",
+            "market": "TPEx",
+            "buyShares": 1067000,
+            "sellShares": 4162000,
+            "netShares": -3095000
+          },
+          {
+            "code": "8299",
+            "name": "群聯",
+            "market": "TPEx",
+            "buyShares": 3207000,
+            "sellShares": 773,
+            "netShares": 3206227
+          }
+        ]
+      },
       {
         "date": "2026-12-30",
         "rows": [
@@ -2536,22 +3205,6 @@
             "buyShares": 7350000,
             "sellShares": 18986,
             "netShares": 7331014
-          },
-          {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 4032303,
-            "sellShares": 14000,
-            "netShares": 4018303
-          },
-          {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 6998070,
-            "sellShares": 3141000,
-            "netShares": 3857070
           },
           {
             "code": "6505",
@@ -2650,12 +3303,12 @@
             "netShares": 1520000
           },
           {
-            "code": "2603",
-            "name": "長榮",
+            "code": "2357",
+            "name": "華碩",
             "market": "TWSE",
-            "buyShares": 1175228,
-            "sellShares": 10100,
-            "netShares": 1165128
+            "buyShares": 1150384,
+            "sellShares": 3300,
+            "netShares": 1147084
           },
           {
             "code": "2610",
@@ -2688,6 +3341,14 @@
             "buyShares": 700000,
             "sellShares": 0,
             "netShares": 700000
+          },
+          {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 721000,
+            "sellShares": 57739,
+            "netShares": 663261
           },
           {
             "code": "2882",
@@ -2778,6 +3439,14 @@
             "netShares": 236000
           },
           {
+            "code": "2404",
+            "name": "漢唐",
+            "market": "TWSE",
+            "buyShares": 226000,
+            "sellShares": 0,
+            "netShares": 226000
+          },
+          {
             "code": "6213",
             "name": "聯茂",
             "market": "TWSE",
@@ -2850,6 +3519,14 @@
             "netShares": 31567
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 23521,
+            "sellShares": 0,
+            "netShares": 23521
+          },
+          {
             "code": "1477",
             "name": "聚陽",
             "market": "TWSE",
@@ -2882,6 +3559,22 @@
             "netShares": 11000
           },
           {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 16000,
+            "sellShares": 6000,
+            "netShares": 10000
+          },
+          {
+            "code": "3481",
+            "name": "群創",
+            "market": "TWSE",
+            "buyShares": 19000,
+            "sellShares": 10000,
+            "netShares": 9000
+          },
+          {
             "code": "5388",
             "name": "中磊",
             "market": "TWSE",
@@ -2904,22 +3597,6 @@
             "buyShares": 6346,
             "sellShares": 5000,
             "netShares": 1346
-          },
-          {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 1265,
-            "sellShares": 0,
-            "netShares": 1265
-          },
-          {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 4000,
-            "sellShares": 3000,
-            "netShares": 1000
           },
           {
             "code": "3532",
@@ -2952,14 +3629,6 @@
             "buyShares": 291668,
             "sellShares": 1701100,
             "netShares": -1409432
-          },
-          {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 603813,
-            "sellShares": 1791000,
-            "netShares": -1187187
           },
           {
             "code": "2303",
@@ -3002,14 +3671,6 @@
             "netShares": -407000
           },
           {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 5129540,
-            "sellShares": 5464700,
-            "netShares": -335160
-          },
-          {
             "code": "3706",
             "name": "神達",
             "market": "TWSE",
@@ -3026,12 +3687,12 @@
             "netShares": -251000
           },
           {
-            "code": "2542",
-            "name": "興富發",
+            "code": "6214",
+            "name": "精誠",
             "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 75500,
-            "netShares": -75500
+            "buyShares": 20000,
+            "sellShares": 64200,
+            "netShares": -44200
           },
           {
             "code": "4919",
@@ -3114,14 +3775,6 @@
             "netShares": -6854
           },
           {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 1000,
-            "sellShares": 3000,
-            "netShares": -2000
-          },
-          {
             "code": "3105",
             "name": "穩懋",
             "market": "TPEx",
@@ -3152,6 +3805,30 @@
             "buyShares": 558000,
             "sellShares": 0,
             "netShares": 558000
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 450000,
+            "sellShares": 0,
+            "netShares": 450000
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 50000,
+            "sellShares": 0,
+            "netShares": 50000
           },
           {
             "code": "5289",
@@ -3303,14 +3980,6 @@
             "netShares": 3151000
           },
           {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 6112179,
-            "sellShares": 3124000,
-            "netShares": 2988179
-          },
-          {
             "code": "3005",
             "name": "神基",
             "market": "TWSE",
@@ -3367,14 +4036,6 @@
             "netShares": 1682900
           },
           {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 2085112,
-            "sellShares": 644000,
-            "netShares": 1441112
-          },
-          {
             "code": "2393",
             "name": "億光",
             "market": "TWSE",
@@ -3407,14 +4068,6 @@
             "netShares": 1027663
           },
           {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 1048836,
-            "sellShares": 49700,
-            "netShares": 999136
-          },
-          {
             "code": "2851",
             "name": "中再保",
             "market": "TWSE",
@@ -3429,6 +4082,14 @@
             "buyShares": 839000,
             "sellShares": 0,
             "netShares": 839000
+          },
+          {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 809762,
+            "sellShares": 2300,
+            "netShares": 807462
           },
           {
             "code": "1519",
@@ -3567,6 +4228,14 @@
             "netShares": 360000
           },
           {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 387000,
+            "sellShares": 60011,
+            "netShares": 326989
+          },
+          {
             "code": "3653",
             "name": "健策",
             "market": "TWSE",
@@ -3607,12 +4276,12 @@
             "netShares": 183000
           },
           {
-            "code": "2542",
-            "name": "興富發",
+            "code": "2404",
+            "name": "漢唐",
             "market": "TWSE",
-            "buyShares": 200000,
-            "sellShares": 46200,
-            "netShares": 153800
+            "buyShares": 170000,
+            "sellShares": 100,
+            "netShares": 169900
           },
           {
             "code": "1210",
@@ -3623,12 +4292,12 @@
             "netShares": 100000
           },
           {
-            "code": "9941",
-            "name": "裕融",
+            "code": "6531",
+            "name": "愛普*",
             "market": "TWSE",
-            "buyShares": 100000,
-            "sellShares": 0,
-            "netShares": 100000
+            "buyShares": 132000,
+            "sellShares": 34000,
+            "netShares": 98000
           },
           {
             "code": "2408",
@@ -3687,28 +4356,12 @@
             "netShares": 10000
           },
           {
-            "code": "2337",
-            "name": "旺宏",
+            "code": "3481",
+            "name": "群創",
             "market": "TWSE",
-            "buyShares": 2000,
+            "buyShares": 4000,
             "sellShares": 0,
-            "netShares": 2000
-          },
-          {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 2000,
-            "sellShares": 0,
-            "netShares": 2000
-          },
-          {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 1226,
-            "sellShares": 0,
-            "netShares": 1226
+            "netShares": 4000
           },
           {
             "code": "3231",
@@ -3735,22 +4388,6 @@
             "netShares": -1461924
           },
           {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 4103000,
-            "sellShares": 5320607,
-            "netShares": -1217607
-          },
-          {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 600000,
-            "sellShares": 1684739,
-            "netShares": -1084739
-          },
-          {
             "code": "3596",
             "name": "智易",
             "market": "TWSE",
@@ -3775,6 +4412,14 @@
             "netShares": -383000
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 69936,
+            "sellShares": 440000,
+            "netShares": -370064
+          },
+          {
             "code": "1477",
             "name": "聚陽",
             "market": "TWSE",
@@ -3797,6 +4442,14 @@
             "buyShares": 258000,
             "sellShares": 328000,
             "netShares": -70000
+          },
+          {
+            "code": "6214",
+            "name": "精誠",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 68726,
+            "netShares": -68726
           },
           {
             "code": "3037",
@@ -3869,6 +4522,30 @@
             "buyShares": 790000,
             "sellShares": 150,
             "netShares": 789850
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 700000,
+            "sellShares": 0,
+            "netShares": 700000
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 80000,
+            "sellShares": 0,
+            "netShares": 80000
           },
           {
             "code": "5289",
@@ -3963,14 +4640,6 @@
       {
         "date": "2026-12-28",
         "rows": [
-          {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 22769571,
-            "sellShares": 3092000,
-            "netShares": 19677571
-          },
           {
             "code": "3702",
             "name": "大聯大",
@@ -4092,14 +4761,6 @@
             "netShares": 3268000
           },
           {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 3081063,
-            "sellShares": 66251,
-            "netShares": 3014812
-          },
-          {
             "code": "2382",
             "name": "廣達",
             "market": "TWSE",
@@ -4146,14 +4807,6 @@
             "buyShares": 1677000,
             "sellShares": 0,
             "netShares": 1677000
-          },
-          {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 1384040,
-            "sellShares": 6000,
-            "netShares": 1378040
           },
           {
             "code": "3090",
@@ -4212,6 +4865,14 @@
             "netShares": 724000
           },
           {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 726888,
+            "sellShares": 11695,
+            "netShares": 715193
+          },
+          {
             "code": "1802",
             "name": "台玻",
             "market": "TWSE",
@@ -4226,6 +4887,14 @@
             "buyShares": 660000,
             "sellShares": 0,
             "netShares": 660000
+          },
+          {
+            "code": "2404",
+            "name": "漢唐",
+            "market": "TWSE",
+            "buyShares": 557000,
+            "sellShares": 91,
+            "netShares": 556909
           },
           {
             "code": "2049",
@@ -4332,14 +5001,6 @@
             "netShares": 266128
           },
           {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 300000,
-            "sellShares": 66000,
-            "netShares": 234000
-          },
-          {
             "code": "3532",
             "name": "台勝科",
             "market": "TWSE",
@@ -4380,14 +5041,6 @@
             "netShares": 116549
           },
           {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 118208,
-            "sellShares": 1953,
-            "netShares": 116255
-          },
-          {
             "code": "8464",
             "name": "億豐",
             "market": "TWSE",
@@ -4410,14 +5063,6 @@
             "buyShares": 110000,
             "sellShares": 11302,
             "netShares": 98698
-          },
-          {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 201000,
-            "sellShares": 122526,
-            "netShares": 78474
           },
           {
             "code": "2855",
@@ -4468,14 +5113,6 @@
             "netShares": 3000
           },
           {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 1000,
-            "sellShares": 0,
-            "netShares": 1000
-          },
-          {
             "code": "2303",
             "name": "聯電",
             "market": "TWSE",
@@ -4516,6 +5153,14 @@
             "netShares": -1898476
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 210085,
+            "sellShares": 2065053,
+            "netShares": -1854968
+          },
+          {
             "code": "6213",
             "name": "聯茂",
             "market": "TWSE",
@@ -4532,12 +5177,12 @@
             "netShares": -438000
           },
           {
-            "code": "2347",
-            "name": "聯強",
+            "code": "3481",
+            "name": "群創",
             "market": "TWSE",
-            "buyShares": 3693000,
-            "sellShares": 3854773,
-            "netShares": -161773
+            "buyShares": 1000,
+            "sellShares": 191790,
+            "netShares": -190790
           },
           {
             "code": "5269",
@@ -4554,6 +5199,14 @@
             "buyShares": 50172,
             "sellShares": 145196,
             "netShares": -95024
+          },
+          {
+            "code": "6214",
+            "name": "精誠",
+            "market": "TWSE",
+            "buyShares": 1000,
+            "sellShares": 74690,
+            "netShares": -73690
           },
           {
             "code": "6505",
@@ -4604,20 +5257,28 @@
             "netShares": -9447
           },
           {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 60000,
+            "sellShares": 63678,
+            "netShares": -3678
+          },
+          {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 3000,
+            "netShares": -3000
+          },
+          {
             "code": "1519",
             "name": "華城",
             "market": "TWSE",
             "buyShares": 0,
             "sellShares": 2151,
             "netShares": -2151
-          },
-          {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 1000,
-            "sellShares": 2000,
-            "netShares": -1000
           },
           {
             "code": "3105",
@@ -4650,6 +5311,30 @@
             "buyShares": 146000,
             "sellShares": 1038,
             "netShares": 144962
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 122000,
+            "sellShares": 0,
+            "netShares": 122000
           },
           {
             "code": "5289",
@@ -4775,14 +5460,6 @@
             "buyShares": 12552779,
             "sellShares": 25000,
             "netShares": 12527779
-          },
-          {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 21605717,
-            "sellShares": 9727000,
-            "netShares": 11878717
           },
           {
             "code": "3036",
@@ -4953,14 +5630,6 @@
             "netShares": 1939000
           },
           {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 2992000,
-            "sellShares": 1106800,
-            "netShares": 1885200
-          },
-          {
             "code": "2049",
             "name": "上銀",
             "market": "TWSE",
@@ -4969,28 +5638,12 @@
             "netShares": 1426000
           },
           {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 1300000,
-            "sellShares": 129500,
-            "netShares": 1170500
-          },
-          {
             "code": "3596",
             "name": "智易",
             "market": "TWSE",
             "buyShares": 1050000,
             "sellShares": 0,
             "netShares": 1050000
-          },
-          {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 1650027,
-            "sellShares": 723800,
-            "netShares": 926227
           },
           {
             "code": "2606",
@@ -5007,6 +5660,14 @@
             "buyShares": 560000,
             "sellShares": 0,
             "netShares": 560000
+          },
+          {
+            "code": "6214",
+            "name": "精誠",
+            "market": "TWSE",
+            "buyShares": 545000,
+            "sellShares": 0,
+            "netShares": 545000
           },
           {
             "code": "2607",
@@ -5063,6 +5724,14 @@
             "buyShares": 400000,
             "sellShares": 0,
             "netShares": 400000
+          },
+          {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 470259,
+            "sellShares": 94800,
+            "netShares": 375459
           },
           {
             "code": "1319",
@@ -5137,20 +5806,20 @@
             "netShares": 180000
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 2185392,
+            "sellShares": 2006000,
+            "netShares": 179392
+          },
+          {
             "code": "1477",
             "name": "聚陽",
             "market": "TWSE",
             "buyShares": 175000,
             "sellShares": 0,
             "netShares": 175000
-          },
-          {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 162000,
-            "sellShares": 0,
-            "netShares": 162000
           },
           {
             "code": "9934",
@@ -5193,6 +5862,14 @@
             "netShares": 121860
           },
           {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 65000,
+            "sellShares": 0,
+            "netShares": 65000
+          },
+          {
             "code": "3532",
             "name": "台勝科",
             "market": "TWSE",
@@ -5209,28 +5886,12 @@
             "netShares": 50000
           },
           {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 50000,
-            "sellShares": 0,
-            "netShares": 50000
-          },
-          {
             "code": "1301",
             "name": "台塑",
             "market": "TWSE",
             "buyShares": 13704,
             "sellShares": 0,
             "netShares": 13704
-          },
-          {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 165378,
-            "sellShares": 11912000,
-            "netShares": -11746622
           },
           {
             "code": "2344",
@@ -5313,14 +5974,6 @@
             "netShares": -6000
           },
           {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 6000,
-            "netShares": -6000
-          },
-          {
             "code": "3105",
             "name": "穩懋",
             "market": "TPEx",
@@ -5351,6 +6004,30 @@
             "buyShares": 0,
             "sellShares": 0,
             "netShares": 0
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 265000,
+            "sellShares": 0,
+            "netShares": 265000
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 193000,
+            "sellShares": 0,
+            "netShares": 193000
           },
           {
             "code": "5289",
@@ -5558,14 +6235,6 @@
             "netShares": 3923000
           },
           {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 15547129,
-            "sellShares": 11697000,
-            "netShares": 3850129
-          },
-          {
             "code": "6669",
             "name": "緯穎",
             "market": "TWSE",
@@ -5654,14 +6323,6 @@
             "netShares": 2028000
           },
           {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 2214456,
-            "sellShares": 751372,
-            "netShares": 1463084
-          },
-          {
             "code": "2316",
             "name": "楠梓電",
             "market": "TWSE",
@@ -5670,20 +6331,20 @@
             "netShares": 1417000
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 3137037,
+            "sellShares": 1988994,
+            "netShares": 1148043
+          },
+          {
             "code": "2395",
             "name": "研華",
             "market": "TWSE",
             "buyShares": 1067891,
             "sellShares": 30000,
             "netShares": 1037891
-          },
-          {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 2113000,
-            "sellShares": 1120000,
-            "netShares": 993000
           },
           {
             "code": "5388",
@@ -5742,16 +6403,16 @@
             "netShares": 492000
           },
           {
-            "code": "2637",
-            "name": "慧洋-KY",
+            "code": "6214",
+            "name": "精誠",
             "market": "TWSE",
-            "buyShares": 400000,
-            "sellShares": 0,
-            "netShares": 400000
+            "buyShares": 477000,
+            "sellShares": 6000,
+            "netShares": 471000
           },
           {
-            "code": "8112",
-            "name": "至上",
+            "code": "2637",
+            "name": "慧洋-KY",
             "market": "TWSE",
             "buyShares": 400000,
             "sellShares": 0,
@@ -5814,16 +6475,16 @@
             "netShares": 258000
           },
           {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 300000,
-            "sellShares": 81000,
-            "netShares": 219000
-          },
-          {
             "code": "1210",
             "name": "大成",
+            "market": "TWSE",
+            "buyShares": 200000,
+            "sellShares": 0,
+            "netShares": 200000
+          },
+          {
+            "code": "2404",
+            "name": "漢唐",
             "market": "TWSE",
             "buyShares": 200000,
             "sellShares": 0,
@@ -5870,28 +6531,12 @@
             "netShares": 147000
           },
           {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 147000,
-            "sellShares": 4123,
-            "netShares": 142877
-          },
-          {
             "code": "8464",
             "name": "億豐",
             "market": "TWSE",
             "buyShares": 145000,
             "sellShares": 4945,
             "netShares": 140055
-          },
-          {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 100000,
-            "sellShares": 0,
-            "netShares": 100000
           },
           {
             "code": "1232",
@@ -5950,12 +6595,12 @@
             "netShares": 1000
           },
           {
-            "code": "2883",
-            "name": "凱基金",
+            "code": "6531",
+            "name": "愛普*",
             "market": "TWSE",
-            "buyShares": 6071598,
-            "sellShares": 13551696,
-            "netShares": -7480098
+            "buyShares": 1000,
+            "sellShares": 0,
+            "netShares": 1000
           },
           {
             "code": "3037",
@@ -6046,12 +6691,20 @@
             "netShares": -20642
           },
           {
-            "code": "2337",
-            "name": "旺宏",
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 431768,
+            "sellShares": 439000,
+            "netShares": -7232
+          },
+          {
+            "code": "3481",
+            "name": "群創",
             "market": "TWSE",
             "buyShares": 0,
-            "sellShares": 3000,
-            "netShares": -3000
+            "sellShares": 5000,
+            "netShares": -5000
           },
           {
             "code": "1519",
@@ -6062,8 +6715,8 @@
             "netShares": -1000
           },
           {
-            "code": "8039",
-            "name": "台虹",
+            "code": "2480",
+            "name": "敦陽科",
             "market": "TWSE",
             "buyShares": 0,
             "sellShares": 1000,
@@ -6100,6 +6753,30 @@
             "buyShares": 0,
             "sellShares": 0,
             "netShares": 0
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 166000,
+            "sellShares": 0,
+            "netShares": 166000
           },
           {
             "code": "5289",
@@ -6435,28 +7112,20 @@
             "netShares": 1271000
           },
           {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 1600000,
-            "sellShares": 335100,
-            "netShares": 1264900
-          },
-          {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 1913869,
-            "sellShares": 742800,
-            "netShares": 1171069
-          },
-          {
             "code": "4919",
             "name": "新唐",
             "market": "TWSE",
             "buyShares": 976000,
             "sellShares": 0,
             "netShares": 976000
+          },
+          {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 925000,
+            "sellShares": 0,
+            "netShares": 925000
           },
           {
             "code": "1319",
@@ -6523,6 +7192,14 @@
             "netShares": 434000
           },
           {
+            "code": "6214",
+            "name": "精誠",
+            "market": "TWSE",
+            "buyShares": 402000,
+            "sellShares": 0,
+            "netShares": 402000
+          },
+          {
             "code": "6415",
             "name": "矽力*-KY",
             "market": "TWSE",
@@ -6563,14 +7240,6 @@
             "netShares": 300000
           },
           {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 260000,
-            "sellShares": 0,
-            "netShares": 260000
-          },
-          {
             "code": "6139",
             "name": "亞翔",
             "market": "TWSE",
@@ -6593,14 +7262,6 @@
             "buyShares": 198000,
             "sellShares": 0,
             "netShares": 198000
-          },
-          {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 183649,
-            "sellShares": 0,
-            "netShares": 183649
           },
           {
             "code": "1232",
@@ -6667,30 +7328,6 @@
             "netShares": 59759
           },
           {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 50000,
-            "sellShares": 0,
-            "netShares": 50000
-          },
-          {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 1150000,
-            "sellShares": 1106700,
-            "netShares": 43300
-          },
-          {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 27000,
-            "sellShares": 0,
-            "netShares": 27000
-          },
-          {
             "code": "2637",
             "name": "慧洋-KY",
             "market": "TWSE",
@@ -6707,20 +7344,12 @@
             "netShares": 11000
           },
           {
-            "code": "2887",
-            "name": "台新新光金",
+            "code": "3481",
+            "name": "群創",
             "market": "TWSE",
-            "buyShares": 8972896,
-            "sellShares": 19761000,
-            "netShares": -10788104
-          },
-          {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 4653449,
-            "sellShares": 13238000,
-            "netShares": -8584551
+            "buyShares": 3000,
+            "sellShares": 1000,
+            "netShares": 2000
           },
           {
             "code": "3037",
@@ -6739,6 +7368,14 @@
             "netShares": -1547000
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 1446999,
+            "sellShares": 2325000,
+            "netShares": -878001
+          },
+          {
             "code": "2353",
             "name": "宏碁",
             "market": "TWSE",
@@ -6753,6 +7390,14 @@
             "buyShares": 301000,
             "sellShares": 976000,
             "netShares": -675000
+          },
+          {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 105113,
+            "sellShares": 435200,
+            "netShares": -330087
           },
           {
             "code": "2006",
@@ -6813,6 +7458,30 @@
           {
             "code": "3680",
             "name": "家登",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 107000,
+            "sellShares": 0,
+            "netShares": 107000
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 10000,
+            "sellShares": 0,
+            "netShares": 10000
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
             "market": "TPEx",
             "buyShares": 0,
             "sellShares": 0,
@@ -7120,6 +7789,14 @@
             "netShares": 2165000
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 3987500,
+            "sellShares": 2347000,
+            "netShares": 1640500
+          },
+          {
             "code": "3005",
             "name": "神基",
             "market": "TWSE",
@@ -7240,14 +7917,6 @@
             "netShares": 522000
           },
           {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 511000,
-            "sellShares": 0,
-            "netShares": 511000
-          },
-          {
             "code": "2606",
             "name": "裕民",
             "market": "TWSE",
@@ -7304,6 +7973,14 @@
             "netShares": 310000
           },
           {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 287000,
+            "sellShares": 1000,
+            "netShares": 286000
+          },
+          {
             "code": "2316",
             "name": "楠梓電",
             "market": "TWSE",
@@ -7318,14 +7995,6 @@
             "buyShares": 499000,
             "sellShares": 319000,
             "netShares": 180000
-          },
-          {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 201000,
-            "sellShares": 22000,
-            "netShares": 179000
           },
           {
             "code": "6139",
@@ -7360,38 +8029,6 @@
             "netShares": 147821
           },
           {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 120480,
-            "sellShares": 1000,
-            "netShares": 119480
-          },
-          {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 109000,
-            "sellShares": 0,
-            "netShares": 109000
-          },
-          {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 960000,
-            "sellShares": 860000,
-            "netShares": 100000
-          },
-          {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 100000,
-            "sellShares": 0,
-            "netShares": 100000
-          },
-          {
             "code": "3037",
             "name": "欣興",
             "market": "TWSE",
@@ -7416,12 +8053,12 @@
             "netShares": 64000
           },
           {
-            "code": "2347",
-            "name": "聯強",
+            "code": "3481",
+            "name": "群創",
             "market": "TWSE",
-            "buyShares": 1074000,
-            "sellShares": 1018000,
-            "netShares": 56000
+            "buyShares": 56984,
+            "sellShares": 0,
+            "netShares": 56984
           },
           {
             "code": "3653",
@@ -7472,36 +8109,20 @@
             "netShares": 2000
           },
           {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 8634174,
-            "sellShares": 26044000,
-            "netShares": -17409826
-          },
-          {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 4804939,
-            "sellShares": 12806000,
-            "netShares": -8001061
-          },
-          {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 1005836,
-            "sellShares": 2408000,
-            "netShares": -1402164
-          },
-          {
             "code": "2356",
             "name": "英業達",
             "market": "TWSE",
             "buyShares": 185674,
             "sellShares": 1424000,
             "netShares": -1238326
+          },
+          {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 157825,
+            "sellShares": 1235000,
+            "netShares": -1077175
           },
           {
             "code": "2353",
@@ -7536,6 +8157,14 @@
             "netShares": -107754
           },
           {
+            "code": "2404",
+            "name": "漢唐",
+            "market": "TWSE",
+            "buyShares": 1300,
+            "sellShares": 59000,
+            "netShares": -57700
+          },
+          {
             "code": "3105",
             "name": "穩懋",
             "market": "TPEx",
@@ -7566,6 +8195,30 @@
             "buyShares": 0,
             "sellShares": 0,
             "netShares": 0
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 14000,
+            "sellShares": 0,
+            "netShares": 14000
           },
           {
             "code": "5289",
@@ -7885,28 +8538,12 @@
             "netShares": 1669156
           },
           {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 2773470,
-            "sellShares": 1230000,
-            "netShares": 1543470
-          },
-          {
             "code": "5871",
             "name": "中租-KY",
             "market": "TWSE",
             "buyShares": 1635727,
             "sellShares": 372000,
             "netShares": 1263727
-          },
-          {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 2505208,
-            "sellShares": 1266000,
-            "netShares": 1239208
           },
           {
             "code": "2344",
@@ -7979,22 +8616,6 @@
             "buyShares": 675000,
             "sellShares": 50,
             "netShares": 674950
-          },
-          {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 656620,
-            "sellShares": 0,
-            "netShares": 656620
-          },
-          {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 654163,
-            "sellShares": 13000,
-            "netShares": 641163
           },
           {
             "code": "5269",
@@ -8125,14 +8746,6 @@
             "netShares": 192952
           },
           {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 183777,
-            "sellShares": 0,
-            "netShares": 183777
-          },
-          {
             "code": "2308",
             "name": "台達電",
             "market": "TWSE",
@@ -8157,28 +8770,12 @@
             "netShares": 129001
           },
           {
-            "code": "1476",
-            "name": "儒鴻",
+            "code": "9945",
+            "name": "潤泰新",
             "market": "TWSE",
-            "buyShares": 187078,
-            "sellShares": 65000,
-            "netShares": 122078
-          },
-          {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 103206,
-            "sellShares": 0,
-            "netShares": 103206
-          },
-          {
-            "code": "9933",
-            "name": "中鼎",
-            "market": "TWSE",
-            "buyShares": 5061,
-            "sellShares": 0,
-            "netShares": 5061
+            "buyShares": 10283,
+            "sellShares": 3000,
+            "netShares": 7283
           },
           {
             "code": "4919",
@@ -8229,20 +8826,12 @@
             "netShares": 323
           },
           {
-            "code": "2887",
-            "name": "台新新光金",
+            "code": "6214",
+            "name": "精誠",
             "market": "TWSE",
-            "buyShares": 10330710,
-            "sellShares": 33723479,
-            "netShares": -23392769
-          },
-          {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 517896,
-            "sellShares": 14972145,
-            "netShares": -14454249
+            "buyShares": 2233,
+            "sellShares": 2000,
+            "netShares": 233
           },
           {
             "code": "2330",
@@ -8253,12 +8842,12 @@
             "netShares": -2788631
           },
           {
-            "code": "2603",
-            "name": "長榮",
+            "code": "2357",
+            "name": "華碩",
             "market": "TWSE",
-            "buyShares": 1908376,
-            "sellShares": 3840876,
-            "netShares": -1932500
+            "buyShares": 148680,
+            "sellShares": 1848000,
+            "netShares": -1699320
           },
           {
             "code": "2353",
@@ -8293,12 +8882,36 @@
             "netShares": -847598
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 3366859,
+            "sellShares": 3841577,
+            "netShares": -474718
+          },
+          {
             "code": "2395",
             "name": "研華",
             "market": "TWSE",
             "buyShares": 212000,
             "sellShares": 403000,
             "netShares": -191000
+          },
+          {
+            "code": "2404",
+            "name": "漢唐",
+            "market": "TWSE",
+            "buyShares": 2625,
+            "sellShares": 91000,
+            "netShares": -88375
+          },
+          {
+            "code": "3481",
+            "name": "群創",
+            "market": "TWSE",
+            "buyShares": 62935,
+            "sellShares": 148000,
+            "netShares": -85065
           },
           {
             "code": "1605",
@@ -8309,12 +8922,28 @@
             "netShares": -46975
           },
           {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 1428,
+            "sellShares": 8000,
+            "netShares": -6572
+          },
+          {
             "code": "2385",
             "name": "群光",
             "market": "TWSE",
             "buyShares": 324978,
             "sellShares": 331000,
             "netShares": -6022
+          },
+          {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 1000,
+            "netShares": -1000
           },
           {
             "code": "3105",
@@ -8343,6 +8972,30 @@
           {
             "code": "3680",
             "name": "家登",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
             "market": "TPEx",
             "buyShares": 0,
             "sellShares": 0,
@@ -8466,14 +9119,6 @@
             "netShares": 13730000
           },
           {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 10658357,
-            "sellShares": 80000,
-            "netShares": 10578357
-          },
-          {
             "code": "2313",
             "name": "華通",
             "market": "TWSE",
@@ -8586,14 +9231,6 @@
             "netShares": 1405000
           },
           {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 1413154,
-            "sellShares": 34000,
-            "netShares": 1379154
-          },
-          {
             "code": "3231",
             "name": "緯創",
             "market": "TWSE",
@@ -8616,22 +9253,6 @@
             "buyShares": 806000,
             "sellShares": 5000,
             "netShares": 801000
-          },
-          {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 780000,
-            "sellShares": 5000,
-            "netShares": 775000
-          },
-          {
-            "code": "9933",
-            "name": "中鼎",
-            "market": "TWSE",
-            "buyShares": 728000,
-            "sellShares": 5000,
-            "netShares": 723000
           },
           {
             "code": "3010",
@@ -8664,22 +9285,6 @@
             "buyShares": 595000,
             "sellShares": 0,
             "netShares": 595000
-          },
-          {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 529684,
-            "sellShares": 5000,
-            "netShares": 524684
-          },
-          {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 545000,
-            "sellShares": 22000,
-            "netShares": 523000
           },
           {
             "code": "6285",
@@ -8728,6 +9333,14 @@
             "buyShares": 412000,
             "sellShares": 10000,
             "netShares": 402000
+          },
+          {
+            "code": "2357",
+            "name": "華碩",
+            "market": "TWSE",
+            "buyShares": 394411,
+            "sellShares": 4000,
+            "netShares": 390411
           },
           {
             "code": "2301",
@@ -8786,14 +9399,6 @@
             "netShares": 310271
           },
           {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 301000,
-            "sellShares": 3000,
-            "netShares": 298000
-          },
-          {
             "code": "3532",
             "name": "台勝科",
             "market": "TWSE",
@@ -8842,20 +9447,20 @@
             "netShares": 184000
           },
           {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 171000,
-            "sellShares": 0,
-            "netShares": 171000
-          },
-          {
             "code": "6139",
             "name": "亞翔",
             "market": "TWSE",
             "buyShares": 172000,
             "sellShares": 2000,
             "netShares": 170000
+          },
+          {
+            "code": "3481",
+            "name": "群創",
+            "market": "TWSE",
+            "buyShares": 244148,
+            "sellShares": 78000,
+            "netShares": 166148
           },
           {
             "code": "1210",
@@ -8880,14 +9485,6 @@
             "buyShares": 227954,
             "sellShares": 106000,
             "netShares": 121954
-          },
-          {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 141000,
-            "sellShares": 20000,
-            "netShares": 121000
           },
           {
             "code": "5269",
@@ -8954,28 +9551,20 @@
             "netShares": 10000
           },
           {
+            "code": "2885",
+            "name": "元大金",
+            "market": "TWSE",
+            "buyShares": 561444,
+            "sellShares": 2711073,
+            "netShares": -2149629
+          },
+          {
             "code": "2303",
             "name": "聯電",
             "market": "TWSE",
             "buyShares": 687863,
             "sellShares": 1829294,
             "netShares": -1141431
-          },
-          {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 658000,
-            "netShares": -658000
-          },
-          {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 10311033,
-            "sellShares": 10897540,
-            "netShares": -586507
           },
           {
             "code": "1301",
@@ -8992,6 +9581,14 @@
             "buyShares": 10331,
             "sellShares": 447000,
             "netShares": -436669
+          },
+          {
+            "code": "6214",
+            "name": "精誠",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 189000,
+            "netShares": -189000
           },
           {
             "code": "2002",
@@ -9042,12 +9639,36 @@
             "netShares": -29363
           },
           {
+            "code": "2404",
+            "name": "漢唐",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 29000,
+            "netShares": -29000
+          },
+          {
             "code": "6213",
             "name": "聯茂",
             "market": "TWSE",
             "buyShares": 0,
             "sellShares": 26000,
             "netShares": -26000
+          },
+          {
+            "code": "6531",
+            "name": "愛普*",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 15000,
+            "netShares": -15000
+          },
+          {
+            "code": "9945",
+            "name": "潤泰新",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 5000,
+            "netShares": -5000
           },
           {
             "code": "6415",
@@ -9090,6 +9711,14 @@
             "netShares": -2000
           },
           {
+            "code": "2480",
+            "name": "敦陽科",
+            "market": "TWSE",
+            "buyShares": 0,
+            "sellShares": 1000,
+            "netShares": -1000
+          },
+          {
             "code": "3105",
             "name": "穩懋",
             "market": "TPEx",
@@ -9120,6 +9749,30 @@
             "buyShares": 0,
             "sellShares": 0,
             "netShares": 0
+          },
+          {
+            "code": "4147",
+            "name": "中裕",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "4174",
+            "name": "浩鼎",
+            "market": "TPEx",
+            "buyShares": 0,
+            "sellShares": 0,
+            "netShares": 0
+          },
+          {
+            "code": "5263",
+            "name": "智崴",
+            "market": "TPEx",
+            "buyShares": 206000,
+            "sellShares": 0,
+            "netShares": 206000
           },
           {
             "code": "5289",
@@ -9210,818 +9863,76 @@
             "netShares": 439059
           }
         ]
-      },
-      {
-        "date": "2026-12-16",
-        "rows": [
-          {
-            "code": "2887",
-            "name": "台新新光金",
-            "market": "TWSE",
-            "buyShares": 50922006,
-            "sellShares": 9537070,
-            "netShares": 41384936
-          },
-          {
-            "code": "2883",
-            "name": "凱基金",
-            "market": "TWSE",
-            "buyShares": 40028124,
-            "sellShares": 8000,
-            "netShares": 40020124
-          },
-          {
-            "code": "3702",
-            "name": "大聯大",
-            "market": "TWSE",
-            "buyShares": 16333000,
-            "sellShares": 851390,
-            "netShares": 15481610
-          },
-          {
-            "code": "2610",
-            "name": "華航",
-            "market": "TWSE",
-            "buyShares": 8566000,
-            "sellShares": 542000,
-            "netShares": 8024000
-          },
-          {
-            "code": "3036",
-            "name": "文曄",
-            "market": "TWSE",
-            "buyShares": 7440000,
-            "sellShares": 218798,
-            "netShares": 7221202
-          },
-          {
-            "code": "2376",
-            "name": "技嘉",
-            "market": "TWSE",
-            "buyShares": 6154000,
-            "sellShares": 419000,
-            "netShares": 5735000
-          },
-          {
-            "code": "2851",
-            "name": "中再保",
-            "market": "TWSE",
-            "buyShares": 5661000,
-            "sellShares": 0,
-            "netShares": 5661000
-          },
-          {
-            "code": "1229",
-            "name": "聯華",
-            "market": "TWSE",
-            "buyShares": 5030000,
-            "sellShares": 6000,
-            "netShares": 5024000
-          },
-          {
-            "code": "2603",
-            "name": "長榮",
-            "market": "TWSE",
-            "buyShares": 4947640,
-            "sellShares": 700,
-            "netShares": 4946940
-          },
-          {
-            "code": "2027",
-            "name": "大成鋼",
-            "market": "TWSE",
-            "buyShares": 5151000,
-            "sellShares": 512000,
-            "netShares": 4639000
-          },
-          {
-            "code": "2548",
-            "name": "華固",
-            "market": "TWSE",
-            "buyShares": 3830000,
-            "sellShares": 0,
-            "netShares": 3830000
-          },
-          {
-            "code": "8926",
-            "name": "台汽電",
-            "market": "TWSE",
-            "buyShares": 4949000,
-            "sellShares": 1156016,
-            "netShares": 3792984
-          },
-          {
-            "code": "2609",
-            "name": "陽明",
-            "market": "TWSE",
-            "buyShares": 3571000,
-            "sellShares": 0,
-            "netShares": 3571000
-          },
-          {
-            "code": "1802",
-            "name": "台玻",
-            "market": "TWSE",
-            "buyShares": 2883000,
-            "sellShares": 0,
-            "netShares": 2883000
-          },
-          {
-            "code": "2542",
-            "name": "興富發",
-            "market": "TWSE",
-            "buyShares": 3267000,
-            "sellShares": 637500,
-            "netShares": 2629500
-          },
-          {
-            "code": "2353",
-            "name": "宏碁",
-            "market": "TWSE",
-            "buyShares": 2655000,
-            "sellShares": 46537,
-            "netShares": 2608463
-          },
-          {
-            "code": "2501",
-            "name": "國建",
-            "market": "TWSE",
-            "buyShares": 1980000,
-            "sellShares": 0,
-            "netShares": 1980000
-          },
-          {
-            "code": "3005",
-            "name": "神基",
-            "market": "TWSE",
-            "buyShares": 1898000,
-            "sellShares": 8340,
-            "netShares": 1889660
-          },
-          {
-            "code": "6669",
-            "name": "緯穎",
-            "market": "TWSE",
-            "buyShares": 1934125,
-            "sellShares": 49100,
-            "netShares": 1885025
-          },
-          {
-            "code": "2607",
-            "name": "榮運",
-            "market": "TWSE",
-            "buyShares": 1464000,
-            "sellShares": 0,
-            "netShares": 1464000
-          },
-          {
-            "code": "2347",
-            "name": "聯強",
-            "market": "TWSE",
-            "buyShares": 1443000,
-            "sellShares": 5472,
-            "netShares": 1437528
-          },
-          {
-            "code": "9933",
-            "name": "中鼎",
-            "market": "TWSE",
-            "buyShares": 1409000,
-            "sellShares": 0,
-            "netShares": 1409000
-          },
-          {
-            "code": "6285",
-            "name": "啟碁",
-            "market": "TWSE",
-            "buyShares": 1404000,
-            "sellShares": 6000,
-            "netShares": 1398000
-          },
-          {
-            "code": "2393",
-            "name": "億光",
-            "market": "TWSE",
-            "buyShares": 1386000,
-            "sellShares": 11708,
-            "netShares": 1374292
-          },
-          {
-            "code": "2606",
-            "name": "裕民",
-            "market": "TWSE",
-            "buyShares": 1274000,
-            "sellShares": 0,
-            "netShares": 1274000
-          },
-          {
-            "code": "2313",
-            "name": "華通",
-            "market": "TWSE",
-            "buyShares": 1548000,
-            "sellShares": 322000,
-            "netShares": 1226000
-          },
-          {
-            "code": "2382",
-            "name": "廣達",
-            "market": "TWSE",
-            "buyShares": 1439844,
-            "sellShares": 415732,
-            "netShares": 1024112
-          },
-          {
-            "code": "8112",
-            "name": "至上",
-            "market": "TWSE",
-            "buyShares": 1000000,
-            "sellShares": 3864,
-            "netShares": 996136
-          },
-          {
-            "code": "5871",
-            "name": "中租-KY",
-            "market": "TWSE",
-            "buyShares": 1207000,
-            "sellShares": 219960,
-            "netShares": 987040
-          },
-          {
-            "code": "2451",
-            "name": "創見",
-            "market": "TWSE",
-            "buyShares": 867000,
-            "sellShares": 900,
-            "netShares": 866100
-          },
-          {
-            "code": "3596",
-            "name": "智易",
-            "market": "TWSE",
-            "buyShares": 820000,
-            "sellShares": 1900,
-            "netShares": 818100
-          },
-          {
-            "code": "2855",
-            "name": "統一證",
-            "market": "TWSE",
-            "buyShares": 815000,
-            "sellShares": 3600,
-            "netShares": 811400
-          },
-          {
-            "code": "3010",
-            "name": "華立",
-            "market": "TWSE",
-            "buyShares": 760000,
-            "sellShares": 2669,
-            "netShares": 757331
-          },
-          {
-            "code": "8039",
-            "name": "台虹",
-            "market": "TWSE",
-            "buyShares": 647000,
-            "sellShares": 0,
-            "netShares": 647000
-          },
-          {
-            "code": "2301",
-            "name": "光寶科",
-            "market": "TWSE",
-            "buyShares": 824762,
-            "sellShares": 255000,
-            "netShares": 569762
-          },
-          {
-            "code": "1477",
-            "name": "聚陽",
-            "market": "TWSE",
-            "buyShares": 555000,
-            "sellShares": 12000,
-            "netShares": 543000
-          },
-          {
-            "code": "2395",
-            "name": "研華",
-            "market": "TWSE",
-            "buyShares": 874339,
-            "sellShares": 337000,
-            "netShares": 537339
-          },
-          {
-            "code": "2330",
-            "name": "台積電",
-            "market": "TWSE",
-            "buyShares": 1158507,
-            "sellShares": 670395,
-            "netShares": 488112
-          },
-          {
-            "code": "2006",
-            "name": "東和鋼鐵",
-            "market": "TWSE",
-            "buyShares": 489000,
-            "sellShares": 26015,
-            "netShares": 462985
-          },
-          {
-            "code": "2337",
-            "name": "旺宏",
-            "market": "TWSE",
-            "buyShares": 457000,
-            "sellShares": 0,
-            "netShares": 457000
-          },
-          {
-            "code": "3706",
-            "name": "神達",
-            "market": "TWSE",
-            "buyShares": 463000,
-            "sellShares": 18000,
-            "netShares": 445000
-          },
-          {
-            "code": "4938",
-            "name": "和碩",
-            "market": "TWSE",
-            "buyShares": 431612,
-            "sellShares": 2001,
-            "netShares": 429611
-          },
-          {
-            "code": "2637",
-            "name": "慧洋-KY",
-            "market": "TWSE",
-            "buyShares": 400000,
-            "sellShares": 0,
-            "netShares": 400000
-          },
-          {
-            "code": "9939",
-            "name": "宏全",
-            "market": "TWSE",
-            "buyShares": 360000,
-            "sellShares": 0,
-            "netShares": 360000
-          },
-          {
-            "code": "6139",
-            "name": "亞翔",
-            "market": "TWSE",
-            "buyShares": 359415,
-            "sellShares": 2000,
-            "netShares": 357415
-          },
-          {
-            "code": "2308",
-            "name": "台達電",
-            "market": "TWSE",
-            "buyShares": 486112,
-            "sellShares": 156045,
-            "netShares": 330067
-          },
-          {
-            "code": "2597",
-            "name": "潤弘",
-            "market": "TWSE",
-            "buyShares": 334000,
-            "sellShares": 11355,
-            "netShares": 322645
-          },
-          {
-            "code": "1232",
-            "name": "大統益",
-            "market": "TWSE",
-            "buyShares": 322000,
-            "sellShares": 0,
-            "netShares": 322000
-          },
-          {
-            "code": "9941",
-            "name": "裕融",
-            "market": "TWSE",
-            "buyShares": 300000,
-            "sellShares": 0,
-            "netShares": 300000
-          },
-          {
-            "code": "2356",
-            "name": "英業達",
-            "market": "TWSE",
-            "buyShares": 323000,
-            "sellShares": 28000,
-            "netShares": 295000
-          },
-          {
-            "code": "2317",
-            "name": "鴻海",
-            "market": "TWSE",
-            "buyShares": 615200,
-            "sellShares": 355000,
-            "netShares": 260200
-          },
-          {
-            "code": "2385",
-            "name": "群光",
-            "market": "TWSE",
-            "buyShares": 251000,
-            "sellShares": 10926,
-            "netShares": 240074
-          },
-          {
-            "code": "3653",
-            "name": "健策",
-            "market": "TWSE",
-            "buyShares": 236619,
-            "sellShares": 0,
-            "netShares": 236619
-          },
-          {
-            "code": "3532",
-            "name": "台勝科",
-            "market": "TWSE",
-            "buyShares": 315000,
-            "sellShares": 100000,
-            "netShares": 215000
-          },
-          {
-            "code": "8464",
-            "name": "億豐",
-            "market": "TWSE",
-            "buyShares": 210000,
-            "sellShares": 5114,
-            "netShares": 204886
-          },
-          {
-            "code": "1319",
-            "name": "東陽",
-            "market": "TWSE",
-            "buyShares": 232000,
-            "sellShares": 51000,
-            "netShares": 181000
-          },
-          {
-            "code": "1476",
-            "name": "儒鴻",
-            "market": "TWSE",
-            "buyShares": 172000,
-            "sellShares": 0,
-            "netShares": 172000
-          },
-          {
-            "code": "1210",
-            "name": "大成",
-            "market": "TWSE",
-            "buyShares": 160000,
-            "sellShares": 0,
-            "netShares": 160000
-          },
-          {
-            "code": "3605",
-            "name": "宏致",
-            "market": "TWSE",
-            "buyShares": 130000,
-            "sellShares": 0,
-            "netShares": 130000
-          },
-          {
-            "code": "2344",
-            "name": "華邦電",
-            "market": "TWSE",
-            "buyShares": 101000,
-            "sellShares": 0,
-            "netShares": 101000
-          },
-          {
-            "code": "6446",
-            "name": "藥華藥",
-            "market": "TWSE",
-            "buyShares": 108146,
-            "sellShares": 18083,
-            "netShares": 90063
-          },
-          {
-            "code": "6415",
-            "name": "矽力*-KY",
-            "market": "TWSE",
-            "buyShares": 90000,
-            "sellShares": 3000,
-            "netShares": 87000
-          },
-          {
-            "code": "2408",
-            "name": "南亞科",
-            "market": "TWSE",
-            "buyShares": 94495,
-            "sellShares": 8000,
-            "netShares": 86495
-          },
-          {
-            "code": "2464",
-            "name": "盟立",
-            "market": "TWSE",
-            "buyShares": 80000,
-            "sellShares": 0,
-            "netShares": 80000
-          },
-          {
-            "code": "2049",
-            "name": "上銀",
-            "market": "TWSE",
-            "buyShares": 47000,
-            "sellShares": 0,
-            "netShares": 47000
-          },
-          {
-            "code": "1519",
-            "name": "華城",
-            "market": "TWSE",
-            "buyShares": 53404,
-            "sellShares": 9541,
-            "netShares": 43863
-          },
-          {
-            "code": "3533",
-            "name": "嘉澤",
-            "market": "TWSE",
-            "buyShares": 68000,
-            "sellShares": 26100,
-            "netShares": 41900
-          },
-          {
-            "code": "1605",
-            "name": "華新",
-            "market": "TWSE",
-            "buyShares": 41388,
-            "sellShares": 0,
-            "netShares": 41388
-          },
-          {
-            "code": "5269",
-            "name": "祥碩",
-            "market": "TWSE",
-            "buyShares": 6000,
-            "sellShares": 1000,
-            "netShares": 5000
-          },
-          {
-            "code": "6505",
-            "name": "台塑化",
-            "market": "TWSE",
-            "buyShares": 70162,
-            "sellShares": 11802000,
-            "netShares": -11731838
-          },
-          {
-            "code": "1301",
-            "name": "台塑",
-            "market": "TWSE",
-            "buyShares": 136000,
-            "sellShares": 8687000,
-            "netShares": -8551000
-          },
-          {
-            "code": "3231",
-            "name": "緯創",
-            "market": "TWSE",
-            "buyShares": 3012948,
-            "sellShares": 8825000,
-            "netShares": -5812052
-          },
-          {
-            "code": "2303",
-            "name": "聯電",
-            "market": "TWSE",
-            "buyShares": 1006734,
-            "sellShares": 3824000,
-            "netShares": -2817266
-          },
-          {
-            "code": "3037",
-            "name": "欣興",
-            "market": "TWSE",
-            "buyShares": 1785938,
-            "sellShares": 3295000,
-            "netShares": -1509062
-          },
-          {
-            "code": "1101",
-            "name": "台泥",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 1179000,
-            "netShares": -1179000
-          },
-          {
-            "code": "2882",
-            "name": "國泰金",
-            "market": "TWSE",
-            "buyShares": 1238594,
-            "sellShares": 1906000,
-            "netShares": -667406
-          },
-          {
-            "code": "6213",
-            "name": "聯茂",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 323000,
-            "netShares": -323000
-          },
-          {
-            "code": "4919",
-            "name": "新唐",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 12814,
-            "netShares": -12814
-          },
-          {
-            "code": "5388",
-            "name": "中磊",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 10151,
-            "netShares": -10151
-          },
-          {
-            "code": "6176",
-            "name": "瑞儀",
-            "market": "TWSE",
-            "buyShares": 0,
-            "sellShares": 2880,
-            "netShares": -2880
-          },
-          {
-            "code": "3105",
-            "name": "穩懋",
-            "market": "TPEx",
-            "buyShares": 735000,
-            "sellShares": 10000,
-            "netShares": 725000
-          },
-          {
-            "code": "3260",
-            "name": "威剛",
-            "market": "TPEx",
-            "buyShares": 1442000,
-            "sellShares": 400,
-            "netShares": 1441600
-          },
-          {
-            "code": "3529",
-            "name": "力旺",
-            "market": "TPEx",
-            "buyShares": 1000,
-            "sellShares": 0,
-            "netShares": 1000
-          },
-          {
-            "code": "3680",
-            "name": "家登",
-            "market": "TPEx",
-            "buyShares": 0,
-            "sellShares": 0,
-            "netShares": 0
-          },
-          {
-            "code": "5289",
-            "name": "宜鼎",
-            "market": "TPEx",
-            "buyShares": 1000,
-            "sellShares": 0,
-            "netShares": 1000
-          },
-          {
-            "code": "5347",
-            "name": "世界",
-            "market": "TPEx",
-            "buyShares": 1620000,
-            "sellShares": 197000,
-            "netShares": 1423000
-          },
-          {
-            "code": "5483",
-            "name": "中美晶",
-            "market": "TPEx",
-            "buyShares": 405871,
-            "sellShares": 29000,
-            "netShares": 376871
-          },
-          {
-            "code": "5536",
-            "name": "聖暉*",
-            "market": "TPEx",
-            "buyShares": 281174,
-            "sellShares": 1000,
-            "netShares": 280174
-          },
-          {
-            "code": "5904",
-            "name": "寶雅*",
-            "market": "TPEx",
-            "buyShares": 0,
-            "sellShares": 0,
-            "netShares": 0
-          },
-          {
-            "code": "6121",
-            "name": "新普",
-            "market": "TPEx",
-            "buyShares": 691000,
-            "sellShares": 1249,
-            "netShares": 689751
-          },
-          {
-            "code": "6147",
-            "name": "頎邦",
-            "market": "TPEx",
-            "buyShares": 2435000,
-            "sellShares": 0,
-            "netShares": 2435000
-          },
-          {
-            "code": "6231",
-            "name": "系微",
-            "market": "TPEx",
-            "buyShares": 142000,
-            "sellShares": 0,
-            "netShares": 142000
-          },
-          {
-            "code": "6488",
-            "name": "環球晶",
-            "market": "TPEx",
-            "buyShares": 751211,
-            "sellShares": 0,
-            "netShares": 751211
-          },
-          {
-            "code": "8069",
-            "name": "元太",
-            "market": "TPEx",
-            "buyShares": 298547,
-            "sellShares": 0,
-            "netShares": 298547
-          },
-          {
-            "code": "8299",
-            "name": "群聯",
-            "market": "TPEx",
-            "buyShares": 459000,
-            "sellShares": 9000,
-            "netShares": 450000
-          }
-        ]
       }
     ],
     "sourceEvidence": {
       "schemaVersion": "official-institutional-source-evidence-v1",
-      "marketDate": "2026-12-30",
+      "marketDate": "2026-12-31",
       "evidenceLevel": "fresh_response",
       "markets": {
         "TWSE": {
-          "requestDate": "2026-12-30",
-          "rawSha256": "1e35247cf846623f0efabd4abe15500567251b77f0cc98e10373afe0d50ccd04",
+          "reportedDate": "2026-12-31",
           "unit": "shares",
-          "market": "TWSE",
-          "retrievedAt": "2026-12-30T10:01:11.397103Z",
+          "requestDate": "2026-12-31",
+          "rawSha256": "b3f410bc1b3b1936cf562103676c5ee698547688696512e847c9173b87d4a600",
           "evidenceLevel": "fresh_response",
-          "reportedDate": "2026-12-30"
+          "market": "TWSE",
+          "retrievedAt": "2026-12-31T10:01:13.378969Z"
         },
         "TPEx": {
-          "requestDate": "2026-12-30",
-          "rawSha256": "cd5a80ff2a66c33ebb1dde643d1ae58e72b5fe09c993a9515b8c29c8e6c9373e",
+          "reportedDate": "2026-12-31",
           "unit": "shares",
-          "market": "TPEx",
-          "retrievedAt": "2026-12-30T10:01:13.682685Z",
+          "requestDate": "2026-12-31",
+          "rawSha256": "3f9992ed025f766b199c8340b57f4fef05ecae741c21eef9bc3bab7f766bcf67",
           "evidenceLevel": "fresh_response",
-          "reportedDate": "2026-12-30"
+          "market": "TPEx",
+          "retrievedAt": "2026-12-31T10:01:14.481475Z"
         }
       },
       "sessions": [
         {
+          "marketDate": "2026-12-31",
+          "markets": {
+            "TWSE": {
+              "reportedDate": "2026-12-31",
+              "unit": "shares",
+              "requestDate": "2026-12-31",
+              "rawSha256": "b3f410bc1b3b1936cf562103676c5ee698547688696512e847c9173b87d4a600",
+              "evidenceLevel": "fresh_response",
+              "market": "TWSE",
+              "retrievedAt": "2026-12-31T10:01:13.378969Z"
+            },
+            "TPEx": {
+              "reportedDate": "2026-12-31",
+              "unit": "shares",
+              "requestDate": "2026-12-31",
+              "rawSha256": "3f9992ed025f766b199c8340b57f4fef05ecae741c21eef9bc3bab7f766bcf67",
+              "evidenceLevel": "fresh_response",
+              "market": "TPEx",
+              "retrievedAt": "2026-12-31T10:01:14.481475Z"
+            }
+          }
+        },
+        {
           "marketDate": "2026-12-30",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-30",
+              "unit": "shares",
               "requestDate": "2026-12-30",
               "rawSha256": "1e35247cf846623f0efabd4abe15500567251b77f0cc98e10373afe0d50ccd04",
-              "unit": "shares",
+              "evidenceLevel": "verified_cache_replay",
               "market": "TWSE",
-              "retrievedAt": "2026-12-30T10:01:11.397103Z",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-30"
+              "retrievedAt": "2026-12-30T10:01:11.397103Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-30",
+              "unit": "shares",
               "requestDate": "2026-12-30",
               "rawSha256": "cd5a80ff2a66c33ebb1dde643d1ae58e72b5fe09c993a9515b8c29c8e6c9373e",
-              "unit": "shares",
+              "evidenceLevel": "verified_cache_replay",
               "market": "TPEx",
-              "retrievedAt": "2026-12-30T10:01:13.682685Z",
-              "evidenceLevel": "fresh_response",
-              "reportedDate": "2026-12-30"
+              "retrievedAt": "2026-12-30T10:01:13.682685Z"
             }
           }
         },
@@ -10029,22 +9940,22 @@
           "marketDate": "2026-12-29",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-29",
+              "unit": "shares",
               "requestDate": "2026-12-29",
               "rawSha256": "3515c444543042497a605fc63a5dc83163a5cdf40a3e5c63909fb2455fcd2c6a",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-29T10:01:04.914095Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-29"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-29T10:01:04.914095Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-29",
+              "unit": "shares",
               "requestDate": "2026-12-29",
               "rawSha256": "9818e8a72ca354c361a0102d9f37fd6c92b9145fc7ecb58cc3ee3ea55131d2c5",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-29T10:01:27.784894Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-29"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-29T10:01:27.784894Z"
             }
           }
         },
@@ -10052,22 +9963,22 @@
           "marketDate": "2026-12-28",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-28",
+              "unit": "shares",
               "requestDate": "2026-12-28",
               "rawSha256": "f5862fdcaaf8664eac93bfc95c4a39bcefbd17f1908ba307c06605ded804e146",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-28T10:01:09.629561Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-28"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-28T10:01:09.629561Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-28",
+              "unit": "shares",
               "requestDate": "2026-12-28",
               "rawSha256": "4c2b7184df668227d9b81d0273eb36e17f0285fdd46a90be28aa1d8e2cb7415d",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-28T10:02:18.386859Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-28"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-28T10:02:18.386859Z"
             }
           }
         },
@@ -10075,22 +9986,22 @@
           "marketDate": "2026-12-24",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-24",
+              "unit": "shares",
               "requestDate": "2026-12-24",
               "rawSha256": "f04704c4fadf0c9a5b8123bc3e0890f8024cb6317aa12f2bda43b71fc6d58da2",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-24T10:04:33.319865Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-24"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-24T10:04:33.319865Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-24",
+              "unit": "shares",
               "requestDate": "2026-12-24",
               "rawSha256": "38f8c10e7a580ac89a7d25db00851a853f39ddd482c5c2fea0baf90eeea9020f",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-24T10:04:35.599240Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-24"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-24T10:04:35.599240Z"
             }
           }
         },
@@ -10098,22 +10009,22 @@
           "marketDate": "2026-12-23",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-23",
+              "unit": "shares",
               "requestDate": "2026-12-23",
               "rawSha256": "69310add0a1b71cfb880217fe9dcd917b6518f447342cecc44a83865c9580072",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-23T10:01:07.785390Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-23"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-23T10:01:07.785390Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-23",
+              "unit": "shares",
               "requestDate": "2026-12-23",
               "rawSha256": "d356b334fd00c7ae04681b34318328cf8a271f884718a05f90157fee16936330",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-23T10:01:18.848210Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-23"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-23T10:01:18.848210Z"
             }
           }
         },
@@ -10121,22 +10032,22 @@
           "marketDate": "2026-12-22",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-22",
+              "unit": "shares",
               "requestDate": "2026-12-22",
               "rawSha256": "2f2717441f6fc78009e1d85e8076a5e70ce93cb5e4c50bf836cd533a80fb3e51",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-22T10:01:35.736495Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-22"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-22T10:01:35.736495Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-22",
+              "unit": "shares",
               "requestDate": "2026-12-22",
               "rawSha256": "f930fd23f82a15b82430bd79a5998af3561a9c8f7ebd31578c0487c494ac193d",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-22T10:01:44.219273Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-22"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-22T10:01:44.219273Z"
             }
           }
         },
@@ -10144,22 +10055,22 @@
           "marketDate": "2026-12-21",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-21",
+              "unit": "shares",
               "requestDate": "2026-12-21",
               "rawSha256": "8c2cb5bbe02cfd34faf275763a3fc34da0bbac2a50f938839f9658c7fc97ca61",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-21T10:01:15.302841Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-21"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-21T10:01:15.302841Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-21",
+              "unit": "shares",
               "requestDate": "2026-12-21",
               "rawSha256": "e36f8817a00029086889a5931fb0e4ce4a6abb5086a063fd710bb034c28373b4",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-21T10:01:16.175963Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-21"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-21T10:01:16.175963Z"
             }
           }
         },
@@ -10167,22 +10078,22 @@
           "marketDate": "2026-12-18",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-18",
+              "unit": "shares",
               "requestDate": "2026-12-18",
               "rawSha256": "0d789c30f4cea5f602d8362f81216d2982ed79bac79110dd77dfb049b9da7298",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-18T10:01:00.865041Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-18"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-18T10:01:00.865041Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-18",
+              "unit": "shares",
               "requestDate": "2026-12-18",
               "rawSha256": "9ff9cb7923e3f7976963808a2bb2ebbcf497288c370c5a7d6ba4e527c401b15f",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-18T10:01:19.485580Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-18"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-18T10:01:19.485580Z"
             }
           }
         },
@@ -10190,22 +10101,22 @@
           "marketDate": "2026-12-17",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-17",
+              "unit": "shares",
               "requestDate": "2026-12-17",
               "rawSha256": "441a5c14348ee67807794aef52500de0fb4f837d2c0ad8df29b73cd21f49e736",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-17T10:02:08.423698Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-17"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-17T10:02:08.423698Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-17",
+              "unit": "shares",
               "requestDate": "2026-12-17",
               "rawSha256": "28bb2f61b5303a94f42755d70f31e0127e3861f0d522088a920ba314c553a336",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-17T10:03:09.069684Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-17"
+              "market": "TPEx",
+              "retrievedAt": "2026-12-17T10:03:09.069684Z"
             }
           }
         },
@@ -10213,50 +10124,27 @@
           "marketDate": "2026-12-16",
           "markets": {
             "TWSE": {
+              "reportedDate": "2026-12-16",
+              "unit": "shares",
               "requestDate": "2026-12-16",
               "rawSha256": "943bb8ea4be9c934fd698db720fc0a9ac193e087e84ab0da8e6ae71c20b47fbc",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-16T10:05:03.962904Z",
               "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-16"
+              "market": "TWSE",
+              "retrievedAt": "2026-12-16T10:05:03.962904Z"
             },
             "TPEx": {
+              "reportedDate": "2026-12-16",
+              "unit": "shares",
               "requestDate": "2026-12-16",
               "rawSha256": "6ab196567cf6239fd8a373de70bad8fcdad5e47de6bfaddee7819d0a74945d2d",
-              "unit": "shares",
+              "evidenceLevel": "verified_cache_replay",
               "market": "TPEx",
-              "retrievedAt": "2026-12-16T10:05:05.974374Z",
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-16"
-            }
-          }
-        },
-        {
-          "marketDate": "2026-12-15",
-          "markets": {
-            "TWSE": {
-              "requestDate": "2026-12-15",
-              "rawSha256": "2f2a182e2cd844918eb6a629d2524796895322db5f3af72e704a871081c8854e",
-              "unit": "shares",
-              "market": "TWSE",
-              "retrievedAt": "2026-12-15T10:06:07.524970Z",
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-15"
-            },
-            "TPEx": {
-              "requestDate": "2026-12-15",
-              "rawSha256": "7f3e16be454227f18718cda6a532b9fd5b1df4edbb05f6938a72672db0772ae2",
-              "unit": "shares",
-              "market": "TPEx",
-              "retrievedAt": "2026-12-15T10:06:22.699095Z",
-              "evidenceLevel": "verified_cache_replay",
-              "reportedDate": "2026-12-15"
+              "retrievedAt": "2026-12-16T10:05:05.974374Z"
             }
           }
         }
       ]
     }
   },
-  "updated_at": "2026-12-30"
+  "updated_at": "2026-12-31"
 }
