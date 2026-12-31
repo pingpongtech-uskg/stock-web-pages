@@ -47,8 +47,8 @@
     <!--[if lt IE 10]><script src="/portal/lib/html5shiv.min.js"></script><![endif]-->
     <script src="/portal/static/js/jquery-3.6.4.min.js" type="text/javascript"></script>
     <title>集保戶股權分散表-TDCC 臺灣集中保管結算所</title>
-    <link href="/portal/static/css/brixdown.css?ts=17986212.51" rel="stylesheet">
-    <link href="/portal/static/css/main.css?ts=17986212.51" rel="stylesheet">
+    <link href="/portal/static/css/brixdown.css?ts=17987076.75" rel="stylesheet">
+    <link href="/portal/static/css/main.css?ts=17987076.75" rel="stylesheet">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZZ1MN4BZ8"></script>
     <script>
@@ -301,7 +301,7 @@
                             
                                 <option value="20261002" >20261002</option>
                             
-                                <option value="20260924" >20260924</option>
+                                <option value="20260924" selected>20260924</option>
                             
                                 <option value="20260918" >20260918</option>
                             
@@ -387,7 +387,7 @@
                     </td>
                     <td>
                         <label for="StockNo" class="show-for-sr">請輸入證券代號</label>
-                        <input type="text" name="stockNo" id="StockNo" value="" placeholder="請輸入證券代號"/>
+                        <input type="text" name="stockNo" id="StockNo" value="3037" placeholder="請輸入證券代號"/>
                     </td>
                 </tr>
                 <tr>
@@ -409,6 +409,171 @@
 
     
 
+        <div>
+            <p>
+                證券代號：3037  
+                <br>
+                證券名稱：欣興
+            </p>
+            <span class="font" style="font-size: 0.813em;">資料日期：115年09月24日</span>
+        </div>
+
+        <div class="table-frame securities-overview m-t-20">
+            <div class="table-responsive" style="max-height:100%;">
+                <table class="table">
+                    <thead>
+                    <tr>
+                        <th>序</th>
+                        <th>持股/單位數分級</th>
+                        <th>人數</th>
+                        <th>股數/單位數</th>
+                        <th>占集保庫存數比例 (%)</th>
+                    </tr>
+                    </thead>
+                    
+                        
+                            <tr>
+                                <td align="center">1</td>
+                                <td align="center">1-999</td>
+                                <td align="right">212,603</td>
+                                <td align="right">20,358,467</td>
+                                <td align="right">1.23</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">2</td>
+                                <td align="center">1,000-5,000</td>
+                                <td align="right">51,870</td>
+                                <td align="right">85,698,214</td>
+                                <td align="right">5.21</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">3</td>
+                                <td align="center">5,001-10,000</td>
+                                <td align="right">4,065</td>
+                                <td align="right">28,485,092</td>
+                                <td align="right">1.73</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">4</td>
+                                <td align="center">10,001-15,000</td>
+                                <td align="right">1,330</td>
+                                <td align="right">15,875,704</td>
+                                <td align="right">0.96</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">5</td>
+                                <td align="center">15,001-20,000</td>
+                                <td align="right">595</td>
+                                <td align="right">10,434,794</td>
+                                <td align="right">0.63</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">6</td>
+                                <td align="center">20,001-30,000</td>
+                                <td align="right">618</td>
+                                <td align="right">15,063,315</td>
+                                <td align="right">0.91</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">7</td>
+                                <td align="center">30,001-40,000</td>
+                                <td align="right">326</td>
+                                <td align="right">11,262,704</td>
+                                <td align="right">0.68</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">8</td>
+                                <td align="center">40,001-50,000</td>
+                                <td align="right">222</td>
+                                <td align="right">10,012,143</td>
+                                <td align="right">0.60</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">9</td>
+                                <td align="center">50,001-100,000</td>
+                                <td align="right">522</td>
+                                <td align="right">37,084,205</td>
+                                <td align="right">2.25</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">10</td>
+                                <td align="center">100,001-200,000</td>
+                                <td align="right">327</td>
+                                <td align="right">46,525,273</td>
+                                <td align="right">2.83</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">11</td>
+                                <td align="center">200,001-400,000</td>
+                                <td align="right">242</td>
+                                <td align="right">68,495,797</td>
+                                <td align="right">4.16</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">12</td>
+                                <td align="center">400,001-600,000</td>
+                                <td align="right">107</td>
+                                <td align="right">53,137,804</td>
+                                <td align="right">3.23</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">13</td>
+                                <td align="center">600,001-800,000</td>
+                                <td align="right">51</td>
+                                <td align="right">34,462,958</td>
+                                <td align="right">2.09</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">14</td>
+                                <td align="center">800,001-1,000,000</td>
+                                <td align="right">47</td>
+                                <td align="right">42,092,160</td>
+                                <td align="right">2.56</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">15</td>
+                                <td align="center">1,000,001以上</td>
+                                <td align="right">202</td>
+                                <td align="right">1,164,914,825</td>
+                                <td align="right">70.86</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">16</td>
+                                <td align="center">差異數調整（說明4）</td>
+                                <td align="right"></td>
+                                <td align="right">-2,000</td>
+                                <td align="right">-0.00</td>
+                            </tr>
+                        
+                            <tr>
+                                <td align="center">17</td>
+                                <td align="center">合　計</td>
+                                <td align="right">273,127</td>
+                                <td align="right">1,643,901,455</td>
+                                <td align="right">100.00</td>
+                            </tr>
+                        
+                    
+                </table>
+            </div>
+        </div>
+    
+
     <div class="m-t-30">
         <span class="font" style="font-size: 1em;">
             說明：<br>
@@ -416,6 +581,8 @@
                 <li>融資融券專戶、證交所借券劃撥專戶、借券擔保品專戶，與期交所標的證券繳交賣出買權保證金專戶、標的證券履約交割專戶、登錄專戶等各專戶部分，以該等專戶所載股數計算。</li>
                 <li>合計股數包含零股待領回或證券支付憑單之股數。</li>
                 <li>本歷史檔案資料自97年7月份起建置，資料保存期間為一年。</li>
+                
+                    <li>「差異數調整」項係指因資料日前1營業日客戶帳戶賣出餘額不足之情事發生，使各「持股分級」合計股數與發行公司已發行股份總數產生之差異。</li>
                 
             </ol>
 
@@ -561,9 +728,9 @@
 
 <a href="#" id="scroll-to-top" title="回到頁面頂部" aria-label="回到頁面頂部"><span class="sr-only">回到頁面頂部</span></a>
 <div id="invisible"></div>
-<script src="/portal/static/js/main.js?ts=17986212.51" type="text/javascript"></script>
+<script src="/portal/static/js/main.js?ts=17987076.75" type="text/javascript"></script>
 <script src="/portal/static/js/line/loader.min.js" type="text/javascript" async="async" defer="defer"></script>
-<script src="/portal/static/js/page.js?ts=17986212.51" type="text/javascript"></script>
+<script src="/portal/static/js/page.js?ts=17987076.75" type="text/javascript"></script>
 <script type="text/javascript">
     $(function () {
         if(false) {
